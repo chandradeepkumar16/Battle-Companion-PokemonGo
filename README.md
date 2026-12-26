@@ -6,18 +6,49 @@ Battle Companion reads visible battle screens, tracks the active matchup and pre
 
 ## Experience
 
+### Live guidance
+
 <table>
   <tr>
-    <td align="center" width="50%"><strong>Live battle guidance</strong></td>
+    <td align="center" width="50%"><strong>Battle recommendation</strong></td>
+    <td align="center" width="50%"><strong>Move comparison</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/battle-hud.png" alt="Compact battle recommendation" width="260"></td>
+    <td align="center" valign="top"><img src="docs/live-moves.jpg" alt="Live move comparison during a battle" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">See KEEP or SWITCH while the matchup changes.</td>
+    <td align="center" valign="top">Compare move names and effective power for both sides.</td>
+  </tr>
+  <tr>
     <td align="center" width="50%"><strong>Team overview</strong></td>
+    <td align="center" width="50%"><strong>Incoming charged attack</strong></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><img src="docs/battle-hud.png" alt="Compact battle guidance overlay" width="260"></td>
-    <td align="center" valign="top"><img src="docs/team-hud.png" alt="Expanded team overview overlay" width="260"></td>
+    <td align="center" valign="top"><img src="docs/team-hud.png" alt="Expanded team overview" width="260"></td>
+    <td align="center" valign="top"><img src="docs/shield-prompt.jpg" alt="Charged attack announcement during battle" width="260"></td>
   </tr>
   <tr>
-    <td align="center">See the recommendation and move estimates during battle.</td>
-    <td align="center">Expand the overlay to inspect the detected team.</td>
+    <td align="center" valign="top">Expand the HUD to inspect the detected team.</td>
+    <td align="center" valign="top">Shield guidance can appear when an incoming attack is detected.</td>
+  </tr>
+</table>
+
+### After the battle
+
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Battle history</strong></td>
+    <td align="center" width="50%"><strong>Event timeline</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/battle-history.jpg" alt="Saved battle history list" width="260"></td>
+    <td align="center" valign="top"><img src="docs/battle-timeline.jpg" alt="Battle event timeline with replay controls" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">Browse battles saved on the device.</td>
+    <td align="center" valign="top">Review recorded events and step through the matchup.</td>
   </tr>
 </table>
 
