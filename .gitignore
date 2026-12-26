@@ -1,0 +1,12 @@
+.gradle/
+**/build/
+local.properties
+**/.github/
+*.jks
+*.keystore
+*.apk
+*.aab
+*.png
+test-frames/
+!docs/
+!docs/*.png
