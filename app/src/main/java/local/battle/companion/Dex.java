@@ -305,6 +305,14 @@ final class Dex {
         if(nameIndex!=null)return;
         Map<String,String> index=new HashMap<>();
         for(String[] entry:species.values())index.put(normalizeWords(entry[0]).trim(),entry[0]);
+        index.put("rainer","Vaporeon");
+        index.put("sparky","Jolteon");
+        index.put("pyro","Flareon");
+        index.put("sakura","Espeon");
+        index.put("tamao","Umbreon");
+        index.put("linnea","Leafeon");
+        index.put("rea","Glaceon");
+        index.put("kira","Sylveon");
         nameIndex=index;
     }
 
