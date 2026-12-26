@@ -1,8 +1,12 @@
 import pathlib
+import os
+import shutil
 import subprocess
 import time
 
-adb = r'C:\Users\chand\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+adb = os.environ.get('ADB') or shutil.which('adb')
+if not adb:
+    raise SystemExit('Add adb to PATH or set the ADB environment variable.')
 out = pathlib.Path(__file__).parent / 'test-frames'
 out.mkdir(exist_ok=True)
 for i in range(50):
