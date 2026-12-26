@@ -115,6 +115,12 @@ public class Main extends Activity {
         start.setLayoutParams(slp);
         box.addView(start);
 
+        Button sessions = new Button(this);
+        sessions.setText("Observed battle history");
+        sessions.setAllCaps(false);
+        sessions.setOnClickListener(v -> startActivity(new Intent(this, SessionActivity.class)));
+        box.addView(sessions);
+
         Button stop = new Button(this);
         stop.setText("STOP OVERLAY");
         stop.setAllCaps(false);
