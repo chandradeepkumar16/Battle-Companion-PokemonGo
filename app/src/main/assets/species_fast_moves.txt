@@ -1,0 +1,993 @@
+Abomasnow|Powder Snow,Razor Leaf,Leafage
+Abra|Charge Beam,Zen Headbutt
+Absol|Psycho Cut,Snarl
+Accelgor|Acid,Infestation,Water Shuriken
+Aerodactyl|Bite,Steel Wing,Rock Throw,Dragon Breath
+Aggron|Dragon Tail,Iron Tail,Smack Down,Metal Sound
+Aipom|Astonish,Scratch
+Alakazam|Confusion,Psycho Cut,Counter
+Alcremie|Tackle,Charm
+Alomomola|Waterfall,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water)
+Altaria|Dragon Breath,Peck
+Amaura|Powder Snow,Frost Breath
+Ambipom|Astonish,Scratch
+Amoonguss|Astonish,Feint Attack
+Ampharos|Charge Beam,Volt Switch
+Annihilape|Low Kick,Counter
+Anorith|Scratch,Struggle Bug
+Appletun|Bullet Seed,Astonish
+Applin|Astonish
+Araquanid|Infestation,Bug Bite
+Arbok|Acid,Bite,Dragon Tail,Poison Sting
+Arboliva|Razor Leaf,Tackle,Magical Leaf
+Arcanine|Bite,Fire Fang,Snarl,Thunder Fang
+Arceus|Iron Tail,Shadow Claw
+Archaludon|Dragon Tail,Metal Claw
+Archen|Quick Attack,Wing Attack
+Archeops|Steel Wing,Wing Attack
+Arctibax|Dragon Breath,Ice Fang
+Arctovish|Powder Snow,Water Gun
+Arctozolt|Powder Snow,Thunder Shock
+Ariados|Infestation,Poison Sting
+Armaldo|Fury Cutter,Struggle Bug
+Armarouge|Ember,Incinerate
+Aromatisse|Charm,Charge Beam,Fairy Wind
+Aron|Metal Claw,Tackle,Metal Sound
+Arrokuda|Waterfall,Bite,Peck
+Articuno|Frost Breath,Ice Shard,Powder Snow
+Audino|Pound,Zen Headbutt,Charge Beam
+Aurorus|Powder Snow,Frost Breath,Rock Throw
+Avalugg|Bite,Ice Fang
+Axew|Scratch,Iron Tail
+Azelf|Confusion,Extrasensory
+Azumarill|Bubble,Rock Smash
+Azurill|Bubble,Splash
+Bagon|Bite,Ember
+Baltoy|Confusion,Extrasensory
+Banette|Hex,Shadow Claw
+Barbaracle|Water Gun,Mud Slap,Fury Cutter
+Barboach|Mud Shot,Water Gun
+Barraskewda|Waterfall,Bite,Peck
+Basculin|Tackle,Water Gun
+Bastiodon|Iron Tail,Smack Down
+Baxcalibur|Dragon Breath,Ice Fang
+Bayleef|Razor Leaf,Tackle,Magical Leaf
+Beartic|Powder Snow,Charm
+Beautifly|Infestation,Struggle Bug
+Beedrill|Bug Bite,Infestation,Poison Jab,Poison Sting
+Beheeyem|Confusion,Astonish
+Beldum|Take Down
+Bellibolt|Thunder Shock,Water Gun,Sucker Punch
+Bellossom|Acid,Razor Leaf,Bullet Seed,Magical Leaf
+Bellsprout|Acid,Vine Whip
+Bergmite|Bite,Tackle
+Bewear|Tackle,Low Kick,Shadow Claw
+Bibarel|Take Down,Water Gun,Rollout
+Bidoof|Tackle,Take Down
+Binacle|Scratch,Mud Slap
+Bisharp|Snarl,Metal Claw
+Blacephalon|Incinerate,Astonish
+Blastoise|Bite,Water Gun,Rollout
+Blaziken|Counter,Fire Spin,Ember
+Blipbug|Struggle Bug
+Blissey|Pound,Zen Headbutt
+Blitzle|Quick Attack,Spark
+Boldore|Mud Slap,Smack Down
+Boltund|Spark,Bite,Volt Switch
+Bombirdier|Wing Attack,Rock Throw,Sucker Punch
+Bonsly|Counter,Rock Throw
+Bouffalant|Zen Headbutt,Mud Shot
+Bounsweet|Razor Leaf,Charm
+Braixen|Scratch,Ember
+Brambleghast|Hex,Bullet Seed
+Bramblin|Astonish,Bullet Seed
+Braviary|Steel Wing,Air Slash
+Breloom|Bullet Seed,Counter,Force Palm
+Brionne|Charm,Water Gun
+Bronzong|Confusion,Feint Attack,Metal Sound
+Bronzor|Confusion,Tackle
+Brute Bonnet|Splash
+Bruxish|Water Gun,Confusion,Bite
+Budew|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Razor Leaf
+Buizel|Quick Attack,Water Gun
+Bulbasaur|Tackle,Vine Whip
+Buneary|Pound,Quick Attack
+Bunnelby|Mud Slap,Quick Attack
+Butterfree|Bug Bite,Confusion,Struggle Bug
+Buzzwole|Counter,Poison Jab
+Cacnea|Poison Sting,Sucker Punch,Sand Attack
+Cacturne|Poison Jab,Sucker Punch,Sand Attack
+Calyrex|Pound,Confusion
+Camerupt|Ember,Rock Smash,Incinerate
+Capsakid|Leafage,Razor Leaf
+Carbink|Tackle,Rock Throw
+Carkol|Smack Down,Tackle
+Carnivine|Bite,Vine Whip
+Carracosta|Water Gun,Rock Throw,Low Kick
+Carvanha|Bite,Snarl
+Cascoon|Bug Bite,Poison Sting
+Castform|Hex,Tackle
+Caterpie|Bug Bite,Tackle
+Celebi|Charge Beam,Confusion,Magical Leaf
+Celesteela|Air Slash,Smack Down
+Centiskorch|Bug Bite,Ember
+Ceruledge|Ember,Incinerate
+Cetitan|Ice Shard,Tackle,Powder Snow
+Cetoddle|Ice Shard,Tackle,Powder Snow
+Chandelure|Hex,Fire Spin,Incinerate,Astonish
+Chansey|Pound,Zen Headbutt
+Charcadet|Ember,Incinerate
+Charizard|Air Slash,Ember,Fire Spin,Wing Attack,Dragon Breath
+Charjabug|Bug Bite,Spark,Volt Switch
+Charmander|Ember,Scratch
+Charmeleon|Ember,Fire Fang,Scratch
+Chatot|Peck,Steel Wing
+Cherubi|Bullet Seed,Tackle
+Chesnaught|Low Kick,Smack Down,Vine Whip
+Chespin|Take Down,Vine Whip
+Chewtle|Water Gun,Bite
+Chi-Yu|Incinerate,Snarl
+Chien-Pao|Powder Snow,Snarl
+Chikorita|Tackle,Vine Whip,Magical Leaf
+Chimchar|Ember,Scratch
+Chimecho|Astonish,Extrasensory
+Chinchou|Bubble,Spark
+Chingling|Astonish,Zen Headbutt
+Cinccino|Pound,Charm
+Cinderace|Tackle,Fire Spin
+Clamperl|Water Gun
+Clauncher|Water Gun,Smack Down
+Clawitzer|Water Gun,Smack Down
+Claydol|Confusion,Extrasensory,Mud Slap
+Clefable|Charge Beam,Pound,Zen Headbutt,Charm,Fairy Wind
+Clefairy|Pound,Zen Headbutt
+Cleffa|Pound,Zen Headbutt
+Clobbopus|Rock Smash
+Clodsire|Poison Sting,Mud Shot
+Cloyster|Frost Breath,Ice Shard
+Coalossal|Smack Down,Fire Spin
+Cobalion|Metal Claw,Zen Headbutt,Double Kick
+Cofagrigus|Astonish,Zen Headbutt,Shadow Claw
+Combee|Bug Bite
+Combusken|Ember,Peck
+Comfey|Vine Whip,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water)
+Conkeldurr|Counter,Poison Jab,Force Palm
+Copperajah|Tackle,Rock Smash
+Corphish|Bubble,Rock Smash
+Corsola|Bubble,Tackle
+Corviknight|Steel Wing,Air Slash,Sand Attack
+Corvisquire|Peck,Air Slash,Sand Attack
+Cosmoem|Splash
+Cosmog|Splash
+Cottonee|Charm,Razor Leaf
+Crabominable|Rock Smash,Bubble
+Crabrawler|Rock Smash,Bubble
+Cradily|Acid,Infestation,Bullet Seed
+Cramorant|Peck,Water Gun
+Cranidos|Take Down,Zen Headbutt
+Crawdaunt|Snarl,Waterfall
+Cresselia|Confusion,Psycho Cut
+Croagunk|Poison Jab,Poison Sting,Mud Shot
+Crobat|Air Slash,Bite,Gust
+Crocalor|Incinerate,Bite
+Croconaw|Scratch,Water Gun
+Crustle|Fury Cutter,Smack Down
+Cryogonal|Ice Shard,Frost Breath
+Cubchoo|Powder Snow,Charm
+Cubone|Mud Slap,Rock Smash
+Cufant|Tackle,Rock Smash
+Cursola|Astonish,Tackle
+Cutiefly|Fairy Wind,Struggle Bug
+Cyclizar|Dragon Tail,Take Down
+Cyndaquil|Ember,Tackle
+Dachsbun|Charm,Bite,Fire Fang
+Darkrai|Feint Attack,Snarl,Sucker Punch
+Dartrix|Peck,Razor Leaf,Leafage,Magical Leaf
+Darumaka|Tackle,Fire Fang
+Decidueye|Astonish,Razor Leaf,Leafage,Magical Leaf
+Dedenne|Tackle,Thunder Shock
+Deerling|Tackle,Take Down
+Deino|Tackle,Dragon Breath
+Delcatty|Charm,Feint Attack,Zen Headbutt
+Delibird|Present,Quick Attack
+Delphox|Scratch,Fire Spin,Zen Headbutt
+Deoxys|Charge Beam,Zen Headbutt
+Dewgong|Frost Breath,Ice Shard,Iron Tail
+Dewott|Fury Cutter,Water Gun
+Dewpider|Infestation,Bug Bite
+Dhelmise|Astonish,Shadow Claw,Metal Sound
+Dialga|Dragon Breath,Metal Claw
+Diancie|Tackle,Rock Throw
+Diggersby|Mud Shot,Quick Attack
+Diglett|Mud Shot,Mud Slap,Scratch
+Dipplin|Bullet Seed,Dragon Tail,Rollout
+Dodrio|Feint Attack,Steel Wing,Peck
+Doduo|Peck,Quick Attack
+Dolliv|Razor Leaf,Tackle,Magical Leaf
+Dondozo|Waterfall,Water Gun
+Donphan|Counter,Mud Slap,Tackle,Charm
+Dottler|Struggle Bug,Confusion
+Doublade|Psycho Cut,Tackle,Shadow Claw
+Dracovish|Dragon Breath,Water Gun
+Dracozolt|Dragon Tail,Thunder Shock
+Dragalge|Water Gun,Acid,Dragon Tail
+Dragapult|Astonish,Dragon Tail
+Dragonair|Dragon Breath,Iron Tail
+Dragonite|Dragon Breath,Dragon Tail,Steel Wing
+Drakloak|Astonish,Dragon Tail
+Drampa|Dragon Breath,Extrasensory
+Drapion|Bite,Infestation,Poison Sting,Ice Fang
+Dratini|Dragon Breath,Iron Tail
+Drednaw|Waterfall,Bite
+Dreepy|Astonish,Quick Attack
+Drifblim|Astonish,Hex
+Drifloon|Astonish,Hex
+Drilbur|Scratch,Mud Slap
+Drizzile|Pound,Water Gun
+Drowzee|Confusion,Pound
+Druddigon|Dragon Tail,Bite
+Dubwool|Tackle,Take Down,Double Kick
+Ducklett|Water Gun,Wing Attack
+Dudunsparce|Bite,Astonish,Rollout,Dragon Tail
+Dugtrio|Mud Shot,Mud Slap,Sucker Punch
+Dunsparce|Astonish,Bite,Rollout
+Duosion|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Zen Headbutt
+Duraludon|Dragon Tail,Metal Claw
+Durant|Bug Bite,Metal Claw
+Dusclops|Feint Attack,Hex
+Dusknoir|Astonish,Hex
+Duskull|Astonish,Hex
+Dustox|Confusion,Struggle Bug
+Dwebble|Cut,Smack Down
+Eelektrik|Acid,Spark,Volt Switch
+Eelektross|Acid,Spark,Volt Switch
+Eevee|Quick Attack,Tackle
+Eiscue|Powder Snow
+Ekans|Acid,Poison Sting
+Eldegoss|Razor Leaf,Bullet Seed
+Electabuzz|Low Kick,Thunder Shock,Karate Chop
+Electivire|Low Kick,Thunder Shock
+Electrike|Quick Attack,Spark
+Electrode|Spark,Tackle,Volt Switch
+Elekid|Low Kick,Thunder Shock
+Elgyem|Confusion,Astonish
+Emboar|Low Kick,Ember
+Emolga|Thunder Shock,Quick Attack
+Empoleon|Metal Claw,Waterfall,Steel Wing,Metal Sound
+Entei|Fire Fang,Fire Spin
+Escavalier|Counter,Bug Bite
+Espathra|Peck,Confusion
+Espeon|Confusion,Zen Headbutt
+Espurr|Confusion,Scratch
+Eternatus|Dragon Tail,Poison Jab
+Excadrill|Metal Claw,Mud Slap,Mud Shot
+Exeggcute|Bullet Seed,Confusion
+Exeggutor|Bullet Seed,Confusion,Extrasensory,Zen Headbutt
+Exploud|Astonish,Bite
+Falinks|Rock Smash,Counter
+Farfetch’d|Air Slash,Cut,Fury Cutter
+Farigiraf|Tackle,Confusion,Double Kick
+Fearow|Peck,Steel Wing
+Feebas|Splash,Tackle
+Fennekin|Scratch,Ember
+Feraligatr|Bite,Water Gun,Waterfall,Ice Fang,Shadow Claw
+Ferroseed|Tackle,Metal Claw
+Ferrothorn|Bullet Seed,Metal Claw
+Fezandipiti|Poison Jab,Charm
+Fidough|Charm,Bite
+Finizen|Waterfall,Charm
+Finneon|Pound,Water Gun
+Flaaffy|Charge Beam,Tackle,Thunder Shock
+Flamigo|Wing Attack,Double Kick,Peck
+Flapple|Bullet Seed,Dragon Breath
+Flareon|Ember,Fire Spin
+Fletchinder|Peck,Ember,Steel Wing
+Fletchling|Peck,Quick Attack
+Flittle|Peck,Confusion
+Floatzel|Water Gun,Waterfall
+Floette|Vine Whip,Tackle
+Floragato|Leafage,Charm
+Florges|Vine Whip,Tackle,Razor Leaf,Fairy Wind
+Flutter Mane|Splash
+Flygon|Dragon Tail,Mud Shot,Sand Attack
+Fomantis|Razor Leaf,Fury Cutter,Leafage
+Foongus|Astonish,Feint Attack
+Forretress|Bug Bite,Struggle Bug,Volt Switch
+Fraxure|Dragon Tail,Iron Tail
+Frigibax|Dragon Breath,Ice Fang
+Frillish|Bubble,Hex
+Froakie|Pound,Bubble
+Frogadier|Pound,Bubble
+Froslass|Hex,Powder Snow
+Frosmoth|Powder Snow,Bug Bite
+Fuecoco|Incinerate,Bite
+Furfrou|Take Down,Bite,Sucker Punch,Sand Attack
+Furret|Quick Attack,Sucker Punch
+Gabite|Mud Shot,Take Down
+Gallade|Confusion,Low Kick,Charm,Psycho Cut
+Galvantula|Volt Switch,Fury Cutter
+Garbodor|Infestation,Take Down
+Garchomp|Dragon Tail,Mud Shot
+Gardevoir|Charge Beam,Confusion,Charm,Magical Leaf
+Garganacl|Smack Down,Mud Shot
+Gastly|Astonish,Lick,Sucker Punch
+Gastrodon|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Mud Slap
+Genesect|Metal Claw,Fury Cutter
+Gengar|Hex,Lick,Shadow Claw,Sucker Punch
+Geodude|Rock Throw,Tackle
+Gholdengo|Astonish,Hex
+Gible|Mud Shot,Take Down
+Gigalith|Mud Slap,Smack Down,Lock On
+Gimmighoul|Astonish
+Girafarig|Confusion,Tackle,Double Kick
+Glaceon|Frost Breath,Ice Shard
+Glalie|Frost Breath,Ice Shard,Rollout,Powder Snow
+Glameow|Quick Attack,Scratch
+Glastrier|Tackle,Take Down
+Gligar|Fury Cutter,Wing Attack
+Glimmet|Rock Throw,Smack Down
+Glimmora|Rock Throw,Smack Down
+Gliscor|Fury Cutter,Wing Attack,Sand Attack
+Gloom|Acid,Razor Leaf
+Gogoat|Zen Headbutt,Rock Smash,Vine Whip
+Golbat|Bite,Wing Attack
+Goldeen|Mud Shot,Peck
+Golduck|Confusion,Water Gun
+Golem|Mud Shot,Mud Slap,Rock Throw
+Golett|Astonish,Mud Slap
+Golisopod|Fury Cutter,Metal Claw,Waterfall,Shadow Claw
+Golurk|Astonish,Mud Slap
+Goodra|Water Gun,Dragon Breath
+Goomy|Water Gun,Tackle
+Gorebyss|Confusion,Water Gun
+Gossifleur|Razor Leaf,Bullet Seed
+Gothita|Pound,Confusion
+Gothitelle|Charm,Confusion
+Gothorita|Pound,Confusion
+Gouging Fire|Splash
+Grafaiai|Mud Slap,Poison Jab,Scratch
+Granbull|Bite,Snarl,Charm
+Grapploct|Rock Smash,Waterfall
+Graveler|Mud Shot,Mud Slap,Rock Throw
+Great Tusk|Splash
+Greavard|Lick,Bite
+Greedent|Tackle,Bite,Bullet Seed,Mud Shot
+Greninja|Feint Attack,Bubble,Water Shuriken
+Grimer|Acid,Mud Slap,Poison Jab
+Grimmsnarl|Bite,Sucker Punch,Low Kick
+Grookey|Scratch,Razor Leaf
+Grotle|Bite,Razor Leaf
+Groudon|Dragon Tail,Mud Shot
+Grovyle|Bullet Seed,Quick Attack
+Growlithe|Bite,Ember
+Grubbin|Bug Bite,Spark
+Grumpig|Charge Beam,Extrasensory,Psywave
+Gulpin|Pound,Rock Smash
+Gumshoos|Take Down,Bite
+Gurdurr|Low Kick,Poison Jab
+Guzzlord|Snarl,Dragon Tail
+Gyarados|Bite,Dragon Breath,Dragon Tail,Waterfall
+Hakamo-o|Tackle,Dragon Tail
+Happiny|Pound,Zen Headbutt
+Hariyama|Bullet Punch,Counter,Force Palm
+Hatenna|Confusion,Charm
+Hatterene|Confusion,Charm,Psycho Cut
+Hattrem|Confusion,Charm
+Haunter|Astonish,Lick,Shadow Claw
+Hawlucha|Low Kick,Poison Jab
+Haxorus|Dragon Tail,Counter
+Heatmor|Lick,Fire Spin
+Heatran|Bug Bite,Fire Spin
+Heliolisk|Quick Attack,Volt Switch,Mud Slap
+Helioptile|Quick Attack,Thunder Shock
+Heracross|Counter,Struggle Bug,Fury Cutter
+Herdier|Lick,Take Down,Sand Attack
+Hippopotas|Bite,Tackle,Sand Attack
+Hippowdon|Bite,Fire Fang,Thunder Fang,Ice Fang,Sand Attack
+Hitmonchan|Bullet Punch,Counter,Rock Smash
+Hitmonlee|Low Kick,Rock Smash,Double Kick
+Hitmontop|Counter,Rock Smash
+Ho-Oh|Extrasensory,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Steel Wing,Incinerate
+Honchkrow|Peck,Snarl
+Honedge|Tackle,Psycho Cut
+Hoopa|Confusion,Astonish
+Hoothoot|Feint Attack,Peck
+Hoppip|Bullet Seed,Tackle
+Horsea|Bubble,Water Gun
+Houndoom|Fire Fang,Snarl,Incinerate
+Houndour|Ember,Feint Attack
+Houndstone|Lick,Bite
+Huntail|Bite,Water Gun
+Hydrapple|Bullet Seed,Dragon Tail,Rollout
+Hydreigon|Bite,Dragon Breath
+Hypno|Confusion,Zen Headbutt
+Igglybuff|Feint Attack,Pound
+Illumise|Struggle Bug,Tackle,Infestation
+Impidimp|Bite,Sucker Punch
+Incineroar|Snarl,Fire Fang,Double Kick
+Infernape|Fire Spin,Rock Smash
+Inkay|Peck,Tackle,Psywave
+Inteleon|Pound,Water Gun
+Iron Boulder|Splash
+Iron Bundle|Splash
+Iron Crown|Splash
+Iron Hands|Splash
+Iron Jugulis|Splash
+Iron Leaves|Splash
+Iron Moth|Splash
+Iron Thorns|Splash
+Iron Treads|Splash
+Iron Valiant|Splash
+Ivysaur|Razor Leaf,Vine Whip
+Jangmo-o|Tackle,Dragon Tail
+Jellicent|Bubble,Hex
+Jigglypuff|Feint Attack,Pound
+Jirachi|Charge Beam,Confusion
+Jolteon|Thunder Shock,Volt Switch
+Joltik|Charge Beam,Sucker Punch
+Jumpluff|Bullet Seed,Infestation,Fairy Wind
+Jynx|Confusion,Frost Breath,Pound
+Kabuto|Mud Shot,Scratch
+Kabutops|Fury Cutter,Mud Shot,Rock Smash,Waterfall
+Kadabra|Confusion,Psycho Cut
+Kakuna|Bug Bite,Poison Sting
+Kangaskhan|Low Kick,Mud Slap
+Karrablast|Peck,Fury Cutter
+Kartana|Air Slash,Razor Leaf,Fury Cutter
+Kecleon|Lick,Sucker Punch
+Kilowattrel|Thunder Shock,Air Slash
+Kingambit|Snarl,Metal Claw,Metal Sound,Low Kick
+Kingdra|Dragon Breath,Water Gun,Waterfall
+Kingler|Bubble,Metal Claw,Mud Shot
+Kirlia|Charge Beam,Confusion,Magical Leaf
+Klang|Thunder Shock,Charge Beam,Metal Sound
+Klawf|Rock Throw,Mud Slap
+Kleavor|Quick Attack,Air Slash,Fury Cutter
+Klefki|Astonish,Tackle
+Klink|Volt Switch,Charge Beam,Metal Sound
+Klinklang|Thunder Shock,Charge Beam,Metal Sound
+Koffing|Acid,Infestation,Tackle
+Komala|Rollout,Yawn
+Kommo-o|Poison Jab,Dragon Tail,Metal Sound
+Koraidon|Rock Smash,Dragon Tail
+Krabby|Bubble,Mud Shot
+Kricketot|Bug Bite,Struggle Bug
+Kricketune|Fury Cutter,Struggle Bug
+Krokorok|Bite,Mud Slap
+Krookodile|Snarl,Mud Slap
+Kubfu|Rock Smash,Counter
+Kyogre|Waterfall
+Kyurem|Dragon Breath,Steel Wing
+Lairon|Iron Tail,Metal Claw,Metal Sound
+Lampent|Astonish,Ember
+Lanturn|Charge Beam,Water Gun,Spark
+Lapras|Frost Breath,Ice Shard,Water Gun,Psywave
+Larvesta|Ember,Bug Bite
+Larvitar|Bite,Rock Smash
+Latias|Dragon Breath,Zen Headbutt,Charm
+Latios|Dragon Breath,Zen Headbutt
+Leafeon|Quick Attack,Razor Leaf,Bullet Seed
+Leavanny|Razor Leaf,Bug Bite,Shadow Claw
+Lechonk|Tackle,Take Down
+Ledian|Bug Bite,Struggle Bug,Counter,Rollout
+Ledyba|Bug Bite,Tackle
+Lickilicky|Lick,Zen Headbutt,Rollout
+Lickitung|Lick,Zen Headbutt
+Liepard|Charm,Snarl
+Lileep|Acid,Infestation,Bullet Seed
+Lilligant|Charm,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Magical Leaf
+Lillipup|Tackle,Take Down,Sand Attack
+Linoone|Shadow Claw,Tackle,Sand Attack
+Litleo|Fire Fang,Tackle,Ember,Incinerate
+Litten|Scratch,Ember
+Litwick|Astonish,Ember
+Lokix|Bug Bite,Sucker Punch,Counter
+Lombre|Bubble,Razor Leaf
+Lopunny|Low Kick,Pound,Double Kick
+Lotad|Razor Leaf,Water Gun
+Loudred|Bite,Rock Smash
+Lucario|Bullet Punch,Counter,Force Palm
+Ludicolo|Bubble,Razor Leaf,Astonish
+Lugia|Dragon Tail,Extrasensory
+Lumineon|Water Gun,Waterfall,Gust
+Lunala|Confusion,Air Slash,Shadow Claw
+Lunatone|Confusion,Rock Throw,Psywave
+Lurantis|Razor Leaf,Fury Cutter,Leafage
+Luvdisc|Splash,Water Gun
+Luxio|Bite,Spark
+Luxray|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Snarl,Spark
+Mabosstiff|Snarl,Bite
+Machamp|Bullet Punch,Counter,Karate Chop
+Machoke|Karate Chop,Low Kick
+Machop|Karate Chop,Low Kick,Rock Smash
+Magby|Ember,Karate Chop
+Magcargo|Ember,Rock Throw,Incinerate
+Magikarp|Splash
+Magmar|Ember,Karate Chop
+Magmortar|Fire Spin,Karate Chop
+Magnemite|Spark,Thunder Shock,Volt Switch,Metal Sound
+Magneton|Charge Beam,Spark,Thunder Shock,Volt Switch,Metal Sound
+Magnezone|Charge Beam,Spark,Volt Switch,Metal Sound
+Makuhita|Rock Smash,Tackle
+Malamar|Peck,Psycho Cut,Psywave
+Mamoswine|Mud Slap,Powder Snow
+Manaphy|Bubble,Waterfall
+Mandibuzz|Snarl,Air Slash
+Manectric|Charge Beam,Snarl,Thunder Fang
+Mankey|Karate Chop,Scratch
+Mantine|Bubble,Bullet Seed,Wing Attack
+Mantyke|Bubble,Tackle
+Maractus|Bullet Seed,Poison Jab
+Mareanie|Poison Sting,Bite
+Mareep|Tackle,Thunder Shock
+Marill|Bubble,Tackle
+Marowak|Mud Slap,Rock Smash
+Marshadow|Sucker Punch,Counter,Poison Jab,Shadow Claw
+Marshtomp|Mud Shot,Water Gun
+Maschiff|Snarl,Bite
+Masquerain|Air Slash,Infestation
+Maushold|Take Down,Mud Shot,Bullet Seed
+Mawile|Astonish,Bite,Fire Fang,Ice Fang,Fairy Wind
+Medicham|Counter,Psycho Cut
+Meditite|Confusion,Rock Smash
+Meganium|Razor Leaf,Vine Whip,Magical Leaf
+Melmetal|Thunder Shock
+Meltan|Thunder Shock
+Meowscarada|Leafage,Charm
+Meowth|Bite,Scratch
+Mesprit|Confusion,Extrasensory
+Metagross|Bullet Punch,Zen Headbutt,Fury Cutter,Shadow Claw
+Metang|Metal Claw,Zen Headbutt,Fury Cutter
+Metapod|Bug Bite,Tackle
+Mew|Charge Beam,Cut,Dragon Tail,Frost Breath,Infestation,Poison Jab,Pound,Rock Smash,Shadow Claw,Snarl,Steel Wing,Struggle Bug,Volt Switch,Waterfall
+Mewtwo|Confusion,Psycho Cut,Counter
+Mienfoo|Low Kick,Pound
+Mienshao|Low Kick,Poison Jab,Force Palm
+Mightyena|Bite,Fire Fang,Thunder Fang,Ice Fang,Sucker Punch
+Milcery|Tackle,Charm
+Milotic|Dragon Tail,Waterfall
+Miltank|Tackle,Zen Headbutt,Rollout
+Mime Jr.|Confusion,Pound
+Mimikyu|Shadow Claw,Hex
+Minccino|Pound,Charm
+Minun|Quick Attack,Spark
+Miraidon|Thunder Shock,Dragon Tail
+Misdreavus|Astonish,Hex,Psywave
+Mismagius|Hex,Sucker Punch,Magical Leaf,Psywave
+Moltres|Fire Spin,Wing Attack
+Monferno|Ember,Rock Smash
+Morelull|Astonish
+Morgrem|Bite,Sucker Punch
+Mothim|Air Slash,Bug Bite
+Mr. Mime|Confusion,Zen Headbutt,Magical Leaf,Psywave
+Mr. Rime|Confusion,Zen Headbutt,Ice Shard
+Mudbray|Mud Slap,Rock Smash
+Mudkip|Tackle,Water Gun
+Mudsdale|Mud Slap,Rock Smash
+Muk|Acid,Infestation,Lick,Poison Jab
+Munchlax|Lick,Tackle
+Munkidori|Poison Jab,Confusion
+Munna|Zen Headbutt,Charge Beam
+Murkrow|Feint Attack,Peck
+Musharna|Zen Headbutt,Charge Beam
+Nacli|Rock Throw,Mud Shot
+Naclstack|Smack Down,Mud Shot
+Naganadel|Poison Jab,Air Slash
+Natu|Peck,Quick Attack
+Necrozma|Metal Claw,Psycho Cut,Shadow Claw
+Nickit|Quick Attack,Snarl,Sucker Punch
+Nidoking|Fury Cutter,Iron Tail,Poison Jab,Double Kick,Poison Sting
+Nidoqueen|Bite,Poison Jab,Poison Sting,Mud Slap
+Nidorina|Bite,Poison Sting
+Nidorino|Poison Jab,Poison Sting
+Nihilego|Acid,Pound,Poison Jab
+Nincada|Bug Bite,Scratch
+Ninetales|Ember,Feint Attack,Fire Spin
+Ninjask|Fury Cutter,Metal Claw
+Noctowl|Extrasensory,Wing Attack
+Noibat|Wing Attack,Bite
+Noivern|Air Slash,Bite
+Nosepass|Rock Throw,Spark
+Numel|Ember,Tackle
+Nuzleaf|Feint Attack,Razor Leaf
+Nymble|Bug Bite,Struggle Bug
+Obstagoon|Counter,Lick
+Octillery|Mud Shot,Water Gun,Lock On
+Oddish|Acid,Razor Leaf
+Ogerpon|Vine Whip,Magical Leaf,Double Kick
+Oinkologne|Tackle,Take Down,Mud Slap
+Okidogi|Poison Jab,Force Palm
+Omanyte|Mud Shot,Water Gun
+Omastar|Mud Shot,Rock Throw,Water Gun
+Onix|Rock Throw,Tackle
+Oranguru|Confusion,Zen Headbutt,Yawn
+Orbeetle|Struggle Bug,Confusion,Psycho Cut
+Orthworm|Iron Tail,Mud Slap
+Oshawott|Tackle,Water Gun
+Overqwil|Poison Sting,Poison Jab
+Pachirisu|Spark,Volt Switch
+Palafin|Waterfall,Charm,Counter
+Palkia|Dragon Breath,Dragon Tail
+Palossand|Astonish,Mud Shot,Sand Attack
+Palpitoad|Mud Shot,Bubble
+Pancham|Low Kick,Tackle
+Pangoro|Low Kick,Snarl,Bullet Punch,Karate Chop
+Panpour|Scratch,Water Gun
+Pansage|Scratch,Vine Whip
+Pansear|Scratch,Fire Spin
+Paras|Bug Bite,Scratch
+Parasect|Bug Bite,Fury Cutter,Struggle Bug
+Passimian|Counter,Rock Smash,Take Down
+Patrat|Tackle,Bite
+Pawmi|Spark,Charge Beam,Thunder Shock
+Pawmo|Spark,Charge Beam,Thunder Shock
+Pawmot|Spark,Charge Beam,Low Kick,Thunder Shock
+Pawniard|Scratch,Fury Cutter
+Pecharunt|Astonish
+Pelipper|Water Gun,Wing Attack
+Perrserker|Metal Claw,Shadow Claw,Metal Sound
+Persian|Feint Attack,Scratch
+Petilil|Charm,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water)
+Phanpy|Rock Smash,Tackle
+Phantump|Astonish,Tackle
+Pheromosa|Bug Bite,Low Kick
+Phione|Bubble,Waterfall
+Pichu|Quick Attack,Thunder Shock
+Pidgeot|Air Slash,Steel Wing,Wing Attack,Gust
+Pidgeotto|Steel Wing,Wing Attack
+Pidgey|Quick Attack,Tackle
+Pidove|Quick Attack,Air Slash
+Pignite|Tackle,Ember
+Pikachu|Present,Quick Attack,Thunder Shock
+Pikipek|Peck,Rock Smash
+Piloswine|Ice Shard,Powder Snow
+Pincurchin|Thunder Shock,Water Gun,Poison Jab
+Pineco|Bug Bite,Tackle
+Pinsir|Bug Bite,Fury Cutter,Rock Smash
+Piplup|Bubble,Pound
+Plusle|Quick Attack,Spark
+Poipole|Poison Jab,Peck
+Politoed|Bubble,Mud Shot
+Poliwag|Bubble,Mud Shot
+Poliwhirl|Bubble,Mud Shot
+Poliwrath|Bubble,Mud Shot,Rock Smash,Counter
+Poltchageist|Astonish,Magical Leaf
+Polteageist|Astonish,Sucker Punch,Hex
+Ponyta|Ember,Tackle
+Poochyena|Snarl,Tackle
+Popplio|Pound,Water Gun
+Porygon|Charge Beam,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Quick Attack,Tackle,Zen Headbutt
+Porygon-Z|Lock On,Charge Beam,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water)
+Porygon2|Lock On,Charge Beam,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water)
+Primarina|Charm,Waterfall
+Primeape|Counter,Karate Chop,Low Kick
+Prinplup|Bubble,Metal Claw
+Probopass|Rock Throw,Spark
+Psyduck|Water Gun,Zen Headbutt
+Pupitar|Bite,Rock Smash
+Purrloin|Scratch,Sucker Punch
+Purugly|Scratch,Shadow Claw
+Pyroar|Fire Fang,Take Down,Incinerate,Ember
+Pyukumuku|Counter,Soak
+Quagsire|Mud Shot,Water Gun
+Quaquaval|Water Gun,Wing Attack,Low Kick
+Quaxly|Water Gun,Wing Attack
+Quaxwell|Water Gun,Wing Attack
+Quilava|Ember,Tackle
+Quilladin|Low Kick,Vine Whip
+Qwilfish|Poison Sting,Water Gun
+Raboot|Tackle,Fire Spin
+Rabsca|Bug Bite,Confusion
+Raging Bolt|Splash
+Raichu|Spark,Thunder Shock,Volt Switch,Charm
+Raikou|Thunder Shock,Volt Switch
+Ralts|Charge Beam,Confusion
+Rampardos|Smack Down,Zen Headbutt
+Rapidash|Ember,Fire Spin,Low Kick,Incinerate
+Raticate|Bite,Quick Attack
+Rattata|Quick Attack,Tackle
+Rayquaza|Air Slash,Dragon Tail
+Regice|Frost Breath,Rock Smash,Lock On
+Regidrago|Bite,Dragon Breath
+Regieleki|Thunder Shock,Lock On,Volt Switch
+Regigigas|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Zen Headbutt
+Regirock|Rock Smash,Rock Throw,Lock On
+Registeel|Metal Claw,Rock Smash,Lock On
+Relicanth|Water Gun,Zen Headbutt
+Rellor|Bug Bite,Struggle Bug
+Remoraid|Mud Shot,Water Gun
+Reshiram|Dragon Breath,Fire Fang
+Reuniclus|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Zen Headbutt,Charm
+Revavroom|Lick,Poison Jab,Metal Sound
+Rhydon|Mud Slap,Rock Smash
+Rhyhorn|Mud Slap,Rock Smash
+Rhyperior|Mud Slap,Smack Down
+Ribombee|Charm,Fairy Wind,Struggle Bug
+Rillaboom|Scratch,Razor Leaf
+Riolu|Counter,Quick Attack
+Roaring Moon|Splash
+Rockruff|Tackle,Rock Throw
+Roggenrola|Tackle,Smack Down
+Rolycoly|Smack Down,Tackle
+Rookidee|Peck,Air Slash,Sand Attack
+Roselia|Poison Jab,Razor Leaf,Magical Leaf
+Roserade|Poison Jab,Razor Leaf,Bullet Seed,Magical Leaf,Poison Sting
+Rotom|Astonish,Thunder Shock
+Rowlet|Tackle,Razor Leaf,Leafage,Magical Leaf
+Rufflet|Peck,Wing Attack
+Runerigus|Astonish,Shadow Claw
+Sableye|Feint Attack,Shadow Claw
+Salamence|Bite,Dragon Tail,Fire Fang
+Salandit|Ember,Poison Jab
+Salazzle|Incinerate,Poison Jab
+Samurott|Fury Cutter,Waterfall
+Sandaconda|Mud Slap,Mud Shot
+Sandile|Bite,Mud Slap
+Sandshrew|Mud Shot,Scratch,Sand Attack
+Sandslash|Metal Claw,Mud Shot,Sand Attack
+Sandy Shocks|Splash
+Sandygast|Astonish,Mud Shot,Sand Attack
+Sawk|Low Kick,Poison Jab
+Sawsbuck|Feint Attack,Take Down
+Scatterbug|Bug Bite,Tackle
+Sceptile|Bullet Seed,Fury Cutter
+Scizor|Bullet Punch,Fury Cutter
+Scolipede|Bug Bite,Poison Jab,Poison Sting
+Scorbunny|Tackle,Fire Spin
+Scovillain|Leafage,Fire Fang
+Scrafty|Counter,Snarl
+Scraggy|Rock Smash,Feint Attack
+Scream Tail|Splash
+Scyther|Air Slash,Fury Cutter,Steel Wing
+Seadra|Dragon Breath,Water Gun
+Seaking|Peck,Poison Jab,Waterfall
+Sealeo|Powder Snow,Water Gun
+Seedot|Bullet Seed,Quick Attack
+Seel|Ice Shard,Lick,Water Gun
+Seismitoad|Mud Shot,Bubble
+Sentret|Quick Attack,Scratch
+Serperior|Iron Tail,Vine Whip
+Servine|Iron Tail,Vine Whip
+Seviper|Iron Tail,Poison Jab
+Sewaddle|Struggle Bug,Bug Bite
+Sharpedo|Bite,Waterfall
+Shedinja|Bug Bite,Shadow Claw,Struggle Bug
+Shelgon|Dragon Breath,Ember
+Shellder|Ice Shard,Tackle
+Shellos|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Mud Slap
+Shelmet|Acid,Infestation
+Shieldon|Iron Tail,Tackle
+Shiftry|Feint Attack,Razor Leaf,Snarl,Bullet Seed
+Shiinotic|Astonish
+Shinx|Spark,Tackle
+Shroodle|Mud Slap,Poison Jab
+Shroomish|Bullet Seed,Tackle
+Shuckle|Rock Throw,Struggle Bug
+Shuppet|Astonish,Feint Attack
+Sigilyph|Air Slash,Zen Headbutt
+Silcoon|Bug Bite,Poison Sting
+Silicobra|Mud Slap,Mud Shot
+Silvally|Take Down,Bite,Air Slash,Snarl,Ice Fang,Thunder Fang,Fire Fang,Metal Sound,Shadow Claw
+Simipour|Bite,Water Gun
+Simisage|Bite,Vine Whip
+Simisear|Bite,Fire Spin
+Sinistcha|Astonish,Magical Leaf
+Sinistea|Astonish,Sucker Punch
+Sirfetch’d|Counter,Fury Cutter
+Sizzlipede|Bug Bite,Ember
+Skarmory|Air Slash,Steel Wing
+Skeledirge|Incinerate,Bite,Hex
+Skiddo|Zen Headbutt,Rock Smash
+Skiploom|Bullet Seed,Tackle
+Skitty|Feint Attack,Tackle
+Skorupi|Infestation,Poison Sting
+Skrelp|Water Gun,Acid
+Skuntank|Bite,Poison Jab
+Skwovet|Tackle,Bite,Bullet Seed
+Slaking|Yawn
+Slakoth|Yawn
+Sliggoo|Water Gun,Tackle,Dragon Breath
+Slither Wing|Splash
+Slowbro|Confusion,Water Gun
+Slowking|Confusion,Water Gun
+Slowpoke|Confusion,Water Gun
+Slugma|Ember,Rock Throw
+Slurpuff|Tackle,Charm,Fairy Wind
+Smeargle|Tackle,Fury Cutter,Bug Bite,Bite,Sucker Punch,Dragon Breath,Thunder Shock,Spark,Low Kick,Karate Chop,Ember,Wing Attack,Peck,Lick,Shadow Claw,Vine Whip,Razor Leaf,Mud Shot,Ice Shard,Frost Breath,Quick Attack,Scratch,Pound,Cut,Poison Jab,Acid,Psycho Cut,Rock Throw,Metal Claw,Bullet Punch,Water Gun,Splash,Mud Slap,Zen Headbutt,Confusion,Poison Sting,Bubble,Feint Attack,Steel Wing,Fire Fang,Rock Smash,Counter,Powder Snow,Charge Beam,Volt Switch,Dragon Tail,Air Slash,Infestation,Struggle Bug,Astonish,Hex,Iron Tail,Fire Spin,Bullet Seed,Extrasensory,Snarl,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Take Down,Waterfall,Yawn,Present,Charm,Lock On,Thunder Fang,Ice Fang,Gust,Incinerate
+Smoliv|Razor Leaf,Tackle
+Smoochum|Frost Breath,Pound,Powder Snow
+Sneasel|Feint Attack,Ice Shard
+Sneasler|Rock Smash,Poison Jab,Shadow Claw
+Snivy|Tackle,Vine Whip
+Snom|Powder Snow,Struggle Bug
+Snorlax|Lick,Zen Headbutt,Yawn,Psywave
+Snorunt|Hex,Powder Snow
+Snover|Ice Shard,Powder Snow,Leafage
+Snubbull|Bite,Tackle
+Sobble|Pound,Water Gun
+Solgaleo|Zen Headbutt,Fire Spin
+Solosis|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Zen Headbutt
+Solrock|Confusion,Rock Throw,Psywave
+Spearow|Peck,Quick Attack
+Spectrier|Tackle,Take Down
+Spewpa|Struggle Bug
+Spheal|Rock Smash,Water Gun
+Spidops|Bug Bite,Counter,Shadow Claw
+Spinarak|Bug Bite,Poison Sting
+Spinda|Psycho Cut,Sucker Punch
+Spiritomb|Feint Attack,Sucker Punch
+Spoink|Splash,Zen Headbutt
+Sprigatito|Leafage,Charm
+Spritzee|Charm,Charge Beam
+Squawkabilly|Peck,Air Slash
+Squirtle|Bubble,Tackle
+Stakataka|Rock Throw,Take Down
+Stantler|Tackle,Zen Headbutt
+Staraptor|Quick Attack,Wing Attack,Gust,Sand Attack
+Staravia|Quick Attack,Wing Attack,Sand Attack
+Starly|Quick Attack,Tackle,Sand Attack
+Starmie|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Quick Attack,Tackle,Water Gun,Psywave
+Staryu|Quick Attack,Tackle,Water Gun
+Steelix|Dragon Tail,Iron Tail,Thunder Fang
+Steenee|Razor Leaf,Charm
+Stonjourner|Rock Throw
+Stoutland|Lick,Take Down,Ice Fang,Sand Attack
+Stufful|Tackle,Take Down
+Stunfisk|Thunder Shock,Mud Shot
+Stunky|Bite,Scratch
+Sudowoodo|Counter,Rock Throw,Low Kick
+Suicune|Extrasensory,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Ice Fang,Snarl,Water Gun
+Sunflora|Bullet Seed,Razor Leaf
+Sunkern|Cut,Razor Leaf
+Surskit|Bubble,Bug Bite
+Swablu|Astonish,Peck
+Swadloon|Struggle Bug,Bug Bite
+Swalot|Infestation,Rock Smash,Mud Shot
+Swampert|Mud Shot,Water Gun
+Swanna|Water Gun,Air Slash,Gust
+Swellow|Steel Wing,Wing Attack
+Swinub|Powder Snow,Tackle
+Swirlix|Tackle
+Swoobat|Confusion,Air Slash
+Sylveon|Charm,Quick Attack,Fairy Wind
+Tadbulb|Thunder Shock,Water Gun
+Taillow|Peck,Quick Attack
+Talonflame|Peck,Fire Spin,Steel Wing,Incinerate
+Tandemaus|Take Down,Mud Shot,Bullet Seed
+Tangela|Infestation,Vine Whip
+Tangrowth|Infestation,Vine Whip
+Tapu Bulu|Bullet Seed,Rock Smash
+Tapu Fini|Water Gun,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water)
+Tapu Koko|Volt Switch,Quick Attack
+Tapu Lele|Confusion,Astonish
+Tarountula|Bug Bite,Struggle Bug
+Tauros|Tackle,Zen Headbutt
+Teddiursa|Lick,Scratch
+Tentacool|Bubble,Poison Sting
+Tentacruel|Acid,Poison Jab,Poison Sting
+Tepig|Tackle,Ember
+Terapagos|Splash
+Terrakion|Smack Down,Zen Headbutt,Double Kick
+Thievul|Quick Attack,Snarl,Sucker Punch
+Throh|Low Kick,Zen Headbutt
+Thwackey|Scratch,Razor Leaf
+Timburr|Low Kick,Pound
+Ting-Lu|Mud Shot,Snarl
+Tinkatink|Fairy Wind,Rock Smash
+Tinkaton|Fairy Wind,Rock Smash
+Tinkatuff|Fairy Wind,Rock Smash
+Tirtouga|Water Gun,Bite
+Toedscool|Mud Slap,Mud Shot
+Toedscruel|Mud Slap,Mud Shot
+Togedemaru|Thunder Shock,Spark
+Togekiss|Air Slash,Charm,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Peck
+Togepi|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Peck,Zen Headbutt
+Togetic|Fairy Wind,Extrasensory,Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water),Steel Wing,Zen Headbutt
+Torchic|Ember,Scratch
+Torkoal|Ember,Fire Spin
+Torracat|Bite,Ember
+Torterra|Bite,Razor Leaf,Mud Slap
+Totodile|Scratch,Water Gun
+Toucannon|Peck,Rock Smash,Bullet Seed
+Toxapex|Poison Jab,Bite
+Toxel|Acid
+Toxicroak|Counter,Poison Jab,Mud Shot,Poison Sting
+Toxtricity|Acid,Spark,Poison Jab
+Tranquill|Air Slash,Steel Wing
+Trapinch|Mud Shot,Struggle Bug,Sand Attack
+Treecko|Bullet Seed,Pound
+Trevenant|Shadow Claw,Sucker Punch
+Tropius|Air Slash,Razor Leaf
+Trubbish|Pound,Take Down
+Trumbeak|Peck,Rock Smash
+Tsareena|Razor Leaf,Charm,Magical Leaf
+Turtonator|Ember,Fire Spin,Incinerate
+Turtwig|Razor Leaf,Tackle
+Tympole|Mud Shot,Bubble
+Tynamo|Tackle,Spark
+Type: Null|Tackle,Take Down
+Typhlosion|Ember,Shadow Claw,Incinerate
+Tyranitar|Bite,Iron Tail,Smack Down,Dragon Breath
+Tyrantrum|Dragon Tail,Charm,Rock Throw
+Tyrogue|Rock Smash,Tackle
+Tyrunt|Dragon Tail,Tackle
+Umbreon|Feint Attack,Snarl
+Unfezant|Air Slash,Steel Wing
+Unown|Hidden Power (Bug),Hidden Power (Dark),Hidden Power (Dragon),Hidden Power (Electric),Hidden Power (Fighting),Hidden Power (Fire),Hidden Power (Flying),Hidden Power (Ghost),Hidden Power (Grass),Hidden Power (Ground),Hidden Power (Ice),Hidden Power (Poison),Hidden Power (Psychic),Hidden Power (Rock),Hidden Power (Steel),Hidden Power (Water)
+Ursaluna|Tackle,Rock Smash,Smack Down,Scratch
+Ursaring|Counter,Metal Claw,Shadow Claw
+Uxie|Confusion,Extrasensory
+Vanillish|Frost Breath,Astonish
+Vanillite|Powder Snow,Astonish
+Vanilluxe|Frost Breath,Astonish
+Vaporeon|Water Gun
+Varoom|Lick,Poison Jab,Metal Sound
+Veluza|Ice Fang,Zen Headbutt
+Venipede|Bug Bite,Poison Sting
+Venomoth|Bug Bite,Confusion,Infestation,Psywave
+Venonat|Bug Bite,Confusion
+Venusaur|Razor Leaf,Vine Whip
+Vespiquen|Bug Bite,Poison Sting,Fury Cutter,Air Slash
+Vibrava|Dragon Breath,Mud Shot,Sand Attack
+Victini|Confusion,Quick Attack
+Victreebel|Acid,Razor Leaf,Magical Leaf,Sucker Punch
+Vigoroth|Counter,Scratch
+Vikavolt|Bug Bite,Spark,Mud Slap,Volt Switch
+Vileplume|Acid,Razor Leaf
+Virizion|Quick Attack,Zen Headbutt,Double Kick
+Vivillon|Gust,Struggle Bug
+Volbeat|Struggle Bug,Tackle,Infestation
+Volcanion|Incinerate,Water Gun,Take Down
+Volcarona|Fire Spin,Bug Bite
+Voltorb|Spark,Tackle
+Vullaby|Feint Attack,Air Slash
+Vulpix|Ember,Quick Attack
+Wailmer|Splash,Water Gun,Rollout
+Wailord|Water Gun,Zen Headbutt,Rollout
+Walking Wake|Splash
+Walrein|Frost Breath,Waterfall,Powder Snow
+Wartortle|Bite,Water Gun,Waterfall
+Watchog|Low Kick,Bite
+Wattrel|Thunder Shock,Peck
+Weavile|Feint Attack,Ice Shard,Snarl
+Weedle|Bug Bite,Poison Sting
+Weepinbell|Acid,Bullet Seed,Razor Leaf
+Weezing|Acid,Infestation,Tackle,Rollout
+Whimsicott|Charm,Razor Leaf,Fairy Wind
+Whirlipede|Bug Bite,Poison Sting
+Whiscash|Mud Shot,Water Gun
+Whismur|Astonish,Pound
+Wigglytuff|Feint Attack,Pound,Charm
+Wiglett|Water Gun,Mud Slap
+Wimpod|Struggle Bug
+Wingull|Quick Attack,Water Gun
+Wishiwashi|Water Gun,Waterfall,Iron Tail
+Wo-Chien|Magical Leaf,Snarl
+Wobbuffet|Counter,Splash,Charm
+Woobat|Confusion,Air Slash
+Wooloo|Tackle,Take Down
+Wooper|Mud Shot,Water Gun
+Wugtrio|Water Gun,Mud Slap
+Wurmple|Bug Bite,Tackle
+Wynaut|Counter,Splash
+Wyrdeer|Tackle,Zen Headbutt,Confusion
+Xatu|Air Slash,Feint Attack,Peck
+Xerneas|Tackle,Zen Headbutt,Geomancy
+Xurkitree|Thunder Shock,Spark
+Yamask|Astonish,Zen Headbutt
+Yamper|Spark,Bite
+Yanma|Quick Attack,Wing Attack
+Yanmega|Bug Bite,Wing Attack
+Yungoos|Tackle,Bite
+Yveltal|Sucker Punch,Snarl,Gust
+Zangoose|Fury Cutter,Shadow Claw
+Zapdos|Charge Beam,Thunder Shock
+Zarude|Vine Whip,Bite
+Zebstrika|Low Kick,Spark
+Zekrom|Dragon Breath,Charge Beam
+Zeraora|Spark,Volt Switch
+Zigzagoon|Rock Smash,Tackle,Sand Attack
+Zoroark|Shadow Claw,Snarl,Sucker Punch
+Zorua|Scratch,Feint Attack
+Zubat|Bite,Quick Attack
+Zweilous|Bite,Dragon Breath

@@ -1,0 +1,995 @@
+Abomasnow|Blizzard,Energy Ball,Outrage,Weather Ball (Ice),Icy Wind,Chilling Water
+Abra|Psyshock,Shadow Ball,Signal Beam
+Absol|Dark Pulse,Megahorn,Thunder,Payback,Brutal Swing
+Accelgor|Bug Buzz,Acid Spray,Signal Beam,Focus Blast,Energy Ball
+Aerodactyl|Ancient Power,Hyper Beam,Iron Head,Rock Slide,Earth Power,Brutal Swing
+Aggron|Heavy Slam,Stone Edge,Thunder,Rock Tomb,Meteor Beam,Brick Break
+Aipom|Aerial Ace,Low Sweep,Swift
+Alakazam|Dazzling Gleam,Fire Punch,Focus Blast,Future Sight,Psychic,Shadow Ball
+Alcremie|Dazzling Gleam,Psyshock,Energy Ball
+Alomomola|Hydro Pump,Blizzard,Psychic
+Altaria|Dazzling Gleam,Dragon Pulse,Sky Attack,Moonblast,Flamethrower
+Amaura|Weather Ball (Ice),Ancient Power,Aurora Beam,Thunderbolt
+Ambipom|Aerial Ace,Hyper Beam,Low Sweep
+Amoonguss|Foul Play,Sludge Bomb,Grass Knot
+Ampharos|Dragon Pulse,Focus Blast,Power Gem,Thunder,Zap Cannon,Thunder Punch,Brutal Swing,Trailblaze
+Annihilape|Close Combat,Low Sweep,Night Slash,Ice Punch,Shadow Ball,Rage Fist
+Anorith|Ancient Power,Aqua Jet,Cross Poison
+Appletun|Dragon Pulse,Energy Ball,Outrage,Seed Bomb
+Applin|Struggle
+Araquanid|Bug Buzz,Bubble Beam,Mirror Coat,Water Pulse
+Arbok|Dark Pulse,Gunk Shot,Sludge Wave,Acid Spray,Brutal Swing,Wrap
+Arboliva|Seed Bomb,Energy Ball,Earth Power,Trailblaze
+Arcanine|Bulldoze,Crunch,Fire Blast,Flamethrower,Wild Charge,Psychic Fangs,Scorching Sands
+Arceus|Future Sight,Hyper Beam,Outrage
+Archaludon|Flash Cannon,Dragon Claw,Hyper Beam
+Archen|Dragon Claw,Ancient Power,Crunch
+Archeops|Dragon Claw,Ancient Power,Crunch
+Arctibax|Dragon Claw,Avalanche,Outrage,Icy Wind
+Arctovish|Brine,Avalanche,Ancient Power
+Arctozolt|Discharge,Avalanche,Ancient Power
+Ariados|Cross Poison,Megahorn,Shadow Sneak,Lunge,Trailblaze,Foul Play
+Armaldo|Cross Poison,Rock Blast,Water Pulse,Liquidation,Rock Slide
+Armarouge|Flame Charge,Heat Wave,Flamethrower,Psyshock
+Aromatisse|Moonblast,Thunderbolt,Psychic,Draining Kiss,Psyshock
+Aron|Body Slam,Iron Head,Rock Tomb
+Arrokuda|Crunch,Aqua Jet,Close Combat
+Articuno|Blizzard,Hurricane,Ice Beam,Icy Wind,Ancient Power,Triple Axel
+Audino|Disarming Voice,Dazzling Gleam,Hyper Beam,Body Slam
+Aurorus|Weather Ball (Ice),Ancient Power,Blizzard,Thunderbolt,Hyper Beam,Meteor Beam
+Avalugg|Crunch,Avalanche,Earthquake,Body Slam,Mirror Coat,Icy Wind,Chilling Water
+Axew|Dragon Claw,Aqua Tail,Dragon Pulse
+Azelf|Fire Blast,Future Sight,Swift
+Azumarill|Hydro Pump,Ice Beam,Play Rough
+Azurill|Body Slam,Bubble Beam,Ice Beam
+Bagon|Crunch,Flamethrower,Twister
+Baltoy|Dig,Gyro Ball,Psybeam
+Banette|Dazzling Gleam,Shadow Ball,Thunder
+Barbaracle|Skull Bash,Cross Chop,Stone Edge,Grass Knot,Razor Shell
+Barboach|Aqua Tail,Ice Beam,Mud Bomb,Scald
+Barraskewda|Crunch,Aqua Jet,Close Combat
+Basculin|Aqua Jet,Aqua Tail,Muddy Water
+Bastiodon|Flamethrower,Flash Cannon,Stone Edge
+Baxcalibur|Dragon Claw,Avalanche,Outrage,Blizzard,Icy Wind,Glaive Rush
+Bayleef|Ancient Power,Energy Ball,Grass Knot
+Beartic|Ice Punch,Surf,Play Rough,Liquidation,Brick Break
+Beautifly|Air Cutter,Bug Buzz,Silver Wind
+Beedrill|Aerial Ace,Sludge Bomb,X-Scissor,Fell Stinger,Drill Run
+Beheeyem|Rock Slide,Dark Pulse,Psychic
+Beldum|Iron Head
+Bellibolt|Parabolic Charge,Discharge,Zap Cannon
+Bellossom|Dazzling Gleam,Leaf Blade,Petal Blizzard
+Bellsprout|Power Whip,Sludge Bomb,Wrap
+Bergmite|Crunch,Icy Wind,Mirror Coat
+Bewear|Superpower,Payback,Stomp,Drain Punch
+Bibarel|Hyper Beam,Hyper Fang,Surf
+Bidoof|Crunch,Grass Knot,Hyper Fang,Ice Beam,Thunderbolt,Shadow Ball,Superpower
+Binacle|Ancient Power,Cross Chop,Dig
+Bisharp|Dark Pulse,Iron Head,X-Scissor,Focus Blast
+Blacephalon|Mystical Fire,Shadow Ball,Overheat,Mind Blown
+Blastoise|Flash Cannon,Hydro Cannon,Hydro Pump,Ice Beam,Skull Bash
+Blaziken|Brave Bird,Focus Blast,Overheat,Stone Edge,Blast Burn,Blaze Kick,Aura Sphere
+Blipbug|Struggle
+Blissey|Dazzling Gleam,Hyper Beam,Psychic,Wild Charge
+Blitzle|Flame Charge,Discharge,Thunderbolt
+Boldore|Rock Slide,Bulldoze,Stone Edge
+Boltund|Crunch,Thunder,Dig,Psychic Fangs
+Bombirdier|Payback,Aerial Ace,Fly,Rock Tomb,Drill Run
+Bonsly|Earthquake,Rock Slide,Rock Tomb
+Bouffalant|Megahorn,Stomp,Skull Bash,Earthquake
+Bounsweet|Energy Ball,Draining Kiss
+Braixen|Psyshock,Flamethrower,Flame Charge
+Brambleghast|Shadow Sneak,Night Shade,Power Whip
+Bramblin|Shadow Sneak,Night Shade,Power Whip
+Braviary|Heat Wave,Brave Bird,Rock Slide,Close Combat,Fly
+Breloom|Dynamic Punch,Grass Knot,Seed Bomb,Sludge Bomb
+Brionne|Aqua Jet,Water Pulse,Disarming Voice
+Bronzong|Flash Cannon,Heavy Slam,Psychic,Bulldoze,Psyshock,Payback,Weather Ball (Water)
+Bronzor|Gyro Ball,Heavy Slam,Psyshock,Payback
+Brute Bonnet|Struggle
+Bruxish|Psychic Fangs,Aqua Tail,Crunch,Psyshock
+Budew|Energy Ball,Grass Knot
+Buizel|Aqua Jet,Swift,Water Pulse
+Bulbasaur|Power Whip,Seed Bomb,Sludge Bomb
+Buneary|Fire Punch,Swift
+Bunnelby|Dig,Bulldoze,Earthquake
+Butterfree|Bug Buzz,Psychic,Signal Beam
+Buzzwole|Power-Up Punch,Fell Stinger,Lunge,Superpower
+Cacnea|Brick Break,Grass Knot,Seed Bomb,Payback,Trailblaze
+Cacturne|Dark Pulse,Dynamic Punch,Grass Knot,Payback,Trailblaze
+Calyrex|Psyshock,Psychic,Energy Ball
+Camerupt|Earthquake,Overheat,Solar Beam,Earth Power,Scorching Sands,Rock Tomb
+Capsakid|Leaf Storm,Grass Knot,Seed Bomb
+Carbink|Rock Slide,Moonblast,Power Gem
+Carkol|Rock Blast,Rock Slide,Flame Charge
+Carnivine|Crunch,Energy Ball,Power Whip
+Carracosta|Surf,Ancient Power,Body Slam,Liquidation,Rock Slide
+Carvanha|Aqua Jet,Crunch,Poison Fang
+Cascoon|Struggle
+Castform|Energy Ball,Hurricane,Weather Ball (Rock),Weather Ball (Normal)
+Caterpie|Struggle
+Celebi|Dazzling Gleam,Hyper Beam,Psychic,Seed Bomb,Leaf Storm,Aura Sphere
+Celesteela|Iron Head,Body Slam,Heavy Slam,Bulldoze
+Centiskorch|Heat Wave,Bug Buzz,Crunch,Lunge
+Ceruledge|Flame Charge,Heat Wave,Flamethrower,Shadow Ball
+Cetitan|Body Slam,Avalanche,Heavy Slam,Superpower,Icicle Spear
+Cetoddle|Body Slam,Avalanche,Heavy Slam
+Chandelure|Energy Ball,Shadow Ball,Overheat,Flame Charge,Poltergeist
+Chansey|Dazzling Gleam,Hyper Beam,Psybeam,Psychic
+Charcadet|Flame Charge,Heat Wave,Flamethrower
+Charizard|Blast Burn,Dragon Claw,Fire Blast,Flamethrower,Overheat,Air Cutter
+Charjabug|X-Scissor,Discharge,Crunch
+Charmander|Flame Burst,Flame Charge,Flamethrower
+Charmeleon|Fire Punch,Flame Burst,Flamethrower
+Chatot|Heat Wave,Night Shade,Sky Attack
+Cherubi|Dazzling Gleam,Petal Blizzard,Seed Bomb
+Chesnaught|Gyro Ball,Energy Ball,Superpower,Solar Beam,Frenzy Plant,Thunder Punch
+Chespin|Gyro Ball,Seed Bomb,Body Slam
+Chewtle|Body Slam,Surf
+Chi-Yu|Flame Charge,Dark Pulse,Flame Wheel
+Chien-Pao|Dark Pulse,Avalanche,Blizzard
+Chikorita|Body Slam,Energy Ball,Grass Knot
+Chimchar|Flame Charge,Flame Wheel,Flamethrower
+Chimecho|Energy Ball,Psyshock,Shadow Ball
+Chinchou|Bubble Beam,Thunderbolt,Water Pulse
+Chingling|Psyshock,Shadow Ball,Wrap
+Cinccino|Hyper Beam,Thunderbolt,Aqua Tail
+Cinderace|Flame Charge,Flamethrower,Focus Blast,Pyro Ball,Blast Burn
+Clamperl|Body Slam,Ice Beam,Water Pulse
+Clauncher|Water Pulse,Crabhammer,Aqua Jet
+Clawitzer|Water Pulse,Dark Pulse,Ice Beam,Crabhammer
+Claydol|Earthquake,Gyro Ball,Psychic,Earth Power,Ice Beam,Shadow Ball,Rock Tomb,Scorching Sands
+Clefable|Dazzling Gleam,Meteor Mash,Moonblast,Psychic,Swift,Draining Kiss,Mystical Fire
+Clefairy|Body Slam,Disarming Voice,Moonblast,Swift
+Cleffa|Body Slam,Grass Knot,Psychic,Psyshock,Signal Beam,Swift
+Clobbopus|Brick Break,Superpower,Ice Punch
+Clodsire|Sludge Bomb,Earthquake,Stone Edge,Acid Spray,Water Pulse,Megahorn
+Cloyster|Aurora Beam,Avalanche,Blizzard,Hydro Pump,Icy Wind,Liquidation,Razor Shell
+Coalossal|Rock Blast,Rock Slide,Flame Charge
+Cobalion|Close Combat,Iron Head,Stone Edge,Sacred Sword
+Cofagrigus|Shadow Ball,Dark Pulse,Psychic,Energy Ball
+Combee|Bug Buzz
+Combusken|Flame Charge,Flamethrower,Rock Slide
+Comfey|Petal Blizzard,Grass Knot,Draining Kiss
+Conkeldurr|Dynamic Punch,Focus Blast,Stone Edge,Brutal Swing
+Copperajah|Iron Head,Dig,Play Rough,Heavy Slam
+Corphish|Aqua Jet,Bubble Beam,Vise Grip,Razor Shell,Scald
+Corsola|Bubble Beam,Power Gem,Rock Blast
+Corviknight|Sky Attack,Payback,Iron Head,Air Cutter
+Corvisquire|Sky Attack,Payback
+Cosmoem|Struggle
+Cosmog|Struggle
+Cottonee|Energy Ball,Seed Bomb,Grass Knot
+Crabominable|Power-Up Punch,Crabhammer,Payback,Ice Punch,Brick Break
+Crabrawler|Power-Up Punch,Crabhammer,Payback,Brick Break
+Cradily|Bulldoze,Grass Knot,Stone Edge,Rock Slide,Rock Tomb
+Cramorant|Fly,Hydro Pump,Surf,Dive
+Cranidos|Ancient Power,Bulldoze,Rock Tomb
+Crawdaunt|Bubble Beam,Night Slash,Vise Grip,Crabhammer,Razor Shell,Scald
+Cresselia|Aurora Beam,Future Sight,Moonblast,Grass Knot
+Croagunk|Brick Break,Low Sweep,Sludge Bomb
+Crobat|Air Cutter,Shadow Ball,Sludge Bomb,Cross Poison,Poison Fang
+Crocalor|Flamethrower,Disarming Voice,Crunch
+Croconaw|Crunch,Ice Punch,Water Pulse
+Crustle|Rock Blast,X-Scissor,Rock Slide,Rock Wrecker
+Cryogonal|Aurora Beam,Night Slash,Solar Beam,Water Pulse,Triple Axel
+Cubchoo|Ice Punch,Icy Wind,Play Rough
+Cubone|Bone Club,Bulldoze,Dig
+Cufant|Iron Head,Dig,Play Rough
+Cursola|Rock Blast,Power Gem,Night Shade
+Cutiefly|Dazzling Gleam,Bug Buzz
+Cyclizar|Dragon Claw,Body Slam
+Cyndaquil|Flame Charge,Flamethrower,Swift
+Dachsbun|Body Slam,Play Rough,Psychic Fangs
+Darkrai|Dark Pulse,Focus Blast,Shadow Ball,Sludge Bomb,Foul Play
+Dartrix|Seed Bomb,Energy Ball,Brave Bird
+Darumaka|Fire Punch,Flame Charge
+Decidueye|Shadow Sneak,Energy Ball,Brave Bird,Frenzy Plant,Spirit Shackle
+Dedenne|Discharge,Play Rough,Parabolic Charge
+Deerling|Energy Ball,Seed Bomb,Wild Charge,Trailblaze
+Deino|Dragon Pulse,Crunch,Body Slam
+Delcatty|Disarming Voice,Play Rough,Wild Charge
+Delibird|Aerial Ace,Ice Punch,Icy Wind,Fly,Triple Axel
+Delphox|Psychic,Flamethrower,Flame Charge,Fire Blast,Blast Burn,Mystical Fire,Psyshock
+Deoxys|Hyper Beam,Psycho Boost,Thunderbolt
+Dewgong|Aqua Jet,Aurora Beam,Blizzard,Icy Wind,Water Pulse,Drill Run,Liquidation
+Dewott|Aqua Tail,Water Pulse,X-Scissor
+Dewpider|Water Pulse,Bubble Beam,Mirror Coat
+Dhelmise|Power Whip,Shadow Ball,Heavy Slam,Wrap,Brutal Swing
+Dialga|Draco Meteor,Iron Head,Thunder
+Diancie|Rock Slide,Moonblast,Power Gem
+Diggersby|Dig,Hyper Beam,Earthquake,Fire Punch,Scorching Sands
+Diglett|Dig,Mud Bomb,Rock Tomb
+Dipplin|Dragon Pulse,Outrage,Seed Bomb
+Ditto|Struggle
+Dodrio|Aerial Ace,Air Cutter,Brave Bird,Drill Peck,Trailblaze
+Doduo|Aerial Ace,Brave Bird,Drill Peck,Swift
+Dolliv|Seed Bomb,Energy Ball,Earth Power,Trailblaze
+Dondozo|Outrage,Surf,Hydro Pump,Liquidation
+Donphan|Earthquake,Heavy Slam,Play Rough,Body Slam,Trailblaze
+Dottler|Bug Buzz,Psychic
+Doublade|Iron Head,Gyro Ball,Sacred Sword
+Dracovish|Brine,Dragon Pulse,Ancient Power
+Dracozolt|Discharge,Dragon Pulse,Ancient Power
+Dragalge|Hydro Pump,Aqua Tail,Outrage,Gunk Shot,Focus Blast,Sludge Bomb
+Dragapult|Dragon Pulse,Shadow Ball,Outrage,Breaking Swipe
+Dragonair|Aqua Tail,Dragon Pulse,Wrap,Body Slam
+Dragonite|Draco Meteor,Dragon Claw,Dragon Pulse,Hurricane,Hyper Beam,Outrage,Superpower,Thunder Punch
+Drakloak|Dragon Pulse,Shadow Ball,Outrage
+Drampa|Outrage,Dragon Pulse,Fly,Swift,Heat Wave
+Drapion|Aqua Tail,Crunch,Sludge Bomb,Fell Stinger
+Dratini|Aqua Tail,Twister,Wrap
+Drednaw|Body Slam,Surf,Rock Blast,Crunch
+Dreepy|Struggle
+Drifblim|Icy Wind,Ominous Wind,Shadow Ball,Mystical Fire
+Drifloon|Icy Wind,Ominous Wind,Shadow Ball
+Drilbur|Rock Tomb,Dig,Drill Run
+Drizzile|Water Pulse,Surf
+Drowzee|Psybeam,Psychic,Psyshock
+Druddigon|Dragon Claw,Night Slash,Hyper Beam,Rock Tomb
+Dubwool|Wild Charge,Payback,Body Slam
+Ducklett|Aerial Ace,Bubble Beam,Brave Bird
+Dudunsparce|Dig,Rock Slide,Drill Run,Body Slam
+Dugtrio|Earthquake,Mud Bomb,Stone Edge
+Dunsparce|Dig,Drill Run,Rock Slide
+Duosion|Psyshock,Night Shade,Thunder
+Duraludon|Flash Cannon,Dragon Claw,Hyper Beam
+Durant|X-Scissor,Iron Head,Stone Edge
+Dusclops|Fire Punch,Ice Punch,Shadow Punch,Poltergeist
+Dusknoir|Dark Pulse,Ominous Wind,Psychic,Shadow Ball,Poltergeist,Shadow Punch,Dynamic Punch
+Duskull|Night Shade,Ominous Wind,Shadow Sneak
+Dustox|Bug Buzz,Silver Wind,Sludge Bomb
+Dwebble|Rock Blast,X-Scissor,Rock Tomb
+Eelektrik|Crunch,Thunderbolt,Discharge,Lunge,Aqua Tail
+Eelektross|Crunch,Thunderbolt,Acid Spray,Dragon Claw,Liquidation,Lunge,Psychic Fangs
+Eevee|Body Slam,Dig,Last Resort,Swift
+Eiscue|Icy Wind,Weather Ball (Ice),Surf
+Ekans|Gunk Shot,Poison Fang,Sludge Bomb,Wrap
+Eldegoss|Energy Ball,Grass Knot
+Electabuzz|Thunder,Thunder Punch,Thunderbolt,Wild Charge,Cross Chop
+Electivire|Thunder,Thunder Punch,Wild Charge,Ice Punch,Flamethrower
+Electrike|Discharge,Swift,Thunderbolt
+Electrode|Discharge,Hyper Beam,Thunderbolt,Foul Play
+Elekid|Brick Break,Discharge,Thunder Punch,Thunderbolt
+Elgyem|Psybeam,Dark Pulse,Psychic
+Emboar|Heat Wave,Rock Slide,Focus Blast,Flame Charge,Blast Burn
+Emolga|Discharge,Aerial Ace,Thunderbolt,Acrobatics
+Empoleon|Blizzard,Flash Cannon,Hydro Pump,Hydro Cannon,Drill Peck
+Entei|Fire Blast,Flamethrower,Iron Head,Overheat,Flame Charge,Scorching Sands
+Escavalier|Megahorn,Acid Spray,Drill Run,Aerial Ace,Razor Shell
+Espathra|Psybeam,Psyshock,Psychic,Dazzling Gleam
+Espeon|Future Sight,Last Resort,Psybeam,Psychic,Shadow Ball,Psychic Fangs
+Espurr|Psyshock,Energy Ball,Psychic
+Eternatus|Sludge Bomb,Flamethrower,Dynamax Cannon,Dragon Pulse
+Excadrill|Rock Slide,Earthquake,Drill Run,Iron Head,Scorching Sands
+Exeggcute|Ancient Power,Psychic,Seed Bomb
+Exeggutor|Psychic,Seed Bomb,Solar Beam
+Exploud|Crunch,Disarming Voice,Fire Blast,Boomburst
+Falinks|Superpower,Brick Break,Megahorn
+Farfetch’d|Aerial Ace,Air Cutter,Leaf Blade
+Farigiraf|Psychic,Thunderbolt,Mirror Coat,Psychic Fangs
+Fearow|Aerial Ace,Drill Run,Sky Attack,Twister,Fly,Drill Peck
+Feebas|Mirror Coat
+Fennekin|Psyshock,Flamethrower,Flame Charge
+Feraligatr|Crunch,Hydro Cannon,Hydro Pump,Ice Beam
+Ferroseed|Gyro Ball,Flash Cannon,Iron Head
+Ferrothorn|Power Whip,Flash Cannon,Acid Spray,Thunder,Mirror Shot
+Fezandipiti|Sludge Bomb,Moonblast,Disarming Voice
+Fidough|Body Slam,Play Rough,Psychic Fangs
+Finizen|Aqua Jet,Water Pulse,Icy Wind
+Finneon|Ice Beam,Silver Wind,Water Pulse
+Flaaffy|Discharge,Power Gem,Thunderbolt,Trailblaze
+Flamigo|Aerial Ace,Brave Bird,Upper Hand,Triple Axel
+Flapple|Dragon Pulse,Fly,Outrage,Seed Bomb
+Flareon|Fire Blast,Flamethrower,Heat Wave,Last Resort,Overheat,Superpower
+Fletchinder|Aerial Ace,Heat Wave,Flame Charge,Fly
+Fletchling|Aerial Ace,Heat Wave,Swift,Fly
+Flittle|Psybeam,Psyshock,Psychic
+Floatzel|Aqua Jet,Hydro Pump,Swift,Liquidation
+Floette|Dazzling Gleam,Petal Blizzard,Psychic
+Floragato|Grass Knot,Play Rough,Energy Ball
+Florges|Moonblast,Petal Blizzard,Psychic,Disarming Voice,Trailblaze,Chilling Water
+Flutter Mane|Struggle
+Flygon|Dragon Claw,Earthquake,Stone Edge,Earth Power,Boomburst,Scorching Sands,Sand Tomb,Twister
+Fomantis|Leaf Blade,Energy Ball,Grass Knot,Trailblaze
+Foongus|Energy Ball,Body Slam,Grass Knot
+Forretress|Earthquake,Heavy Slam,Rock Tomb,Sand Tomb,Mirror Shot
+Fraxure|Dragon Claw,Aqua Tail,Night Slash
+Frigibax|Dragon Claw,Avalanche,Outrage,Icy Wind
+Frillish|Night Shade,Ice Beam,Ominous Wind
+Froakie|Water Pulse,Aerial Ace,Surf
+Frogadier|Water Pulse,Aerial Ace,Surf
+Froslass|Avalanche,Crunch,Shadow Ball,Triple Axel
+Frosmoth|Icy Wind,Bug Buzz,Ice Beam,Hurricane
+Fuecoco|Flamethrower,Disarming Voice,Crunch
+Furfrou|Surf,Dark Pulse,Grass Knot
+Furret|Brick Break,Dig,Hyper Beam,Swift,Trailblaze
+Gabite|Dig,Flamethrower,Twister
+Gallade|Close Combat,Leaf Blade,Psychic,Synchronoise,Sacred Sword
+Galvantula|Cross Poison,Bug Buzz,Discharge,Energy Ball,Lunge
+Garbodor|Acid Spray,Seed Bomb,Gunk Shot,Body Slam
+Garchomp|Earthquake,Fire Blast,Outrage,Sand Tomb,Earth Power,Breaking Swipe,Twister
+Gardevoir|Dazzling Gleam,Psychic,Shadow Ball,Synchronoise,Triple Axel
+Garganacl|Rock Blast,Rock Tomb,Ancient Power,Dynamic Punch
+Gastly|Dark Pulse,Night Shade,Ominous Wind,Sludge Bomb
+Gastrodon|Body Slam,Water Pulse,Earth Power,Earthquake
+Genesect|X-Scissor,Magnet Bomb,Hyper Beam,Techno Blast (Normal)
+Gengar|Dark Pulse,Focus Blast,Psychic,Shadow Ball,Sludge Bomb,Sludge Wave,Shadow Punch,Drain Punch
+Geodude|Dig,Rock Slide,Rock Tomb
+Gholdengo|Shadow Ball,Dazzling Gleam,Focus Blast,Power Gem
+Gible|Body Slam,Dig,Twister
+Gigalith|Rock Slide,Solar Beam,Superpower,Heavy Slam,Meteor Beam
+Gimmighoul|Shadow Ball
+Girafarig|Mirror Coat,Psychic,Thunderbolt,Psychic Fangs,Trailblaze
+Glaceon|Avalanche,Ice Beam,Icy Wind,Last Resort,Water Pulse
+Glalie|Avalanche,Gyro Ball,Shadow Ball
+Glameow|Aerial Ace,Play Rough,Thunderbolt
+Glastrier|Avalanche,Icy Wind,Bulldoze
+Gligar|Aerial Ace,Dig,Night Slash
+Glimmet|Dazzling Gleam,Power Gem,Sludge Wave
+Glimmora|Dazzling Gleam,Power Gem,Sludge Wave,Meteor Beam
+Gliscor|Aerial Ace,Earthquake,Night Slash,Sand Tomb,Acrobatics
+Gloom|Moonblast,Petal Blizzard,Sludge Bomb
+Gogoat|Brick Break,Leaf Blade,Seed Bomb,Rock Slide
+Golbat|Air Cutter,Ominous Wind,Poison Fang,Shadow Ball
+Goldeen|Aqua Tail,Horn Attack,Water Pulse
+Golduck|Hydro Pump,Ice Beam,Psychic,Bubble Beam,Synchronoise,Cross Chop,Liquidation
+Golem|Ancient Power,Earthquake,Rock Blast,Stone Edge
+Golett|Shadow Punch,Brick Break,Night Shade
+Golisopod|X-Scissor,Aqua Jet,Aerial Ace,Liquidation,Razor Shell
+Golurk|Shadow Punch,Dynamic Punch,Earth Power,Poltergeist
+Goodra|Draco Meteor,Sludge Wave,Muddy Water,Power Whip,Aqua Tail,Thunder Punch
+Goomy|Dragon Pulse,Sludge Wave,Muddy Water
+Gorebyss|Draining Kiss,Psychic,Water Pulse
+Gossifleur|Energy Ball,Grass Knot
+Gothita|Psybeam,Psyshock,Psychic
+Gothitelle|Rock Slide,Future Sight,Psychic
+Gothorita|Psybeam,Future Sight,Psychic
+Gouging Fire|Struggle
+Grafaiai|Acid Spray,Poison Fang,Sludge Bomb,Foul Play
+Granbull|Close Combat,Crunch,Play Rough
+Grapploct|Brick Break,Superpower,Ice Punch,Surf
+Graveler|Dig,Rock Blast,Rock Slide,Stone Edge
+Great Tusk|Struggle
+Greavard|Shadow Ball,Dig,Psychic Fangs
+Greedent|Body Slam,Crunch,Trailblaze
+Greninja|Night Slash,Aerial Ace,Surf,Hydro Pump,Hydro Cannon,Brutal Swing
+Grimer|Mud Bomb,Sludge,Sludge Bomb
+Grimmsnarl|Foul Play,Dark Pulse,Play Rough,Power-Up Punch,Draining Kiss
+Grookey|Energy Ball,Grass Knot
+Grotle|Body Slam,Energy Ball,Solar Beam
+Groudon|Earthquake,Fire Blast,Solar Beam,Fire Punch,Precipice Blades
+Grovyle|Aerial Ace,Grass Knot,Leaf Blade
+Growlithe|Body Slam,Flame Wheel,Flamethrower
+Grubbin|X-Scissor,Vise Grip,Crunch
+Grumpig|Mirror Coat,Psychic,Shadow Ball,Dynamic Punch
+Gulpin|Gunk Shot,Ice Beam,Sludge
+Gumshoos|Hyper Fang,Crunch,Rock Tomb
+Gurdurr|Low Sweep,Brick Break,Stone Edge
+Guzzlord|Brutal Swing,Dragon Claw,Crunch,Sludge Bomb
+Gyarados|Crunch,Dragon Pulse,Hydro Pump,Outrage,Twister,Aqua Tail
+Hakamo-o|Dragon Claw,Brick Break,Dragon Pulse,Rock Tomb
+Happiny|Psychic
+Hariyama|Close Combat,Dynamic Punch,Heavy Slam,Superpower,Upper Hand,Chilling Water
+Hatenna|Psyshock,Psychic,Dazzling Gleam
+Hatterene|Psyshock,Psychic,Dazzling Gleam,Power Whip
+Hattrem|Psyshock,Psychic,Dazzling Gleam
+Haunter|Dark Pulse,Shadow Ball,Shadow Punch,Sludge Bomb,Ice Punch
+Hawlucha|Flying Press,Aerial Ace,X-Scissor,Power-Up Punch
+Haxorus|Dragon Claw,Surf,Night Slash,Earthquake,Breaking Swipe
+Heatmor|Flamethrower,Thunder Punch,Power-Up Punch
+Heatran|Fire Blast,Iron Head,Stone Edge,Flamethrower,Earth Power,Magma Storm
+Heliolisk|Parabolic Charge,Bulldoze,Thunderbolt,Grass Knot,Breaking Swipe
+Helioptile|Parabolic Charge,Bulldoze,Thunderbolt
+Heracross|Close Combat,Earthquake,Megahorn,Rock Blast,Upper Hand,Rock Tomb
+Herdier|Thunderbolt,Play Rough,Dig
+Hippopotas|Body Slam,Dig,Rock Tomb
+Hippowdon|Body Slam,Earthquake,Stone Edge,Earth Power,Weather Ball (Rock),Scorching Sands
+Hitmonchan|Brick Break,Close Combat,Fire Punch,Ice Punch,Thunder Punch,Power-Up Punch
+Hitmonlee|Brick Break,Close Combat,Low Sweep,Stomp,Stone Edge,Blaze Kick
+Hitmontop|Close Combat,Gyro Ball,Stone Edge,Triple Axel
+Ho-Oh|Brave Bird,Fire Blast,Solar Beam,Earthquake,Sacred Fire
+Honchkrow|Brave Bird,Dark Pulse,Psychic,Sky Attack
+Honedge|Iron Head,Gyro Ball
+Hoopa|Shadow Ball,Psybeam,Psychic
+Hoothoot|Aerial Ace,Night Shade,Sky Attack
+Hoppip|Dazzling Gleam,Grass Knot,Seed Bomb
+Horsea|Bubble Beam,Dragon Pulse,Flash Cannon
+Houndoom|Crunch,Fire Blast,Flamethrower,Foul Play,Trailblaze
+Houndour|Crunch,Dark Pulse,Flamethrower
+Houndstone|Shadow Ball,Dig,Psychic Fangs,Play Rough
+Huntail|Aqua Tail,Crunch,Ice Beam
+Hydrapple|Dragon Pulse,Outrage,Seed Bomb
+Hydreigon|Dragon Pulse,Dark Pulse,Flash Cannon,Brutal Swing,Fly
+Hypno|Focus Blast,Future Sight,Psychic,Psyshock,Shadow Ball,Fire Punch,Ice Punch,Thunder Punch
+Igglybuff|Body Slam,Psychic,Shadow Ball,Wild Charge,Swift
+Illumise|Bug Buzz,Dazzling Gleam,Silver Wind,Shadow Ball
+Impidimp|Foul Play,Dark Pulse,Play Rough
+Incineroar|Fire Blast,Flame Charge,Dark Pulse,Blaze Kick,Blast Burn,Darkest Lariat,Brutal Swing,Drain Punch
+Infernape|Close Combat,Flamethrower,Solar Beam,Blast Burn
+Inkay|Psybeam,Night Slash
+Inteleon|Water Pulse,Surf,Shadow Ball,Snipe Shot,Hydro Cannon
+Iron Boulder|Struggle
+Iron Bundle|Struggle
+Iron Crown|Struggle
+Iron Hands|Struggle
+Iron Jugulis|Struggle
+Iron Leaves|Struggle
+Iron Moth|Struggle
+Iron Thorns|Struggle
+Iron Treads|Struggle
+Iron Valiant|Struggle
+Ivysaur|Power Whip,Sludge Bomb,Solar Beam
+Jangmo-o|Dragon Claw,Brick Break,Dragon Pulse
+Jellicent|Shadow Ball,Ice Beam,Bubble Beam,Surf
+Jigglypuff|Body Slam,Dazzling Gleam,Disarming Voice,Gyro Ball,Play Rough,Swift
+Jirachi|Dazzling Gleam,Doom Desire,Psychic,Aura Sphere
+Jolteon|Discharge,Last Resort,Thunder,Thunderbolt,Zap Cannon
+Joltik|Cross Poison,Bug Buzz,Discharge
+Jumpluff|Dazzling Gleam,Energy Ball,Aerial Ace,Solar Beam,Acrobatics
+Jynx|Avalanche,Draining Kiss,Focus Blast,Ice Punch,Psyshock
+Kabuto|Ancient Power,Aqua Jet,Rock Tomb
+Kabutops|Ancient Power,Stone Edge,Water Pulse,Aqua Jet
+Kadabra|Dazzling Gleam,Psybeam,Shadow Ball
+Kakuna|Struggle
+Kangaskhan|Brick Break,Crunch,Earthquake,Outrage,Stomp,Power-Up Punch
+Karrablast|Signal Beam,X-Scissor,Drill Run,Aerial Ace
+Kartana|Leaf Blade,X-Scissor,Night Slash,Aerial Ace,Sacred Sword
+Kecleon|Aerial Ace,Flamethrower,Foul Play,Ice Beam,Shadow Sneak,Thunder,Thunder Punch,Dynamic Punch
+Kilowattrel|Acrobatics,Aerial Ace,Thunderbolt
+Kingambit|Dark Pulse,Iron Head,X-Scissor,Focus Blast,Foul Play,Kowtow Cleave
+Kingdra|Blizzard,Hydro Pump,Outrage,Octazooka,Swift,Surf
+Kingler|Vise Grip,Water Pulse,X-Scissor,Crabhammer,Razor Shell
+Kirlia|Disarming Voice,Psychic,Shadow Sneak,Draining Kiss,Triple Axel
+Klang|Vise Grip,Thunderbolt,Zap Cannon
+Klawf|Rock Slide,Rock Tomb,Bulldoze
+Kleavor|X-Scissor,Rock Slide,Stone Edge,Trailblaze
+Klefki|Flash Cannon,Play Rough,Draining Kiss,Foul Play
+Klink|Vise Grip,Discharge,Zap Cannon
+Klinklang|Hyper Beam,Flash Cannon,Zap Cannon,Mirror Shot
+Koffing|Dark Pulse,Sludge,Sludge Bomb
+Komala|Play Rough,Bulldoze,Payback
+Kommo-o|Dragon Claw,Close Combat,Flamethrower,Boomburst,Brick Break,Clanging Scales,Upper Hand
+Koraidon|Giga Impact,Dragon Claw,Close Combat,Outrage
+Krabby|Bubble Beam,Vise Grip,Water Pulse,Razor Shell
+Kricketot|Struggle
+Kricketune|Aerial Ace,Bug Buzz,X-Scissor
+Krokorok|Earthquake,Crunch,Bulldoze
+Krookodile|Earthquake,Crunch,Outrage,Brick Break,Sand Tomb
+Kubfu|Brick Break,Dynamic Punch,Close Combat
+Kyogre|Blizzard,Hydro Pump,Thunder,Surf,Origin Pulse,Avalanche
+Kyurem|Dragon Claw,Blizzard,Draco Meteor,Glaciate
+Lairon|Body Slam,Heavy Slam,Rock Slide,Rock Tomb
+Lampent|Energy Ball,Flame Burst,Heat Wave
+Lanturn|Hydro Pump,Thunder,Thunderbolt,Surf
+Lapras|Blizzard,Dragon Pulse,Hydro Pump,Ice Beam,Surf,Skull Bash,Sparkling Aria
+Larvesta|Flame Charge,Bug Buzz,Flame Wheel
+Larvitar|Ancient Power,Crunch,Stomp
+Latias|Outrage,Psychic,Thunder,Mist Ball,Aura Sphere
+Latios|Dragon Claw,Psychic,Solar Beam,Luster Purge,Aura Sphere
+Leafeon|Energy Ball,Leaf Blade,Solar Beam,Last Resort
+Leavanny|Leaf Blade,X-Scissor,Silver Wind,Leaf Storm
+Lechonk|Dig,Body Slam,Trailblaze
+Ledian|Aerial Ace,Bug Buzz,Silver Wind,Dynamic Punch,Acrobatics
+Ledyba|Aerial Ace,Silver Wind,Swift
+Lickilicky|Earthquake,Hyper Beam,Solar Beam,Shadow Ball,Body Slam
+Lickitung|Hyper Beam,Power Whip,Stomp,Body Slam,Wrap
+Liepard|Gunk Shot,Play Rough,Dark Pulse,Payback
+Lileep|Ancient Power,Grass Knot,Mirror Coat
+Lilligant|Petal Blizzard,Hyper Beam,Solar Beam
+Lillipup|Thunderbolt,Rock Tomb,Dig
+Linoone|Dig,Grass Knot,Thunder,Swift
+Litleo|Flame Charge,Flamethrower,Crunch,Swift
+Litten|Flamethrower,Flame Charge,Crunch
+Litwick|Flame Charge,Flame Burst,Heat Wave,Mystical Fire
+Lokix|X-Scissor,Bug Buzz,Dark Pulse,Trailblaze
+Lombre|Bubble Beam,Grass Knot,Ice Beam,Scald
+Lopunny|Fire Punch,Focus Blast,Hyper Beam,Triple Axel,Thunder Punch,Shadow Ball
+Lotad|Bubble Beam,Energy Ball,Scald
+Loudred|Disarming Voice,Flamethrower,Stomp
+Lucario|Close Combat,Flash Cannon,Shadow Ball,Power-Up Punch,Aura Sphere,Blaze Kick,Thunder Punch,Meteor Mash
+Ludicolo|Blizzard,Hydro Pump,Energy Ball,Ice Beam,Solar Beam,Leaf Storm,Scald,Weather Ball (Water)
+Lugia|Future Sight,Hydro Pump,Sky Attack,Aeroblast,Fly,Earth Power
+Lumineon|Blizzard,Silver Wind,Water Pulse,Aqua Tail
+Lunala|Shadow Ball,Psychic,Moonblast,Future Sight
+Lunatone|Moonblast,Psychic,Rock Slide,Weather Ball (Ice)
+Lurantis|Leaf Blade,Leaf Storm,Superpower,X-Scissor,Trailblaze
+Luvdisc|Aqua Jet,Draining Kiss,Water Pulse
+Luxio|Crunch,Thunderbolt,Wild Charge
+Luxray|Crunch,Hyper Beam,Wild Charge,Psychic Fangs
+Mabosstiff|Crunch,Psychic Fangs,Dig
+Machamp|Close Combat,Cross Chop,Dynamic Punch,Heavy Slam,Rock Slide,Stone Edge,Submission,Payback
+Machoke|Brick Break,Cross Chop,Dynamic Punch,Submission
+Machop|Brick Break,Cross Chop,Low Sweep
+Magby|Brick Break,Fire Punch,Flame Burst,Flamethrower
+Magcargo|Heat Wave,Overheat,Stone Edge,Rock Tomb
+Magearna|Struggle
+Magikarp|Struggle
+Magmar|Fire Blast,Fire Punch,Flamethrower,Scorching Sands
+Magmortar|Brick Break,Fire Blast,Fire Punch,Psychic,Thunderbolt,Scorching Sands
+Magnemite|Discharge,Magnet Bomb,Thunderbolt
+Magneton|Discharge,Flash Cannon,Magnet Bomb,Zap Cannon
+Magnezone|Flash Cannon,Wild Charge,Zap Cannon,Mirror Shot,Magnet Bomb
+Makuhita|Cross Chop,Heavy Slam,Low Sweep,Upper Hand
+Malamar|Psybeam,Foul Play,Superpower,Hyper Beam
+Mamoswine|Avalanche,Bulldoze,Stone Edge,Ancient Power,High Horsepower,Icicle Spear
+Manaphy|Bubble Beam,Psychic,Surf
+Mandibuzz|Dark Pulse,Aerial Ace,Foul Play,Shadow Ball
+Manectric|Flame Burst,Thunder,Wild Charge,Overheat,Psychic Fangs
+Mankey|Brick Break,Cross Chop,Low Sweep
+Mantine|Aerial Ace,Ice Beam,Water Pulse,Bubble Beam,Twister
+Mantyke|Aerial Ace,Ice Beam,Water Pulse
+Maractus|Aerial Ace,Petal Blizzard,Solar Beam
+Mareanie|Brine,Gunk Shot,Sludge Wave
+Mareep|Body Slam,Discharge,Thunderbolt,Trailblaze
+Marill|Aqua Tail,Body Slam,Bubble Beam
+Marowak|Bone Club,Dig,Earthquake,Rock Slide
+Marshadow|Close Combat,Fire Punch,Thunder Punch,Ice Punch,Rock Slide
+Marshtomp|Mud Bomb,Sludge,Surf
+Maschiff|Crunch,Psychic Fangs,Dig
+Masquerain|Air Cutter,Ominous Wind,Silver Wind,Bubble Beam,Lunge
+Maushold|Swift,Play Rough,Crunch
+Mawile|Iron Head,Play Rough,Vise Grip,Power-Up Punch
+Medicham|Dynamic Punch,Ice Punch,Psychic,Power-Up Punch
+Meditite|Ice Punch,Low Sweep,Psyshock
+Meganium|Earthquake,Frenzy Plant,Petal Blizzard,Solar Beam
+Melmetal|Flash Cannon,Hyper Beam,Rock Slide,Thunderbolt,Superpower,Double Iron Bash,Dynamic Punch
+Meltan|Flash Cannon,Thunderbolt
+Meowscarada|Grass Knot,Play Rough,Energy Ball,Night Slash,Frenzy Plant,Flower Trick
+Meowth|Body Slam,Dark Pulse,Foul Play,Night Slash
+Mesprit|Blizzard,Future Sight,Swift
+Metagross|Earthquake,Flash Cannon,Meteor Mash,Psychic
+Metang|Gyro Ball,Psychic,Psyshock
+Metapod|Struggle
+Mew|Ancient Power,Blizzard,Bulldoze,Dark Pulse,Dazzling Gleam,Dragon Claw,Energy Ball,Flame Charge,Flash Cannon,Focus Blast,Grass Knot,Gyro Ball,Hyper Beam,Ice Beam,Low Sweep,Overheat,Psychic,Psyshock,Rock Slide,Solar Beam,Stone Edge,Surf,Thunder,Thunderbolt,Wild Charge
+Mewtwo|Flamethrower,Focus Blast,Hyper Beam,Ice Beam,Psychic,Shadow Ball,Thunderbolt,Psystrike
+Mienfoo|Brick Break,Low Sweep,Focus Blast,High Jump Kick,Drain Punch
+Mienshao|Brick Break,Grass Knot,Stone Edge,Blaze Kick,Brutal Swing,Drain Punch
+Mightyena|Crunch,Play Rough,Poison Fang
+Milcery|Dazzling Gleam
+Milotic|Blizzard,Hyper Beam,Surf,Wrap,Aqua Tail
+Miltank|Body Slam,Gyro Ball,Ice Beam,Stomp,Thunderbolt,High Horsepower
+Mime Jr.|Psybeam,Psychic,Psyshock
+Mimikyu|Shadow Sneak,Play Rough,Thunder
+Minccino|Swift,Thunderbolt,Aqua Tail
+Minun|Discharge,Swift,Thunderbolt,Grass Knot
+Miraidon|Hyper Beam,Dragon Pulse,Thunder,Outrage
+Misdreavus|Dark Pulse,Ominous Wind,Shadow Sneak
+Mismagius|Dark Pulse,Dazzling Gleam,Shadow Ball,Mystical Fire
+Moltres|Fire Blast,Heat Wave,Overheat,Sky Attack,Ancient Power,Fly
+Monferno|Flame Wheel,Flamethrower,Low Sweep
+Morelull|Dazzling Gleam,Seed Bomb
+Morgrem|Foul Play,Dark Pulse,Play Rough
+Mothim|Aerial Ace,Bug Buzz,Psybeam
+Mr. Mime|Psybeam,Psychic,Shadow Ball
+Mr. Rime|Psybeam,Psychic,Ice Punch,Icy Wind,Triple Axel
+Mudbray|Bulldoze,Body Slam,Earthquake
+Mudkip|Dig,Sludge,Stomp
+Mudsdale|Bulldoze,Body Slam,Earthquake,Heavy Slam
+Muk|Dark Pulse,Gunk Shot,Sludge Wave,Thunder Punch,Acid Spray
+Munchlax|Body Slam,Bulldoze,Gunk Shot
+Munkidori|Sludge Bomb,Future Sight,Psychic
+Munna|Psybeam,Dazzling Gleam,Psyshock
+Murkrow|Dark Pulse,Drill Peck,Foul Play
+Musharna|Future Sight,Dazzling Gleam,Psyshock
+Nacli|Rock Blast,Rock Tomb,Ancient Power
+Naclstack|Rock Blast,Rock Tomb,Ancient Power
+Naganadel|Sludge Bomb,Acrobatics,Fell Stinger,Dragon Pulse,Dragon Claw
+Natu|Drill Peck,Night Shade,Psyshock
+Necrozma|Dark Pulse,Future Sight,Iron Head,Outrage
+Nickit|Night Slash,Play Rough
+Nidoking|Earthquake,Megahorn,Sludge Wave,Earth Power,Sand Tomb,Avalanche
+Nidoqueen|Earthquake,Sludge Wave,Stone Edge,Earth Power,Poison Fang
+Nidorina|Dig,Poison Fang,Sludge Bomb,Thunderbolt
+Nidorino|Dig,Horn Attack,Sludge Bomb,Ice Beam
+Nihilego|Power Gem,Gunk Shot,Sludge Bomb,Rock Slide
+Nincada|Aerial Ace,Bug Buzz,Night Slash
+Ninetales|Fire Blast,Flamethrower,Heat Wave,Overheat,Psyshock,Solar Beam,Weather Ball (Fire),Scorching Sands,Energy Ball
+Ninjask|Aerial Ace,Bug Buzz,Shadow Ball
+Noctowl|Night Shade,Psychic,Sky Attack,Shadow Ball
+Noibat|Dragon Pulse,Air Cutter,Heat Wave
+Noivern|Draco Meteor,Hurricane,Heat Wave,Psychic,Boomburst
+Nosepass|Rock Blast,Rock Slide,Thunderbolt
+Numel|Bulldoze,Heat Wave,Stomp
+Nuzleaf|Foul Play,Grass Knot,Leaf Blade
+Nymble|X-Scissor,Bug Buzz,Trailblaze
+Obstagoon|Cross Chop,Night Slash,Hyper Beam,Gunk Shot,Obstruct
+Octillery|Aurora Beam,Gunk Shot,Water Pulse,Acid Spray,Octazooka
+Oddish|Moonblast,Seed Bomb,Sludge Bomb
+Ogerpon|Power Whip,Grass Knot,Play Rough
+Oinkologne|Dig,Body Slam,Trailblaze
+Okidogi|Superpower,Upper Hand,Sludge Bomb
+Omanyte|Ancient Power,Brine,Bubble Beam,Rock Blast,Rock Tomb
+Omastar|Ancient Power,Hydro Pump,Rock Blast,Rock Slide,Scald
+Onix|Heavy Slam,Iron Head,Rock Slide,Sand Tomb,Stone Edge,Breaking Swipe
+Oranguru|Psychic,Foul Play,Future Sight,Trailblaze,Brutal Swing
+Orbeetle|Bug Buzz,Psychic,Psyshock
+Orthworm|Rock Tomb,Earthquake,Iron Head
+Oshawott|Aqua Tail,Water Pulse,Night Slash
+Overqwil|Aqua Tail,Ice Beam,Sludge Bomb,Dark Pulse,Shadow Ball
+Pachirisu|Thunder,Thunder Punch,Thunderbolt,Hyper Fang
+Palafin|Aqua Jet,Water Pulse,Icy Wind,Drain Punch,Acrobatics
+Palkia|Draco Meteor,Fire Blast,Hydro Pump,Aqua Tail
+Palossand|Sand Tomb,Shadow Ball,Earth Power,Scorching Sands,Chilling Water
+Palpitoad|Water Pulse,Earth Power,Sludge Wave
+Pancham|Low Sweep,Crunch,Body Slam
+Pangoro|Close Combat,Night Slash,Iron Head,Rock Slide
+Panpour|Surf,Water Pulse,Crunch
+Pansage|Energy Ball,Seed Bomb,Crunch
+Pansear|Flame Burst,Flame Charge,Crunch
+Paras|Cross Poison,Seed Bomb,X-Scissor
+Parasect|Cross Poison,Solar Beam,X-Scissor
+Passimian|Brick Break,Close Combat,Superpower,Brutal Swing,Drain Punch
+Patrat|Dig,Hyper Fang,Grass Knot
+Pawmi|Thunderbolt,Discharge,Wild Charge
+Pawmo|Thunderbolt,Discharge,Wild Charge,Thunder Punch
+Pawmot|Thunderbolt,Discharge,Wild Charge,Close Combat,Thunder Punch,Brick Break
+Pawniard|Night Slash,Iron Head,X-Scissor
+Pecharunt|Shadow Ball,Gunk Shot,Poltergeist
+Pelipper|Blizzard,Hurricane,Hydro Pump,Weather Ball (Water)
+Perrserker|Iron Head,Close Combat,Play Rough,Foul Play,Trailblaze
+Persian|Foul Play,Night Slash,Play Rough,Power Gem,Payback
+Petilil|Energy Ball,Seed Bomb
+Phanpy|Body Slam,Bulldoze,Rock Slide,Trailblaze
+Phantump|Seed Bomb,Shadow Ball,Foul Play
+Pheromosa|Focus Blast,Bug Buzz,Lunge,Close Combat
+Phione|Bubble Beam,Surf,Water Pulse
+Pichu|Disarming Voice,Thunder Punch,Thunderbolt
+Pidgeot|Aerial Ace,Air Cutter,Brave Bird,Hurricane,Feather Dance,Heat Wave,Twister
+Pidgeotto|Aerial Ace,Air Cutter,Twister
+Pidgey|Aerial Ace,Air Cutter,Twister
+Pidove|Heat Wave,Aerial Ace,Air Cutter
+Pignite|Flame Charge,Flamethrower,Rock Tomb
+Pikachu|Discharge,Surf,Thunder,Thunderbolt,Wild Charge
+Pikipek|Drill Peck,Aerial Ace,Sky Attack
+Piloswine|Avalanche,Bulldoze,Stone Edge,High Horsepower,Icicle Spear
+Pincurchin|Discharge,Thunderbolt,Bubble Beam
+Pineco|Gyro Ball,Rock Tomb,Sand Tomb
+Pinsir|Close Combat,Submission,Vise Grip,X-Scissor,Superpower
+Piplup|Bubble Beam,Drill Peck,Icy Wind
+Plusle|Discharge,Swift,Thunderbolt,Grass Knot
+Poipole|Sludge Bomb,Sludge Wave,Fell Stinger
+Politoed|Blizzard,Earthquake,Hydro Pump,Surf,Weather Ball (Water),Ice Beam,Scald
+Poliwag|Body Slam,Bubble Beam,Mud Bomb
+Poliwhirl|Bubble Beam,Mud Bomb,Scald,Water Pulse
+Poliwrath|Dynamic Punch,Hydro Pump,Ice Punch,Submission,Power-Up Punch,Scald,Icy Wind
+Poltchageist|Shadow Ball,Energy Ball,Poltergeist
+Polteageist|Shadow Ball,Dark Pulse,Psychic
+Ponyta|Fire Blast,Flame Charge,Flame Wheel,Stomp
+Poochyena|Crunch,Dig,Poison Fang
+Popplio|Aqua Jet,Water Pulse,Aqua Tail
+Porygon|Discharge,Hyper Beam,Psybeam,Signal Beam,Solar Beam,Zap Cannon
+Porygon-Z|Blizzard,Hyper Beam,Solar Beam,Zap Cannon,Tri Attack
+Porygon2|Hyper Beam,Solar Beam,Zap Cannon,Tri Attack
+Primarina|Psychic,Hydro Pump,Moonblast,Disarming Voice,Hydro Cannon,Sparkling Aria
+Primeape|Close Combat,Cross Chop,Low Sweep,Night Slash,Ice Punch,Rage Fist
+Prinplup|Bubble Beam,Hydro Pump,Icy Wind
+Probopass|Magnet Bomb,Rock Slide,Thunderbolt,Zap Cannon
+Psyduck|Aqua Tail,Cross Chop,Psybeam
+Pupitar|Ancient Power,Crunch,Dig
+Purrloin|Night Slash,Play Rough,Dark Pulse
+Purugly|Aerial Ace,Play Rough,Thunder
+Pyroar|Flame Charge,Solar Beam,Dark Pulse,Overheat,Swift
+Pyukumuku|Mirror Coat
+Quagsire|Earthquake,Sludge Bomb,Stone Edge,Acid Spray,Mud Bomb,Aqua Tail,Drain Punch
+Quaquaval|Aqua Jet,Aerial Ace,Liquidation,Close Combat,Aqua Step,Hydro Cannon
+Quaxly|Aqua Jet,Aerial Ace,Liquidation
+Quaxwell|Aqua Jet,Aerial Ace,Liquidation
+Quilava|Dig,Flame Charge,Flamethrower
+Quilladin|Gyro Ball,Energy Ball,Body Slam
+Qwilfish|Aqua Tail,Ice Beam,Sludge Wave,Acid Spray,Fell Stinger,Scald,Shadow Ball
+Raboot|Flame Charge,Flamethrower
+Rabsca|Dig,Bug Buzz,Lunge,Psybeam
+Raging Bolt|Struggle
+Raichu|Brick Break,Thunder,Thunder Punch,Wild Charge,Skull Bash,Trailblaze,Surf,Volt Tackle
+Raikou|Shadow Ball,Thunder,Thunderbolt,Wild Charge,Aura Sphere
+Ralts|Disarming Voice,Psyshock,Shadow Sneak
+Rampardos|Flamethrower,Outrage,Rock Slide
+Rapidash|Drill Run,Fire Blast,Heat Wave,Flame Charge,Scorching Sands,Wild Charge
+Raticate|Dig,Hyper Beam,Hyper Fang
+Rattata|Body Slam,Dig,Hyper Fang
+Rayquaza|Aerial Ace,Ancient Power,Outrage,Hurricane,Breaking Swipe,Dragon Ascent
+Regice|Blizzard,Earthquake,Focus Blast,Thunder,Ice Beam
+Regidrago|Hyper Beam,Outrage,Dragon Pulse,Breaking Swipe,Dragon Energy,Vise Grip
+Regieleki|Zap Cannon,Thunder,Hyper Beam,Thunder Cage
+Regigigas|Giga Impact,Focus Blast,Thunder,Crush Grip
+Regirock|Focus Blast,Stone Edge,Zap Cannon,Earthquake,Meteor Beam
+Registeel|Flash Cannon,Focus Blast,Hyper Beam,Zap Cannon
+Relicanth|Ancient Power,Aqua Tail,Hydro Pump
+Rellor|Dig,Bug Buzz,Lunge
+Remoraid|Aurora Beam,Rock Blast,Water Pulse
+Reshiram|Crunch,Overheat,Draco Meteor,Stone Edge,Fusion Flare
+Reuniclus|Future Sight,Shadow Ball,Thunder,Psyshock
+Revavroom|Acid Spray,Gunk Shot,Gyro Ball,Overheat
+Rhydon|Earthquake,Megahorn,Stone Edge,Surf,Breaking Swipe
+Rhyhorn|Bulldoze,Horn Attack,Stomp
+Rhyperior|Earthquake,Stone Edge,Surf,Skull Bash,Superpower,Rock Wrecker,Breaking Swipe,Drill Run
+Ribombee|Dazzling Gleam,Bug Buzz,Draining Kiss
+Rillaboom|Energy Ball,Grass Knot,Earth Power,Drum Beating,Frenzy Plant
+Riolu|Brick Break,Cross Chop,Low Sweep,Blaze Kick,Thunder Punch
+Roaring Moon|Struggle
+Rockruff|Stone Edge,Rock Tomb,Crunch,Trailblaze
+Roggenrola|Bulldoze,Rock Blast,Stone Edge
+Rolycoly|Rock Blast,Rock Slide
+Rookidee|Sky Attack,Payback
+Roselia|Dazzling Gleam,Petal Blizzard,Sludge Bomb
+Roserade|Dazzling Gleam,Grass Knot,Sludge Bomb,Solar Beam,Weather Ball (Fire),Leaf Storm
+Rotom|Ominous Wind,Thunder,Thunderbolt
+Rowlet|Seed Bomb,Energy Ball
+Rufflet|Aerial Ace,Brave Bird,Rock Tomb,Fly
+Runerigus|Shadow Ball,Sand Tomb,Rock Tomb,Brutal Swing
+Sableye|Foul Play,Power Gem,Shadow Sneak,Dazzling Gleam,Drain Punch
+Salamence|Draco Meteor,Fire Blast,Hydro Pump,Outrage,Fly,Brutal Swing,Crunch
+Salandit|Poison Fang,Flamethrower,Dragon Pulse
+Salazzle|Poison Fang,Fire Blast,Dragon Pulse,Sludge Wave
+Samurott|Hydro Pump,Blizzard,Megahorn,Razor Shell,Hydro Cannon,Liquidation
+Sandaconda|Dig,Bulldoze,Earth Power,Wrap
+Sandile|Dig,Crunch,Bulldoze
+Sandshrew|Dig,Rock Slide,Rock Tomb,Sand Tomb
+Sandslash|Bulldoze,Earthquake,Rock Tomb,Night Slash,Scorching Sands
+Sandy Shocks|Struggle
+Sandygast|Sand Tomb,Shadow Ball,Earth Power,Scorching Sands
+Sawk|Focus Blast,Low Sweep,Body Slam,Brick Break
+Sawsbuck|Megahorn,Solar Beam,Wild Charge,Hyper Beam,Trailblaze
+Scatterbug|Struggle
+Sceptile|Aerial Ace,Earthquake,Leaf Blade,Frenzy Plant,Dragon Claw,Breaking Swipe
+Scizor|Iron Head,Night Slash,X-Scissor,Trailblaze
+Scolipede|Megahorn,Sludge Bomb,Gyro Ball,X-Scissor,Aqua Tail
+Scorbunny|Flame Charge,Flamethrower
+Scovillain|Leaf Storm,Grass Knot,Overheat,Flamethrower
+Scrafty|Acid Spray,Power-Up Punch,Foul Play,Thunder Punch,Upper Hand
+Scraggy|Acid Spray,Brick Break,Foul Play,Thunder Punch,Upper Hand
+Scream Tail|Struggle
+Scyther|Aerial Ace,Bug Buzz,Night Slash,X-Scissor,Trailblaze
+Seadra|Aurora Beam,Blizzard,Dragon Pulse,Hydro Pump
+Seaking|Drill Run,Ice Beam,Icy Wind,Megahorn,Water Pulse
+Sealeo|Aurora Beam,Body Slam,Water Pulse,Surf
+Seedot|Energy Ball,Foul Play,Grass Knot
+Seel|Aqua Jet,Aqua Tail,Aurora Beam,Icy Wind
+Seismitoad|Muddy Water,Earth Power,Sludge Bomb,Icy Wind
+Sentret|Brick Break,Dig,Grass Knot
+Serperior|Grass Knot,Leaf Tornado,Aerial Ace,Frenzy Plant
+Servine|Grass Knot,Leaf Tornado,Wrap
+Seviper|Crunch,Poison Fang,Wrap
+Sewaddle|Energy Ball,Seed Bomb,Silver Wind
+Sharpedo|Crunch,Hydro Pump,Poison Fang
+Shedinja|Aerial Ace,Dig,Shadow Sneak
+Shelgon|Dragon Pulse,Flamethrower,Twister,Crunch
+Shellder|Bubble Beam,Icy Wind,Water Pulse,Razor Shell
+Shellos|Body Slam,Mud Bomb,Water Pulse
+Shelmet|Bug Buzz,Body Slam,Signal Beam
+Shieldon|Ancient Power,Heavy Slam,Rock Tomb
+Shiftry|Foul Play,Hurricane,Leaf Blade,Leaf Tornado
+Shiinotic|Moonblast,Seed Bomb,Sludge Bomb
+Shinx|Discharge,Swift,Thunderbolt
+Shroodle|Acid Spray,Poison Fang,Sludge Bomb
+Shroomish|Energy Ball,Grass Knot,Seed Bomb
+Shuckle|Gyro Ball,Rock Blast,Stone Edge
+Shuppet|Night Shade,Ominous Wind,Shadow Sneak
+Sigilyph|Air Cutter,Psybeam,Ancient Power,Signal Beam
+Silcoon|Struggle
+Silicobra|Dig,Bulldoze,Earth Power,Wrap
+Silvally|Tri Attack,Iron Head,Aerial Ace,X-Scissor,Flamethrower,Surf,Ice Beam,Thunderbolt,Psychic Fangs,Poison Fang,Rock Slide,Dragon Claw,Shadow Ball,Crunch,Multi-Attack
+Simipour|Surf,Hydro Pump,Crunch
+Simisage|Solar Beam,Grass Knot,Crunch
+Simisear|Flamethrower,Fire Blast,Crunch
+Sinistcha|Shadow Ball,Energy Ball,Poltergeist
+Sinistea|Shadow Ball,Dark Pulse,Psychic
+Sirfetch’d|Close Combat,Brave Bird,Leaf Blade,Night Slash
+Sizzlipede|Heat Wave,Bug Buzz,Crunch
+Skarmory|Brave Bird,Flash Cannon,Sky Attack,Drill Run
+Skeledirge|Flamethrower,Disarming Voice,Crunch,Shadow Ball,Blast Burn,Torch Song
+Skiddo|Brick Break,Seed Bomb
+Skiploom|Dazzling Gleam,Energy Ball,Grass Knot
+Skitty|Dig,Disarming Voice,Wild Charge
+Skorupi|Aqua Tail,Cross Poison,Sludge Bomb
+Skrelp|Aqua Tail,Water Pulse,Twister,Sludge Bomb
+Skuntank|Crunch,Flamethrower,Sludge Bomb,Trailblaze
+Skwovet|Body Slam,Crunch,Trailblaze
+Slaking|Earthquake,Hyper Beam,Play Rough,Body Slam
+Slakoth|Body Slam,Brick Break,Night Slash
+Sliggoo|Dragon Pulse,Sludge Wave,Muddy Water,Water Pulse,Body Slam
+Slither Wing|Struggle
+Slowbro|Ice Beam,Psychic,Water Pulse,Surf,Scald,Drain Punch
+Slowking|Blizzard,Fire Blast,Psychic,Surf,Scald
+Slowpoke|Psychic,Psyshock,Water Pulse
+Slugma|Flame Burst,Flame Charge,Rock Slide
+Slurpuff|Play Rough,Energy Ball,Flamethrower,Draining Kiss
+Smeargle|Struggle,Wrap,Hyper Beam,Dark Pulse,Sludge,Vise Grip,Flame Wheel,Megahorn,Flamethrower,Dig,Cross Chop,Psybeam,Earthquake,Stone Edge,Ice Punch,Discharge,Flash Cannon,Drill Peck,Ice Beam,Blizzard,Heat Wave,Aerial Ace,Drill Run,Petal Blizzard,Bug Buzz,Poison Fang,Night Slash,Bubble Beam,Submission,Low Sweep,Aqua Jet,Aqua Tail,Seed Bomb,Psyshock,Ancient Power,Rock Tomb,Rock Slide,Power Gem,Shadow Sneak,Shadow Punch,Ominous Wind,Shadow Ball,Magnet Bomb,Iron Head,Thunder Punch,Thunder,Thunderbolt,Twister,Dragon Pulse,Dragon Claw,Disarming Voice,Draining Kiss,Dazzling Gleam,Moonblast,Play Rough,Cross Poison,Sludge Bomb,Sludge Wave,Gunk Shot,Bone Club,Bulldoze,Mud Bomb,Signal Beam,X-Scissor,Flame Charge,Flame Burst,Fire Blast,Water Pulse,Hydro Pump,Psychic,Icy Wind,Fire Punch,Solar Beam,Leaf Blade,Power Whip,Air Cutter,Hurricane,Brick Break,Swift,Horn Attack,Stomp,Hyper Fang,Body Slam,Close Combat,Dynamic Punch,Focus Blast,Aurora Beam,Wild Charge,Zap Cannon,Avalanche,Brave Bird,Sky Attack,Sand Tomb,Rock Blast,Silver Wind,Night Shade,Gyro Ball,Heavy Slam,Overheat,Grass Knot,Energy Ball,Future Sight,Mirror Coat,Outrage,Crunch,Foul Play,Surf,Draco Meteor,Psycho Boost,Frenzy Plant,Blast Burn,Hydro Cannon,Last Resort,Meteor Mash,Brine,Scald,Psystrike,Doom Desire,Weather Ball (Fire),Weather Ball (Ice),Weather Ball (Rock),Weather Ball (Water),Skull Bash,Acid Spray,Earth Power,Crabhammer,Lunge,Octazooka,Mirror Shot,Superpower,Fell Stinger,Leaf Tornado,Shadow Bone,Muddy Water,Blaze Kick,Power-Up Punch,Giga Impact,Synchronoise,Sacred Sword,Flying Press,Aura Sphere,Payback,Rock Wrecker,Aeroblast,Techno Blast (Normal),Techno Blast (Burn),Techno Blast (Chill),Techno Blast (Douse),Techno Blast (Shock),Fly,V-Create,Tri Attack
+Smoliv|Seed Bomb,Energy Ball,Earth Power,Trailblaze
+Smoochum|Ice Beam,Ice Punch,Psyshock
+Sneasel|Avalanche,Foul Play,Ice Punch,Triple Axel
+Sneasler|Aerial Ace,Close Combat,X-Scissor
+Snivy|Energy Ball,Seed Bomb,Wrap
+Snom|Icy Wind,Bug Buzz
+Snorlax|Body Slam,Earthquake,Heavy Slam,Hyper Beam,Outrage,Skull Bash,Superpower
+Snorunt|Avalanche,Icy Wind,Shadow Ball
+Snover|Energy Ball,Ice Beam,Stomp
+Snubbull|Brick Break,Crunch,Dazzling Gleam
+Sobble|Water Pulse,Surf
+Solgaleo|Iron Head,Psychic Fangs,Solar Beam,Flamethrower
+Solosis|Psyshock,Night Shade,Thunder
+Solrock|Psychic,Rock Slide,Solar Beam,Weather Ball (Fire)
+Spearow|Aerial Ace,Drill Peck,Sky Attack,Twister
+Spectrier|Shadow Ball,Foul Play,Bulldoze
+Spewpa|Struggle
+Spheal|Aurora Beam,Body Slam,Water Pulse
+Spidops|X-Scissor,Grass Knot,Lunge,Rock Tomb
+Spinarak|Cross Poison,Night Slash,Signal Beam
+Spinda|Dig,Icy Wind,Rock Tomb
+Spiritomb|Ominous Wind,Shadow Ball,Shadow Sneak,Rock Tomb
+Spoink|Mirror Coat,Psybeam,Shadow Ball
+Sprigatito|Grass Knot,Play Rough,Energy Ball
+Spritzee|Draining Kiss,Thunderbolt
+Squawkabilly|Aerial Ace,Brave Bird,Fly
+Squirtle|Aqua Jet,Aqua Tail,Water Pulse
+Stakataka|Flash Cannon,Stone Edge,Bulldoze
+Stantler|Megahorn,Stomp,Wild Charge
+Staraptor|Brave Bird,Close Combat,Heat Wave,Fly,Blaze Kick
+Staravia|Aerial Ace,Brave Bird,Heat Wave,Fly
+Starly|Aerial Ace,Brave Bird,Fly
+Starmie|Hydro Pump,Ice Beam,Power Gem,Psybeam,Psychic,Thunder,Surf,Aqua Jet,Triple Axel
+Staryu|Bubble Beam,Power Gem,Swift
+Steelix|Crunch,Earthquake,Heavy Slam,Psychic Fangs,Breaking Swipe
+Steenee|Energy Ball,Draining Kiss,Grass Knot,Triple Axel
+Stonjourner|Stone Edge,Rock Slide,Stomp
+Stoutland|Wild Charge,Play Rough,Crunch
+Stufful|Superpower,Brick Break,Stomp
+Stunfisk|Mud Bomb,Discharge,Muddy Water
+Stunky|Crunch,Flamethrower,Sludge Bomb,Trailblaze
+Sudowoodo|Earthquake,Rock Slide,Stone Edge,Rock Tomb,Meteor Beam,Trailblaze
+Suicune|Bubble Beam,Hydro Pump,Ice Beam,Water Pulse,Scald
+Sunflora|Petal Blizzard,Sludge Bomb,Solar Beam,Leaf Storm
+Sunkern|Energy Ball,Grass Knot,Seed Bomb
+Surskit|Aqua Jet,Bubble Beam,Signal Beam
+Swablu|Aerial Ace,Disarming Voice,Ice Beam
+Swadloon|Energy Ball,Bug Buzz,Silver Wind
+Swalot|Gunk Shot,Ice Beam,Sludge Bomb,Acid Spray,Sludge
+Swampert|Earthquake,Sludge Wave,Surf,Hydro Cannon,Muddy Water,Sludge
+Swanna|Ice Beam,Bubble Beam,Hurricane,Fly,Aqua Jet
+Swellow|Aerial Ace,Brave Bird,Sky Attack
+Swinub|Body Slam,Icy Wind,Rock Slide
+Swirlix|Draining Kiss,Energy Ball
+Swoobat|Psychic,Aerial Ace,Future Sight,Psychic Fangs,Fly
+Sylveon|Moonblast,Dazzling Gleam,Draining Kiss,Last Resort,Psyshock,Shadow Ball
+Tadbulb|Parabolic Charge,Discharge,Zap Cannon
+Taillow|Aerial Ace
+Talonflame|Brave Bird,Fire Blast,Flame Charge,Hurricane,Fly
+Tandemaus|Swift,Play Rough,Crunch
+Tangela|Grass Knot,Power Whip,Sludge Bomb,Solar Beam
+Tangrowth|Ancient Power,Rock Slide,Sludge Bomb,Solar Beam,Power Whip
+Tapu Bulu|Grass Knot,Dazzling Gleam,Megahorn,Solar Beam,Nature's Madness
+Tapu Fini|Surf,Moonblast,Ice Beam,Hydro Pump,Nature's Madness
+Tapu Koko|Thunderbolt,Dazzling Gleam,Brave Bird,Thunder,Nature's Madness
+Tapu Lele|Psyshock,Moonblast,Focus Blast,Future Sight,Nature's Madness,Draining Kiss
+Tarountula|X-Scissor,Grass Knot,Lunge
+Tauros|Earthquake,Horn Attack,Iron Head,Trailblaze
+Teddiursa|Cross Chop,Crunch,Play Rough,Trailblaze,Swift
+Tentacool|Bubble Beam,Water Pulse,Wrap
+Tentacruel|Blizzard,Hydro Pump,Sludge Wave,Acid Spray,Scald,Payback
+Tepig|Flame Charge,Flamethrower,Body Slam
+Terapagos|Struggle
+Terrakion|Close Combat,Earthquake,Rock Slide,Sacred Sword
+Thievul|Night Slash,Play Rough,Icy Wind
+Throh|Focus Blast,Low Sweep,Body Slam,Brick Break
+Thwackey|Energy Ball,Grass Knot
+Timburr|Low Sweep,Brick Break,Rock Tomb
+Ting-Lu|Dark Pulse,Bulldoze,Earthquake
+Tinkatink|Play Rough,Flash Cannon
+Tinkaton|Play Rough,Flash Cannon,Heavy Slam,Bulldoze,Gigaton Hammer
+Tinkatuff|Play Rough,Flash Cannon
+Tirtouga|Surf,Ancient Power,Body Slam
+Toedscool|Earth Power,Seed Bomb,Wrap
+Toedscruel|Earth Power,Seed Bomb,Acid Spray,Wrap
+Togedemaru|Fell Stinger,Wild Charge,Gyro Ball
+Togekiss|Aerial Ace,Ancient Power,Dazzling Gleam,Flamethrower,Aura Sphere,Psyshock
+Togepi|Ancient Power,Dazzling Gleam,Psyshock
+Togetic|Aerial Ace,Ancient Power,Dazzling Gleam,Draining Kiss,Psyshock,Heat Wave
+Torchic|Flame Charge,Flamethrower,Rock Tomb
+Torkoal|Earthquake,Overheat,Solar Beam,Flame Wheel
+Torracat|Flamethrower,Flame Charge,Crunch
+Torterra|Earthquake,Solar Beam,Sand Tomb,Stone Edge,Frenzy Plant
+Totodile|Aqua Jet,Crunch,Water Pulse
+Toucannon|Drill Peck,Rock Blast,Flash Cannon,Beak Blast
+Toxapex|Brine,Gunk Shot,Sludge Wave
+Toxel|Power-Up Punch
+Toxicroak|Dynamic Punch,Mud Bomb,Sludge Bomb,Shadow Ball,Drain Punch
+Toxtricity|Acid Spray,Discharge,Wild Charge,Power-Up Punch,Swift
+Tranquill|Heat Wave,Aerial Ace,Sky Attack
+Trapinch|Crunch,Dig,Sand Tomb,Scorching Sands
+Treecko|Aerial Ace,Energy Ball,Grass Knot
+Trevenant|Seed Bomb,Shadow Ball,Foul Play
+Tropius|Aerial Ace,Leaf Blade,Stomp,Brutal Swing
+Trubbish|Gunk Shot,Seed Bomb
+Trumbeak|Drill Peck,Rock Blast,Sky Attack
+Tsareena|Energy Ball,Draining Kiss,Grass Knot,Stomp,Triple Axel,High Jump Kick
+Turtonator|Overheat,Flamethrower,Dragon Pulse,Flash Cannon,Brutal Swing,Dragon Claw
+Turtwig|Body Slam,Energy Ball,Seed Bomb
+Tympole|Water Pulse,Mud Bomb,Sludge Wave
+Tynamo|Struggle
+Type: Null|Tri Attack,Iron Head,Aerial Ace
+Typhlosion|Blast Burn,Fire Blast,Overheat,Solar Beam,Thunder Punch
+Tyranitar|Crunch,Fire Blast,Stone Edge,Brutal Swing
+Tyrantrum|Crunch,Stone Edge,Outrage,Earthquake,Meteor Beam,Rock Tomb
+Tyrogue|Brick Break,Low Sweep,Rock Slide
+Tyrunt|Stomp,Ancient Power,Dragon Claw,Rock Tomb,Psychic Fangs
+Umbreon|Dark Pulse,Foul Play,Last Resort,Psychic
+Unfezant|Heat Wave,Hyper Beam,Sky Attack
+Unown|Struggle
+Ursaluna|Fire Punch,Thunder Punch,Aerial Ace,High Horsepower,Ice Punch,Trailblaze,Swift,Play Rough
+Ursaring|Close Combat,Hyper Beam,Play Rough,Trailblaze,Swift
+Uxie|Future Sight,Swift,Thunder
+Vanillish|Icy Wind,Ice Beam,Signal Beam
+Vanillite|Icy Wind,Ice Beam,Signal Beam
+Vanilluxe|Blizzard,Flash Cannon,Signal Beam,Avalanche
+Vaporeon|Aqua Tail,Hydro Pump,Last Resort,Water Pulse,Scald,Liquidation
+Varoom|Acid Spray,Gunk Shot,Gyro Ball
+Veluza|Water Pulse,Psychic Fangs,Drill Run,Crunch
+Venipede|Signal Beam,Sludge Bomb,Gyro Ball
+Venomoth|Bug Buzz,Poison Fang,Psychic,Silver Wind
+Venonat|Poison Fang,Psybeam,Signal Beam
+Venusaur|Frenzy Plant,Petal Blizzard,Sludge Bomb,Solar Beam,Sludge
+Vespiquen|Bug Buzz,Power Gem,X-Scissor,Fell Stinger,Signal Beam
+Vibrava|Bug Buzz,Bulldoze,Sand Tomb,Scorching Sands
+Victini|Overheat,Focus Blast,Psychic,V-Create,Psyshock
+Victreebel|Leaf Blade,Sludge Bomb,Solar Beam,Acid Spray,Leaf Tornado
+Vigoroth|Body Slam,Brick Break,Bulldoze,Rock Slide
+Vikavolt|X-Scissor,Discharge,Crunch,Fly
+Vileplume|Moonblast,Petal Blizzard,Solar Beam,Sludge Bomb
+Virizion|Close Combat,Leaf Blade,Stone Edge,Sacred Sword
+Vivillon|Bug Buzz,Aerial Ace,Energy Ball,Hurricane
+Volbeat|Bug Buzz,Signal Beam,Thunderbolt,Lunge
+Volcanion|Hydro Pump,Overheat,Earth Power,Sludge Bomb,Scald
+Volcarona|Overheat,Bug Buzz,Solar Beam,Hurricane
+Voltorb|Discharge,Gyro Ball,Signal Beam,Thunderbolt
+Vullaby|Dark Pulse,Brave Bird,Foul Play
+Vulpix|Body Slam,Flame Charge,Flamethrower,Weather Ball (Fire)
+Wailmer|Body Slam,Heavy Slam,Water Pulse,Scald
+Wailord|Blizzard,Hyper Beam,Surf,Scald
+Walking Wake|Struggle
+Walrein|Blizzard,Earthquake,Water Pulse,Icicle Spear
+Wartortle|Aqua Jet,Hydro Pump,Ice Beam
+Watchog|Crunch,Hyper Fang,Grass Knot
+Wattrel|Acrobatics,Aerial Ace,Thunderbolt
+Weavile|Avalanche,Focus Blast,Foul Play,Triple Axel
+Weedle|Struggle
+Weepinbell|Power Whip,Seed Bomb,Sludge Bomb
+Weezing|Dark Pulse,Shadow Ball,Sludge Bomb,Thunderbolt
+Whimsicott|Grass Knot,Hurricane,Moonblast,Seed Bomb
+Whirlipede|Signal Beam,Sludge Bomb,Gyro Ball
+Whiscash|Blizzard,Mud Bomb,Water Pulse,Scald
+Whismur|Disarming Voice,Flamethrower,Stomp
+Wigglytuff|Dazzling Gleam,Hyper Beam,Ice Beam,Play Rough,Disarming Voice,Icy Wind,Swift
+Wiglett|Liquidation,Dig,Surf
+Wimpod|Bug Buzz
+Wingull|Air Cutter,Ice Beam,Water Pulse
+Wishiwashi|Brine,Surf,Aqua Tail
+Wo-Chien|Dark Pulse,Grass Knot,Leaf Storm
+Wobbuffet|Mirror Coat
+Woobat|Air Cutter,Aerial Ace,Psyshock
+Wooloo|Wild Charge,Payback,Stomp
+Wooper|Body Slam,Dig,Mud Bomb
+Wugtrio|Liquidation,Dig,Surf
+Wurmple|Struggle
+Wynaut|Mirror Coat
+Wyrdeer|Megahorn,Stomp,Wild Charge,Psychic
+Xatu|Aerial Ace,Future Sight,Ominous Wind,Psyshock,Shadow Ball
+Xerneas|Moonblast,Megahorn,Close Combat,Giga Impact,Thunder
+Xurkitree|Discharge,Thunder,Power Whip,Dazzling Gleam
+Yamask|Shadow Ball,Dark Pulse,Ominous Wind
+Yamper|Crunch,Thunder
+Yanma|Aerial Ace,Ancient Power,Silver Wind
+Yanmega|Aerial Ace,Ancient Power,Bug Buzz
+Yungoos|Hyper Fang,Crunch,Rock Tomb
+Yveltal|Dark Pulse,Hurricane,Focus Blast,Hyper Beam,Psychic,Oblivion Wing
+Zangoose|Close Combat,Dig,Night Slash
+Zapdos|Thunder,Thunderbolt,Zap Cannon,Ancient Power,Drill Peck,Heat Wave
+Zarude|Power Whip,Energy Ball,Dark Pulse
+Zebstrika|Flame Charge,Discharge,Wild Charge
+Zekrom|Outrage,Wild Charge,Flash Cannon,Crunch,Fusion Bolt
+Zeraora|Thunder Punch,Discharge,Wild Charge,Plasma Fists,Dynamic Punch
+Zigzagoon|Dig,Grass Knot,Thunderbolt
+Zoroark|Foul Play,Sludge Bomb,Flamethrower,Night Shade
+Zorua|Foul Play,Aerial Ace,Dark Pulse,Night Shade
+Zubat|Air Cutter,Poison Fang,Sludge Bomb,Swift
+Zweilous|Dragon Pulse,Dark Pulse,Body Slam

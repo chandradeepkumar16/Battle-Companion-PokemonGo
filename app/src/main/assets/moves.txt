@@ -1,0 +1,261 @@
+Acid Spray|poison|20|45
+Acid Spray+|poison|20|40
+Acrobatics|flying|110|55
+Aerial Ace|flying|60|45
+Aeroblast|flying|170|75
+Air Cutter|flying|60|40
+Ancient Power|rock|60|45
+Aqua Jet|water|70|40
+Aqua Step|water|55|40
+Aqua Tail|water|55|35
+Armor Cannon|fire|90|40
+Aura Sphere|fighting|80|40
+Aura Wheel|dark|100|45
+Aura Wheel|electric|100|45
+Aurora Beam|ice|80|60
+Avalanche|ice|90|45
+Beak Blast|flying|110|55
+Behemoth Bash|steel|80|45
+Behemoth Blade|steel|100|55
+Bitter Blade|fire|60|40
+Blast Burn|fire|110|50
+Blaze Kick|fire|60|35
+Bleakwind Storm|flying|70|45
+Blizzard|ice|140|75
+Body Slam|normal|65|40
+Bone Club|ground|55|35
+Boomburst|normal|150|70
+Brave Bird|flying|130|55
+Brave Bird+|flying|70|40
+Breaking Swipe|dragon|50|50
+Brick Break|fighting|50|40
+Brick Break+|fighting|40|35
+Brine|water|100|60
+Brutal Swing|dark|60|35
+Bubble Beam|water|50|50
+Bug Buzz|bug|100|60
+Bulldoze|ground|80|55
+Chilling Water|water|60|45
+Chilling Water+|water|45|40
+Clanging Scales|dragon|120|45
+Close Combat|fighting|100|45
+Crabhammer|water|85|50
+Cross Chop|fighting|60|35
+Cross Poison|poison|50|35
+Crunch|dark|70|45
+Crush Grip|normal|110|50
+Darkest Lariat|dark|120|60
+Dark Pulse|dark|80|45
+Dark Pulse+|dark|60|40
+Dazzling Gleam|fairy|90|55
+Dig|ground|70|45
+Disarming Voice|fairy|70|45
+Discharge|electric|55|40
+Discharge+|electric|50|35
+Dive|water|50|40
+Doom Desire|steel|80|40
+Double Iron Bash|steel|70|35
+Draco Meteor|dragon|150|65
+Dragon Ascent|flying|110|45
+Dragon Claw|dragon|80|50
+Dragon Energy|dragon|90|45
+Dragon Pulse|dragon|90|55
+Draining Kiss|fairy|80|55
+Drain Punch|fighting|40|40
+Drill Peck|flying|70|40
+Drill Peck+|flying|60|35
+Drill Run|ground|70|40
+Drum Beating|grass|60|35
+Dynamax Cannon|dragon|80|45
+Dynamic Punch|fighting|90|45
+Dynamic Punch+|fighting|130|80
+Earthquake|ground|120|65
+Earth Power|ground|90|50
+Energy Ball|grass|80|45
+Feather Dance|flying|35|50
+Fell Stinger|bug|20|35
+Fell Stinger+|bug|40|35
+Fire Blast|fire|140|80
+Fire Punch|fire|60|40
+Flamethrower|fire|90|55
+Flame Burst|fire|70|55
+Flame Charge|fire|65|50
+Flame Wheel|fire|80|45
+Flash Cannon|steel|110|65
+Flower Trick|grass|30|35
+Fly|flying|80|45
+Flying Press|fighting|90|40
+Focus Blast|fighting|150|75
+Foul Play|dark|65|40
+Freeze Shock|ice|120|60
+Frenzy Plant|grass|100|45
+Frustration|normal|10|70
+Fusion Bolt|electric|90|45
+Fusion Flare|fire|90|45
+Future Sight|psychic|110|65
+Future Sight+|psychic|130|80
+Gigaton Hammer|steel|130|60
+Giga Drain|grass|50|80
+Giga Impact|normal|150|80
+Glaciate|ice|60|40
+Glaive Rush|dragon|90|40
+Grass Knot|grass|90|50
+Gunk Shot|poison|130|75
+Gyro Ball|steel|80|50
+Heart Stamp|psychic|40|40
+Heat Wave|fire|85|45
+Heavy Slam|steel|70|50
+High Horsepower|ground|100|55
+High Jump Kick|fighting|110|55
+Horn Attack|normal|40|35
+Hurricane|flying|110|60
+Hydro Cannon|water|80|40
+Hydro Pump|water|130|75
+Hydro Pump Blastoise|water|90|80
+Hyper Beam|normal|150|80
+Hyper Fang|normal|80|50
+Ice Beam|ice|90|55
+Ice Beam+|ice|80|50
+Ice Burn|ice|120|60
+Ice Punch|ice|60|40
+Icicle Spear|ice|70|40
+Icy Wind|ice|60|45
+Iron Head|steel|85|50
+Kowtow Cleave|dark|75|40
+Last Resort|normal|90|55
+Leaf Blade|grass|70|35
+Leaf Storm|grass|130|55
+Leaf Tornado|grass|45|40
+Liquidation|water|70|45
+Liquidation+|water|55|40
+Low Sweep|fighting|40|40
+Lunge|bug|70|45
+Luster Purge|psychic|120|60
+Magma Storm|fire|65|40
+Magnet Bomb|steel|70|40
+Megahorn|bug|110|55
+Mega Drain|grass|25|55
+Meteor Beam|rock|120|60
+Meteor Mash|steel|100|45
+Mind Blown|fire|90|35
+Mirror Coat|psychic|75|45
+Mirror Shot|steel|35|35
+Mist Ball|psychic|120|60
+Moonblast|fairy|90|50
+Moonblast+|fairy|80|50
+Moongeist Beam|ghost|135|65
+Muddy Water|water|35|35
+Mud Bomb|ground|75|50
+Multi-Attack|normal|75|40
+Mystical Fire|fire|60|45
+Mystical Fire+|fire|50|40
+Nature's Madness|fairy|80|50
+Night Shade|ghost|70|45
+Night Shade+|ghost|55|45
+Night Slash|dark|50|35
+Oblivion Wing|flying|85|50
+Obstruct|dark|15|40
+Octazooka|water|50|50
+Ominous Wind|ghost|45|45
+Ominous Wind+|ghost|50|40
+Origin Pulse|water|130|60
+Outrage|dragon|110|60
+Outrage+|dragon|80|50
+Overheat|fire|130|55
+Parabolic Charge|electric|70|50
+Payback|dark|110|60
+Petal Blizzard|grass|110|65
+Plasma Fists|electric|60|35
+Play Rough|fairy|90|60
+Poison Fang|poison|50|40
+Poltergeist|ghost|150|75
+Power Gem|rock|85|50
+Power-Up Punch|fighting|20|35
+Power Whip|grass|90|50
+Precipice Blades|ground|130|60
+Psybeam|psychic|70|60
+Psybeam+|psychic|60|45
+Psychic|psychic|75|55
+Psychic Fangs|psychic|40|35
+Psycho Boost|psychic|85|35
+Psyshock|psychic|70|40
+Psystrike|psychic|90|50
+Pyro Ball|fire|75|40
+Rage Fist|ghost|55|40
+Razor Shell|water|35|35
+Rest|normal|50|35
+Return|normal|130|70
+Roar of Time|dragon|150|65
+Rock Blast|rock|50|40
+Rock Slide|rock|70|40
+Rock Tomb|rock|75|50
+Rock Wrecker|rock|110|50
+Sacred Fire|fire|130|65
+Sacred Sword|fighting|60|35
+Sandsear Storm|ground|70|45
+Sand Tomb|ground|55|45
+Scald|water|85|50
+Scorching Sands|ground|80|50
+Secret Sword|fighting|70|35
+Seed Bomb|grass|55|40
+Seed Bomb+|grass|60|40
+Seed Flare|grass|130|75
+Shadow Ball|ghost|90|50
+Shadow Bone|ghost|80|45
+Shadow Force|ghost|120|65
+Shadow Punch|ghost|55|35
+Shadow Sneak|ghost|75|50
+Signal Beam|bug|75|55
+Silver Wind|bug|75|45
+Skull Bash|normal|130|75
+Sky Attack|flying|75|50
+Sludge|poison|70|40
+Sludge Bomb|poison|80|50
+Sludge Wave|poison|110|65
+Snipe Shot|water|65|35
+Solar Beam|grass|150|80
+Spacial Rend|dragon|95|55
+Sparkling Aria|water|80|45
+Spirit Shackle|ghost|50|40
+Springtide Storm (Speculative)|fairy|60|45
+Stomp|normal|55|40
+Stone Edge|rock|100|55
+Struggle|normal|35|100
+Submission|fighting|60|50
+Sunsteel Strike|steel|135|65
+Superpower|fighting|85|40
+Surf|water|75|45
+Surf+|water|55|35
+Swift|normal|55|35
+Synchronoise|psychic|65|35
+Techno Blast (Burn)|fire|120|55
+Techno Blast (Chill)|ice|120|55
+Techno Blast (Douse)|water|120|55
+Techno Blast (Normal)|normal|120|55
+Techno Blast (Shock)|electric|120|55
+Thunder|electric|100|60
+Thunderbolt|electric|90|55
+Thunder Cage|electric|60|40
+Thunder Punch|electric|60|40
+Torch Song|fire|70|45
+Trailblaze|grass|65|45
+Triple Axel|ice|60|40
+Tri Attack|normal|65|50
+Twister|dragon|70|40
+Upper Hand|fighting|70|40
+Vise Grip|normal|70|40
+Volt Tackle|electric|90|40
+Volt Tackle+|electric|65|35
+V-Create|fire|95|40
+Water Pulse|water|80|50
+Weather Ball (Fire)|fire|60|35
+Weather Ball (Ice)|ice|60|35
+Weather Ball (Normal)|normal|60|35
+Weather Ball (Rock)|rock|60|35
+Weather Ball (Water)|water|60|35
+Wildbolt Storm|electric|70|45
+Wild Charge|electric|100|45
+Wrap|normal|70|45
+X-Scissor|bug|65|40
+Zap Cannon|electric|150|80
+Zap Cannon+|electric|70|45

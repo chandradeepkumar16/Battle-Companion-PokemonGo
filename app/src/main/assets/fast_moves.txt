@@ -1,0 +1,99 @@
+Acid|poison|6|8|2
+Air Slash|flying|9|9|3
+Astonish|ghost|12|10|3
+Bite|dark|2|4|1
+Bubble|water|8|11|3
+Bug Bite|bug|4|3|1
+Bullet Punch|steel|7|7|2
+Bullet Seed|grass|5|13|3
+Charge Beam|electric|6|11|3
+Charm|fairy|12|8|3
+Confusion|psychic|16|14|4
+Counter|fighting|8|6|2
+Cut|normal|3|2|1
+Double Kick|fighting|8|12|3
+Dragon Breath|dragon|3|4|1
+Dragon Tail|dragon|9|12|3
+Ember|fire|4|9|2
+Extrasensory|psychic|8|10|3
+Fairy Wind|fairy|4|9|2
+Feint Attack|dark|6|6|2
+Fire Fang|fire|8|6|2
+Fire Spin|fire|11|10|3
+Force Palm|fighting|13|10|3
+Frost Breath|ice|7|5|2
+Fury Cutter|bug|3|4|1
+Geomancy|fairy|8|13|3
+Gust|flying|16|14|4
+Hex|ghost|7|13|3
+Hidden Power (Bug)|bug|9|8|3
+Hidden Power (Dark)|dark|9|8|3
+Hidden Power (Dragon)|dragon|9|8|3
+Hidden Power (Electric)|electric|9|8|3
+Hidden Power (Fighting)|fighting|9|8|3
+Hidden Power (Fire)|fire|9|8|3
+Hidden Power (Flying)|flying|9|8|3
+Hidden Power (Ghost)|ghost|9|8|3
+Hidden Power (Grass)|grass|9|8|3
+Hidden Power (Ground)|ground|9|8|3
+Hidden Power (Ice)|ice|9|8|3
+Hidden Power|normal|9|8|3
+Hidden Power (Poison)|poison|9|8|3
+Hidden Power (Psychic)|psychic|9|8|3
+Hidden Power (Rock)|rock|9|8|3
+Hidden Power (Steel)|steel|9|8|3
+Hidden Power (Water)|water|9|8|3
+Ice Fang|ice|8|6|2
+Ice Shard|ice|9|10|3
+Incinerate|fire|20|20|5
+Infestation|bug|10|12|3
+Iron Tail|steel|10|7|3
+Karate Chop|fighting|5|9|2
+Leafage|grass|6|8|2
+Lick|ghost|3|3|1
+Lock On|normal|1|5|1
+Low Kick|fighting|6|8|2
+Magical Leaf|grass|10|10|3
+Metal Claw|steel|5|7|2
+Metal Sound|steel|5|8|2
+Mud Shot|ground|3|9|2
+Mud Slap|ground|11|10|3
+Peck|flying|6|8|2
+Poison Jab|poison|7|7|2
+Poison Sting|poison|4|9|2
+Pound|normal|4|4|2
+Powder Snow|ice|6|8|2
+Present|normal|3|12|3
+Psycho Cut|psychic|4|9|2
+Psywave|psychic|3|4|1
+Quick Attack|normal|5|8|2
+Razor Leaf|grass|9|4|2
+Rock Smash|fighting|9|7|3
+Rock Throw|rock|8|4|2
+Rollout|rock|7|13|3
+Sand Attack|ground|2|4|1
+Scratch|normal|3|4|1
+Shadow Claw|ghost|6|8|2
+Smack Down|rock|11|8|3
+Snarl|dark|5|13|3
+Soak|water|6|8|2
+Spark|electric|5|7|2
+Splash|water|0|12|4
+Steel Wing|steel|7|5|2
+Struggle Bug|bug|9|8|3
+Sucker Punch|dark|8|7|2
+Tackle|normal|3|3|1
+Take Down|normal|14|9|3
+Thunder Fang|electric|8|6|2
+Thunder Shock|electric|4|9|2
+Vine Whip|grass|5|8|2
+Volt Switch|electric|14|16|4
+Waterfall|water|11|10|3
+Water Gun|water|3|3|1
+Water Gun Fast Blastoise|water|6|4|2
+Water Shuriken|water|6|14|3
+Wing Attack|flying|5|8|2
+Yawn|normal|0|12|4
+Zen Headbutt|psychic|8|6|3
+Air Slash|flying|0|6|3
+Psycho Cut|psychic|0|6|2
