@@ -23,15 +23,15 @@ Battle Companion reads visible battle screens, tracks the active matchup and pre
   </tr>
   <tr>
     <td align="center" width="50%"><strong>Team overview</strong></td>
-    <td align="center" width="50%"><strong>Incoming charged attack</strong></td>
+    <td align="center" width="50%"><strong>Shield guidance</strong></td>
   </tr>
   <tr>
     <td align="center" valign="top"><img src="docs/team-hud.png" alt="Expanded team overview" width="260"></td>
-    <td align="center" valign="top"><img src="docs/shield-prompt.jpg" alt="Charged attack announcement during battle" width="260"></td>
+    <td align="center" valign="top"><img src="docs/shield-prompt.jpg" alt="HUD showing shield guidance and uncertainty" width="260"></td>
   </tr>
   <tr>
     <td align="center" valign="top">Expand the HUD to inspect the detected team.</td>
-    <td align="center" valign="top">Shield guidance can appear when an incoming attack is detected.</td>
+    <td align="center" valign="top">The HUD shows shield guidance and indicates when damage or energy is uncertain.</td>
   </tr>
 </table>
 
