@@ -11,22 +11,22 @@ Battle Companion reads visible battle screens, tracks the active matchup and pre
 <table>
   <tr>
     <td align="center" width="50%"><strong>Battle recommendation</strong></td>
-    <td align="center" width="50%"><strong>Move comparison</strong></td>
+    <td align="center" width="50%"><strong>App dashboard</strong></td>
   </tr>
   <tr>
     <td align="center" valign="top"><img src="docs/battle-hud.png" alt="Compact battle recommendation" width="260"></td>
-    <td align="center" valign="top"><img src="docs/live-moves.jpg" alt="Live move comparison during a battle" width="260"></td>
+    <td align="center" valign="top"><img src="docs/app-dashboard.jpg" alt="Battle Companion dashboard" width="260"></td>
   </tr>
   <tr>
     <td align="center" valign="top">See KEEP or SWITCH while the matchup changes.</td>
-    <td align="center" valign="top">Compare move names and effective power for both sides.</td>
+    <td align="center" valign="top">Launch the overlay or open battle history from the dashboard.</td>
   </tr>
   <tr>
     <td align="center" width="50%"><strong>Team overview</strong></td>
     <td align="center" width="50%"><strong>Shield guidance</strong></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><img src="docs/team-hud.png" alt="Expanded team overview" width="260"></td>
+    <td align="center" valign="top"><img src="docs/team-selection.jpg" alt="Detected team during party selection" width="260"></td>
     <td align="center" valign="top"><img src="docs/shield-prompt.jpg" alt="HUD showing shield guidance and uncertainty" width="260"></td>
   </tr>
   <tr>
