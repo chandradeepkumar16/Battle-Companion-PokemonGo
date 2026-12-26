@@ -27,7 +27,7 @@ public class Capture extends Service {
     WindowManager wm;
     WindowManager.LayoutParams position;
     LinearLayout panel;
-    TextView action, name, ownDamage, foeDamage, closeDetails;
+    TextView action, name, ownDamage, foeDamage, closeDetails, dismissHud;
     LinearLayout statsRow;
     Dex dex;
     final BattleState state=new BattleState();
@@ -223,6 +223,10 @@ public class Capture extends Service {
         name=label("Identifying…",15,0xffffffff);name.setTypeface(null,Typeface.BOLD);row.addView(name);
         closeDetails=label("×",20,0xffcbd5e1);closeDetails.setPadding(dp(12),0,dp(2),0);
         closeDetails.setOnTouchListener((v,e)->{if(e.getActionMasked()==MotionEvent.ACTION_UP)closeExpanded();return true;});row.addView(closeDetails);
+        dismissHud=label("Dismiss",11,0xfffda4af);
+        dismissHud.setPadding(dp(10),dp(6),dp(4),dp(6));
+        dismissHud.setContentDescription("Dismiss Battle Companion overlay");
+        dismissHud.setOnClickListener(v->stopSelf());row.addView(dismissHud);
         panel.addView(row);
         statsRow=new LinearLayout(this);statsRow.setOrientation(LinearLayout.HORIZONTAL);
         statsRow.setPadding(0,dp(2),0,0);
@@ -285,6 +289,7 @@ public class Capture extends Service {
         name.setText(best==null?(state.roster.size()<3?"team "+state.roster.size()+"/3…":state.opponent==null?"opponent…":"Identifying…"):best);
         name.setVisibility(idle?View.GONE:View.VISIBLE);
         closeDetails.setVisibility(expanded?View.VISIBLE:View.GONE);
+        dismissHud.setVisibility(expanded?View.VISIBLE:View.GONE);
         statsRow.setVisibility(idle || state.ownActive==null || state.opponent==null?View.GONE:View.VISIBLE);
         LinearLayout.LayoutParams statsSize=(LinearLayout.LayoutParams)statsRow.getLayoutParams();
         statsSize.width=dp(details?310:230);statsRow.setLayoutParams(statsSize);
