@@ -17,6 +17,7 @@ final class BattleState {
     final LinkedHashSet<String> pendingRoster=new LinkedHashSet<>();
     int rosterVotes;
     long lastEnemyAt,lastBattleAt,lastPartyAt;
+    long pendingOpponentAt;
 
     void update(List<Observation> seen,List<String> ownMoves,List<String> enemyMoves,
                 String visibleText,long now,int liveBalls) {
@@ -52,8 +53,12 @@ final class BattleState {
         }
         if(right!=null) {
             if(right.equals(pendingOpponent))opponentVotes++;
-            else {pendingOpponent=right;opponentVotes=1;}
-            if(opponentVotes>=2){opponent=right;lastEnemyAt=now;}
+            else {pendingOpponent=right;opponentVotes=1;pendingOpponentAt=now;}
+            if(opponentVotes>=2){
+                if(!right.equals(opponent))android.util.Log.i("BattleCompanion",
+                    "Opponent switch confirmed in "+(now-pendingOpponentAt)+" ms: "+right);
+                opponent=right;lastEnemyAt=now;
+            }
         }
         // Battle animations can obscure the opponent label for several seconds.
         // Keep a confirmed identity while the player's battle label remains visible.
@@ -89,13 +94,27 @@ final class BattleState {
     Set<String> movesFor(String name){return ownChargedMoves.getOrDefault(name,new LinkedHashSet<>());}
     Set<String> observedMovesFor(String name){return observedOpponentMoves.getOrDefault(name,new LinkedHashSet<>());}
     String recommendation(Dex dex) {
+        return recommendation(dex,null,0,0);
+    }
+    String recommendation(Dex dex,CombatInsights insights,long now,long switchUntil) {
         if(opponent==null || roster.size()<3)return null;
+        // A voluntary switch is unavailable while the timer is running. A
+        // forced replacement after a faint remains available.
+        if(ownActive!=null && now<switchUntil && !fainted.contains(ownActive))return ownActive;
         String best=null;double high=-Double.MAX_VALUE;
         for(String name:roster) {
             if(fainted.contains(name))continue;
             double score=dex.score(name,opponent,movesFor(name),observedMovesFor(opponent));
             // Avoid recommending a switch for a negligible score difference.
             if(name.equals(ownActive))score+=0.20;
+            if(insights!=null){
+                CombatInsights.Energy stored=insights.forPokemon(true,name);
+                if(stored.observed){
+                    List<Dex.MoveThreat> attacks=dex.evaluateOwnMoves(name,opponent,movesFor(name));
+                    if(!attacks.isEmpty() && stored.min>=attacks.get(0).move.energy)
+                        score+=name.equals(ownActive)?0.45:0.22;
+                }
+            }
             if(score>high){high=score;best=name;}
         }
         return best;

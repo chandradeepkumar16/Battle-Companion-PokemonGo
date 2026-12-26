@@ -11,6 +11,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
+import android.widget.SeekBar;
 import android.widget.TextView;
 import java.text.DateFormat;
 import java.util.Date;
@@ -72,10 +73,10 @@ public class SessionActivity extends Activity {
     }
     private void showHistory(){
         viewingBattle=false;
-        screen("Battle history","Observed on this device · saved after battle",this::finish);
+        screen("Battle history","Observed on this device · results shown when seen",this::finish);
         List<SessionStore.SessionRow> sessions=store.completed();
         LinearLayout countRow=new LinearLayout(this);countRow.setGravity(Gravity.CENTER_VERTICAL);
-        countRow.addView(badge(sessions.size()+" COMPLETED",CYAN));
+        countRow.addView(badge(sessions.size()+" RECORDED",CYAN));
         list.addView(countRow,full(0));
         if(sessions.isEmpty()){
             LinearLayout empty=column();empty.setGravity(Gravity.CENTER);pad(empty,18,28);
@@ -83,7 +84,7 @@ public class SessionActivity extends Activity {
             TextView mark=text("◉",38,CYAN,true);mark.setGravity(Gravity.CENTER);empty.addView(mark);
             TextView heading=text("No battles recorded yet",18,WHITE,true);heading.setGravity(Gravity.CENTER);
             empty.addView(heading,full(8));
-            TextView detail=text("Launch the HUD before choosing a team. Completed observed battles appear here.",13,MUTED,false);
+            TextView detail=text("Launch the HUD before choosing a team. Observed battles appear here.",13,MUTED,false);
             detail.setGravity(Gravity.CENTER);empty.addView(detail,full(8));
             list.addView(empty,full(18));
         }
@@ -109,7 +110,10 @@ public class SessionActivity extends Activity {
         LinearLayout meta=new LinearLayout(this);meta.setGravity(Gravity.CENTER_VERTICAL);
         String date=DateFormat.getDateTimeInstance(DateFormat.MEDIUM,DateFormat.SHORT).format(new Date(row.updated));
         meta.addView(text(date,12,MUTED,false),new LinearLayout.LayoutParams(0,-2,1));
-        meta.addView(badge("COMPLETED",GREEN));card.addView(meta);
+        String result="RESULT UNKNOWN";
+        for(BattleEngine.Event event:events)if(event.kind==BattleEngine.Kind.END &&
+            ("Victory".equals(event.move)||"Defeat".equals(event.move)))result=event.move.toUpperCase(Locale.ROOT);
+        meta.addView(badge(result,GREEN));card.addView(meta);
         LinearLayout matchup=new LinearLayout(this);matchup.setGravity(Gravity.CENTER_VERTICAL);
         matchup.addView(portrait(player,true),new LinearLayout.LayoutParams(dp(42),dp(42)));
         LinearLayout names=column();names.setPadding(dp(10),0,dp(8),0);
@@ -129,8 +133,31 @@ public class SessionActivity extends Activity {
         screen("Battle timeline",name(state.active.get(BattleEngine.Side.PLAYER))+"  vs  "+
             name(state.active.get(BattleEngine.Side.OPPONENT)),this::showHistory);
         list.addView(badge(events.size()+" OBSERVED EVENTS",CYAN));
-        if(events.isEmpty())list.addView(text("No events were recognized in this battle.",14,MUTED,false),full(18));
-        for(BattleEngine.Event event:events){
+        TextView note=text("Event replay · inferred events are marked",12,MUTED,false);
+        list.addView(note,full(12));
+        SeekBar seek=new SeekBar(this);seek.setMax(events.size());seek.setProgress(events.size());
+        list.addView(seek,full(12));
+        TextView position=text("",14,CYAN,true);list.addView(position,full(6));
+        LinearLayout timeline=column();list.addView(timeline,full(12));
+        seek.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){
+            public void onProgressChanged(SeekBar bar,int progress,boolean user){
+                timeline.removeAllViews();
+                BattleEngine.State at=BattleEngine.replay(events.subList(0,progress),BattleEngine.STANDARD);
+                position.setText("Step "+progress+" / "+events.size()+" · You: "+
+                    name(at.active.get(BattleEngine.Side.PLAYER))+" · Foe: "+
+                    name(at.active.get(BattleEngine.Side.OPPONENT)));
+                if(progress==0){timeline.addView(text("Move the slider to replay observed events.",14,MUTED,false));return;}
+                int first=Math.max(0,progress-5);
+                for(int i=first;i<progress;i++)addTimelineEvent(timeline,events.get(i));
+            }
+            public void onStartTrackingTouch(SeekBar bar){}
+            public void onStopTrackingTouch(SeekBar bar){}
+        });
+        seek.setProgress(events.size()==0?0:events.size()-1);
+        seek.setProgress(events.size());
+        if(events.isEmpty())timeline.addView(text("No events were recognized in this battle.",14,MUTED,false));
+    }
+    private void addTimelineEvent(LinearLayout timeline,BattleEngine.Event event){
             boolean player=event.side==BattleEngine.Side.PLAYER;
             LinearLayout card=column();pad(card,13,12);
             card.setBackground(shape(CARD,player?0xff265e68:0xff59416a,14));
@@ -138,12 +165,13 @@ public class SessionActivity extends Activity {
             String title=event.kind.toString().replace('_',' ');
             row.addView(text(title,13,player?GREEN:0xffe6a9ed,true),new LinearLayout.LayoutParams(0,-2,1));
             row.addView(text((event.ms/1000)+"s",12,MUTED,false));card.addView(row);
-            String detail=name(event.pokemon)+(event.move==null||event.move.isEmpty()?"":"  ·  "+event.move);
+            String detail=event.kind==BattleEngine.Kind.END?
+                (event.move==null||event.move.isEmpty()?"Result not seen":event.move):
+                name(event.pokemon)+(event.move==null||event.move.isEmpty()?"":"  ·  "+event.move);
             card.addView(text(detail,15,WHITE,true),full(5));
             card.addView(text(event.source==BattleEngine.Source.SCREEN_OBSERVATION?
                 "Seen on screen":"Inferred from battle state",11,MUTED,false),full(4));
-            list.addView(card,full(10));
-        }
+            timeline.addView(card,full(10));
     }
     @Override public void onBackPressed(){if(viewingBattle)showHistory();else finish();}
     @Override protected void onDestroy(){store.close();super.onDestroy();}

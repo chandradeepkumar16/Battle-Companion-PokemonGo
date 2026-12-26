@@ -13,6 +13,10 @@ An unofficial Android overlay that reads visible Trainer Battle screens and offe
 - Detects visible Pokémon names and the active matchup using OCR and repeated observations.
 - Shows KEEP or SWITCH advice using the detected team, type effectiveness and move data.
 - Displays fast and charged move estimates for both sides. A question mark indicates a prediction and a check mark indicates a move observed on screen.
+- Measures visible HP bar changes after charged attacks and shows observed HP loss when available. Otherwise the HUD labels matchup values as effective power, which is not exact HP damage.
+- Gives one shield verdict at an incoming attack: use a shield if the available damage estimate would leave the active Pokémon below 30% HP. Estimated and observed evidence are distinguished.
+- Infers fast hits from stable HP bar changes and tracks energy as a range because a fast move's identity may be unknown. Switch advice considers stored energy and a tracked switch cooldown.
+- Saves observed battle events locally and offers a step-through event replay. A win or loss is shown only when the result banner is recognized.
 - Expands on tap to show the detected team and more details. Drag the header to reposition the HUD and tap × to close the expanded panel.
 - Supports correcting fainted status from the expanded battle panel. Reset clears the current battle state and Stop ends capture.
 - Returns to a small Battle Companion Mode control outside active battles.
@@ -29,7 +33,7 @@ Screen capture and overlay permissions are required. Stop capture using the app 
 
 ## Build from source
 
-Requirements include JDK 17, Android SDK with platform 35, and Gradle 8.11.1. Android 8.0 or newer is required by the app.
+Requirements include JDK 17, Android SDK with platform 36, and Gradle 8.11.1. Android 8.0 or newer is required by the app.
 
 Open the project in Android Studio, or set `ANDROID_HOME` to your SDK and run the following from the project root.
 
@@ -45,11 +49,13 @@ The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`. Insta
 - `Capture.java` captures frames, runs OCR and displays the movable overlay.
 - `BattleState.java` tracks names, team state and observed moves.
 - `Dex.java` reads local move and type data and scores matchups.
+- `CombatInsights.java` tracks observed HP loss, energy ranges, and shield advice.
+- `SessionStore.java` and `SessionActivity.java` save and replay local battle events.
 - `app/src/main/assets` contains the local reference tables.
 - `capture_frames.py` captures local diagnostic screenshots through ADB. Adjust its ADB path for your machine before use.
 
 ## Limitations
 
-OCR can miss names during animations or on different screen layouts. Moves remain predictions until recognized. Displayed values are estimates of effective move power, not exact HP damage. Advice depends on the visible team and available data. The project has been tried on a connected Android device, but recognition and latency vary by device. Check the game’s terms before using third-party overlays.
+OCR can miss names, moves, and result banners during animations or on different screen layouts. Fast hits inferred from HP bars may be missed or merged, so energy is a range rather than an exact counter. CP alone does not reveal level, IVs, or battle stat changes; unobserved move damage remains an estimate. A result that was not seen is labeled unknown. Event replay is a timeline of observations, not a video recording. Recognition and latency vary by device. Check the game’s terms before using third-party overlays.
 
 Battle Companion is unofficial and is not affiliated with Pokémon GO or its rights holders. Pokémon names and related marks belong to their respective owners.

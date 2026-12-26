@@ -23,43 +23,60 @@ final class CombatInsights {
             max=Math.min(100,max+gain);
             observed=true;
         }
+        void fastRange(int low,int high,long now){
+            min=Math.min(100,min+Math.max(0,low));
+            max=Math.min(100,max+Math.max(0,high));
+            observed=true;lastObservedAt=now;
+        }
         String display(long now){
             if(!observed)return "unknown";
-            if(now-lastObservedAt>2000)return "uncertain";
-            return min+"–"+max;
+            return "~"+min+"–"+max;
         }
     }
     private final Map<String,Energy> energy=new HashMap<>();
     private final Map<String,Float> damage=new HashMap<>();
+    private final Map<String,Integer> damageSamples=new HashMap<>();
     static String matchup(String opponent,String move,String player){return opponent+"|"+move+"|"+player;}
     void observeDamage(String opponent,String move,String player,float fraction){
-        if(fraction>=.08f && fraction<=1f)damage.put(matchup(opponent,move,player),fraction);
+        if(fraction<.04f || fraction>1f)return;
+        String key=matchup(opponent,move,player);
+        int n=damageSamples.getOrDefault(key,0);
+        float previous=damage.getOrDefault(key,fraction);
+        damage.put(key,(previous*Math.min(n,4)+fraction)/(Math.min(n,4)+1));
+        damageSamples.put(key,n+1);
     }
     Float knownDamage(String opponent,String move,String player){return damage.get(matchup(opponent,move,player));}
     private String slot(boolean player,String pokemon){return (player?"P:":"O:")+pokemon;}
     Energy forPokemon(boolean player,String pokemon){
         return energy.computeIfAbsent(slot(player,pokemon),ignored->new Energy());
     }
-    void reset(){energy.clear();}
+    void startAtZero(boolean player,String pokemon,long now){
+        if(pokemon==null)return;
+        Energy e=forPokemon(player,pokemon);
+        e.min=e.max=0;e.observed=true;e.lastObservedAt=now;
+    }
+    void reset(){energy.clear();damage.clear();damageSamples.clear();}
     static String shieldAdvice(int shields,Float hp,List<Dex.MoveThreat> threats,int living,Float measuredDamage){
         if(shields==0)return "TAKE HIT · no shields left";
-        float health=hp==null?.50f:Math.max(.01f,Math.min(1f,hp));
+        if(hp==null)return "USE SHIELD · HP unreadable";
+        float health=Math.max(.01f,Math.min(1f,hp));
         if(measuredDamage!=null){
-            float risk=measuredDamage/health;
-            boolean shield=risk>=.8f || (living<=1 && risk>=.55f);
-            return (shield?"USE SHIELD":"TAKE HIT")+" · last hit ~"+Math.round(measuredDamage*100)+"% HP";
+            float remaining=health-measuredDamage;
+            boolean shield=remaining<.30f;
+            return (shield?"USE SHIELD":"TAKE HIT")+" · observed, leaves ~"+
+                Math.max(0,Math.round(remaining*100))+"% HP";
         }
         if(threats==null || threats.isEmpty())
-            return health<.35f?"USE SHIELD · low HP, move unknown":"TAKE HIT · move unknown";
+            return health<.30f?"USE SHIELD · move unknown":"TAKE HIT · move unknown";
         double strongest=0;
-        boolean allResisted=true;
         for(Dex.MoveThreat threat:threats){
             strongest=Math.max(strongest,threat.effDamage);
-            allResisted &= threat.mult<1.0;
         }
+        // Effective power is not HP damage. Until a hit is observed, only use it
+        // to distinguish resisted moves from a plausible knockout threat.
         float projected=Math.min(.9f,(float)strongest/250f);
-        boolean shield=!allResisted &&
-            (health<=projected*1.2f || (living<=1 && health<=projected*1.65f));
-        return shield?"USE SHIELD · projected risk":"TAKE HIT · projected to survive";
+        boolean shield=health-projected<.30f;
+        return (shield?"USE SHIELD · may fall below 30%":"TAKE HIT · likely above 30%")+
+            " (estimate)";
     }
 }

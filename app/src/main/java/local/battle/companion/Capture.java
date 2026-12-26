@@ -34,11 +34,14 @@ public class Capture extends Service {
     final CombatInsights insights=new CombatInsights();
     Float observedHp;
     int observedShields=-1;
+    int observedFoeShields=-1,pendingFoeShields=-1,foeShieldVotes;
     volatile boolean busy, ended;
     volatile long activeFrameId;
     volatile long lastPartyScan, lastStart, lastLatency;
+    long latencyTotal,latencyMax;
+    int latencySamples;
     volatile long lastMoveScan;
-    long chargeWindowUntil;
+    volatile long chargeWindowUntil;
     int overlayHideToken;
     int collapseToken;
     long autoDetailsUntil;
@@ -48,10 +51,10 @@ public class Capture extends Service {
     long lastRender;
     boolean expanded;
     SessionStore recordingStore;
-    String recordingId;
+    volatile String recordingId;
     long recordingStart;
     long shieldPromptAt;
-    long shieldAdviceUntil;
+    volatile long shieldAdviceUntil;
     long lastChargedMoveAt;
     String lastChargedMoveKey="";
     long lastCountedPromptAt;
@@ -60,22 +63,45 @@ public class Capture extends Service {
     int shieldsBeforeCharge=-1;
     String playerBeforeCharge,foeBeforeCharge,moveToMeasure;
     long measureUntil;
+    long measuredPromptAt;
     String recordedFast;
+    long ownSwitchUntil;
+    Float stableHp,pendingHp;
+    Float stableFoeHp,pendingFoeHp;
+    int foeHpVotes;
+    String lastFoeHpOwner;
+    Float observedFoeHp,foeHpBeforeOwnCharge;
+    String ownMoveToMeasure,ownBeforeCharge,foeBeforeOwnCharge;
+    long ownMeasureUntil;
+    long lastOwnChargedAt;
+    String lastOwnChargedKey="";
+    int hpVotes;
+    String lastHpOwner;
+    String observedResult;
     final ArrayList<BattleEngine.Event> recorded=new ArrayList<>();
     void startObservedSession() {
         if(recordingId!=null)return;
         insights.reset();observedHp=null;observedShields=-1;
+        observedFoeShields=-1;
+        long now=SystemClock.elapsedRealtime();
+        if(state.lastPartyAt>0 && now-state.lastPartyAt<15000){
+            for(String member:state.roster)insights.startAtZero(true,member,now);
+            insights.startAtZero(false,state.opponent,now);
+        }
         if(recordingStore==null)recordingStore=new SessionStore(this);
         recordingId=java.util.UUID.randomUUID().toString();
         recordingStart=SystemClock.elapsedRealtime();recorded.clear();
+        observedResult=null;
         observeIdentity(state.ownActive,true);observeIdentity(state.opponent,false);
         recordingStore.save(recordingId,recorded,false);
     }
     void finishObservedSession() {
         if(recordingId==null)return;
         recorded.add(new BattleEngine.Event(java.util.UUID.randomUUID().toString(),BattleEngine.Kind.END,
-            BattleEngine.Side.PLAYER,"","",SystemClock.elapsedRealtime()-recordingStart,0,0,1,
-            BattleEngine.Source.DERIVED,0.8,false));
+            BattleEngine.Side.PLAYER,"",observedResult==null?"Result not seen":observedResult,
+            SystemClock.elapsedRealtime()-recordingStart,0,0,1,
+            observedResult==null?BattleEngine.Source.DERIVED:BattleEngine.Source.SCREEN_OBSERVATION,
+            observedResult==null?0.3:0.9,false));
         recordingStore.save(recordingId,recorded,true);recordingId=null;recorded.clear();
     }
     void toggleRecording() {
@@ -95,9 +121,10 @@ public class Capture extends Service {
     void observeIdentity(String name,boolean player) {
         if(recordingId==null || name==null)return;
         BattleEngine.Side side=player?BattleEngine.Side.PLAYER:BattleEngine.Side.OPPONENT;
+        String previous=BattleEngine.replay(recorded,BattleEngine.STANDARD).active.get(side);
+        if(name.equals(previous))return;
         boolean first=true;
         for(BattleEngine.Event e:recorded)if(e.side==side && e.kind==BattleEngine.Kind.SWITCH)first=false;
-        String previous=BattleEngine.replay(recorded,BattleEngine.STANDARD).active.get(side);
         boolean forced=first || (previous!=null && BattleEngine.replay(recorded,BattleEngine.STANDARD)
             .fainted.contains(BattleEngine.slot(side,previous)));
         recorded.add(new BattleEngine.Event(java.util.UUID.randomUUID().toString(),BattleEngine.Kind.SWITCH,
@@ -141,6 +168,33 @@ public class Capture extends Service {
         recorded.add(BattleEngine.Event.manual(BattleEngine.Kind.SHIELD,BattleEngine.Side.PLAYER,
             state.ownActive,"",SystemClock.elapsedRealtime()-recordingStart,0,0,1,false));
         recordingStore.save(recordingId,recorded,false);renderedKey="";render();
+    }
+    void observeFastHit(String pokemon,boolean player,long now){
+        List<String> pool=dex.speciesFastMoves.get(Dex.key(pokemon));
+        if(pool==null || pool.isEmpty())return;
+        int low=100,high=0;
+        for(String name:pool){
+            Dex.Move move=dex.fastMoves.get(Dex.key(name));
+            if(move==null)continue;
+            low=Math.min(low,move.energy);high=Math.max(high,move.energy);
+        }
+        if(high==0)return;
+        insights.forPokemon(player,pokemon).fastRange(low,high,now);
+        if(recordingId!=null){
+            recorded.add(new BattleEngine.Event(java.util.UUID.randomUUID().toString(),
+                BattleEngine.Kind.FAST,player?BattleEngine.Side.PLAYER:BattleEngine.Side.OPPONENT,
+                pokemon,"Fast hit · move unknown",
+                now-recordingStart,0,0,1,BattleEngine.Source.DERIVED,0.5,false));
+            recordingStore.save(recordingId,recorded,false);
+        }
+    }
+    void recordObservedShield(boolean player,long now){
+        if(recordingId==null)return;
+        recorded.add(new BattleEngine.Event(java.util.UUID.randomUUID().toString(),
+            BattleEngine.Kind.SHIELD,player?BattleEngine.Side.PLAYER:BattleEngine.Side.OPPONENT,
+            player?state.ownActive:state.opponent,"",now-recordingStart,0,0,1,
+            BattleEngine.Source.SCREEN_OBSERVATION,0.8,false));
+        recordingStore.save(recordingId,recorded,false);
     }
     void addFastControls(boolean player) {
         String mon=player?state.ownActive:state.opponent;
@@ -204,7 +258,7 @@ public class Capture extends Service {
             image=source.acquireLatestImage();
             if(image==null || ended || busy)return;
             long now=SystemClock.elapsedRealtime();
-            if(now-lastStart<120)return;
+            if(now-lastStart<90)return;
             busy=true;lastStart=now;
             Image.Plane plane=image.getPlanes()[0];
             int stride=plane.getRowStride()/plane.getPixelStride();
@@ -218,10 +272,15 @@ public class Capture extends Service {
             int top=Math.round(sh*.16f);
             int start=Math.round(sh*.56f);
             int end=state.roster.size()<3?Math.round(sh*.94f):sh;
-            boolean moveScan=state.opponent!=null && now-lastMoveScan>350;
+            boolean urgent=now<chargeWindowUntil || now<shieldAdviceUntil;
+            boolean resultWindow=recordingId!=null && state.lastBattleAt>0 &&
+                now-state.lastBattleAt<30000;
+            boolean moveScan=(state.opponent!=null || resultWindow) &&
+                now-lastMoveScan>(urgent?150:600);
             if(moveScan)lastMoveScan=now;
             int middleStart=Math.round(sh*.16f),middleEnd=Math.round(sh*.86f);
-            int middle=moveScan?(middleEnd-middleStart)/2:0;
+            int middleScale=resultWindow && state.opponent==null?1:2;
+            int middle=moveScan?(middleEnd-middleStart)/middleScale:0;
             int extra=party?end-start:0;
             Bitmap scan=Bitmap.createBitmap(sw,top+middle+extra,Bitmap.Config.ARGB_8888);
             Canvas c=new Canvas(scan);
@@ -231,7 +290,9 @@ public class Capture extends Service {
             if(party)c.drawBitmap(padded,new Rect(0,Math.round(h*.56f),w,Math.round((float)h*end/sh)),new Rect(0,top+middle,sw,top+middle+extra),paint);
             int balls=countBalls(padded,w,h);
             Float frameHp=readHealth(padded,w,h);
+            Float frameFoeHp=readHealth(padded,w,h,true);
             int frameShields=readShields(padded,w,h);
+            int frameFoeShields=readShields(padded,w,h,true);
             padded.recycle();
             int epoch=generation;
             long frameId=++activeFrameId;
@@ -248,7 +309,7 @@ public class Capture extends Service {
                         boolean isTop=box.centerY()<top;
                         boolean isMiddle=moveScan && box.centerY()>=top && box.centerY()<top+middle;
                         float y=isTop?(float)box.centerY()/sh:isMiddle?
-                            (float)(middleStart+(box.centerY()-top)*2)/sh:
+                            (float)(middleStart+(box.centerY()-top)*middleScale)/sh:
                             (float)(start+box.centerY()-top-middle)/sh;
                         float x=(float)box.centerX()/sw;
                         if(isMiddle)middleText.append(line.getText()).append(' ');
@@ -266,6 +327,14 @@ public class Capture extends Service {
                     String announcement=middleText.toString();
                     String normalized=Dex.normalizeWords(announcement);
                     long observedAt=SystemClock.elapsedRealtime();
+                    String fullText=Dex.normalizeWords(result.getText());
+                    String compactText=Dex.key(result.getText());
+                    if(compactText.contains("youwin") || fullText.contains(" you win ") ||
+                        fullText.contains(" you wln ") ||
+                        fullText.contains(" victory "))observedResult="Victory";
+                    else if(compactText.contains("goodeffort") || fullText.contains(" good effort ") ||
+                        fullText.contains(" you lose ") ||
+                        fullText.contains(" effort "))observedResult="Defeat";
                     if(normalized.contains(" attack incoming ") || normalized.contains(" protect shield ")) {
                         if(observedAt-shieldPromptAt>12000){
                             shieldPromptAt=observedAt;
@@ -276,9 +345,6 @@ public class Capture extends Service {
                             moveToMeasure=null;
                         }
                         shieldAdviceUntil=observedAt+5500;
-                        if(normalized.contains(" x2 "))observedShields=2;
-                        else if(normalized.contains(" x1 "))observedShields=1;
-                        else if(normalized.contains(" x0 "))observedShields=0;
                         chargeWindowUntil=observedAt+9000;
                         if(expanded)closeExpanded();
                     }
@@ -289,7 +355,7 @@ public class Capture extends Service {
                         String chargedKey=state.opponent+":"+enemyMove;
                         if(enemyMove!=null && !ownAnnouncement && shieldPromptAt!=lastCountedPromptAt) {
                             enemyMoves.add(enemyMove);
-                            moveToMeasure=enemyMove;measureUntil=observedAt+7000;
+                            moveToMeasure=enemyMove;measureUntil=observedAt+2400;
                             shieldAdviceUntil=0;
                             lastCountedPromptAt=shieldPromptAt;
                             lastChargedMoveKey=chargedKey;lastChargedMoveAt=observedAt;
@@ -297,36 +363,132 @@ public class Capture extends Service {
                             hideForCharge(1400);
                         }
                     }
+                    if(state.ownActive!=null && normalized.contains(" used ") &&
+                        normalized.contains(" "+Dex.normalizeWords(state.ownActive).trim()+" used ")){
+                        String used=dex.recognizeOpponentMove(announcement,state.ownActive);
+                        String key=state.ownActive+":"+used;
+                        if(used!=null && (!key.equals(lastOwnChargedKey) || observedAt-lastOwnChargedAt>8000)){
+                            lastOwnChargedKey=key;lastOwnChargedAt=observedAt;
+                            ownMoveToMeasure=used;ownMeasureUntil=observedAt+2400;
+                            foeHpBeforeOwnCharge=observedFoeHp;
+                            ownBeforeCharge=state.ownActive;foeBeforeOwnCharge=state.opponent;
+                            Dex.Move definition=dex.moves.get(Dex.key(used));
+                            if(definition!=null)insights.forPokemon(true,state.ownActive).charged(definition.energy,observedAt);
+                            if(recordingId!=null){
+                                recorded.add(new BattleEngine.Event(java.util.UUID.randomUUID().toString(),
+                                    BattleEngine.Kind.CHARGED,BattleEngine.Side.PLAYER,state.ownActive,used,
+                                    observedAt-recordingStart,0,definition==null?0:definition.energy,1,
+                                    BattleEngine.Source.SCREEN_OBSERVATION,0.8,false));
+                                recordingStore.save(recordingId,recorded,false);
+                            }
+                        }
+                    }
                     String oldOwn=state.ownActive,oldFoe=state.opponent;
                     Set<String> oldRoster=new HashSet<>(state.roster);
                     Set<String> oldFainted=new HashSet<>(state.fainted);
                     state.update(seen,moves,enemyMoves,result.getText(),SystemClock.elapsedRealtime(),balls);
+                    if(recordingId!=null && state.lastPartyAt>observedAt-1500 &&
+                        observedAt-state.lastBattleAt>8000){
+                        finishObservedSession();observedResult=null;
+                    }
+                    if(observedResult!=null && state.lastPartyAt>0 &&
+                        observedAt-state.lastPartyAt<10000 &&
+                        !Objects.equals(oldFoe,state.opponent))observedResult=null;
+                    if(!Objects.equals(oldOwn,state.ownActive)){
+                        stableHp=pendingHp=null;hpVotes=0;lastHpOwner=state.ownActive;
+                        if(oldOwn!=null && state.ownActive!=null && oldRoster.equals(state.roster)
+                            && !state.fainted.contains(oldOwn)
+                            && (observedHp==null || observedHp>.05f))
+                            ownSwitchUntil=observedAt+45000;
+                    }
+                    if(!Objects.equals(oldFoe,state.opponent)){
+                        stableFoeHp=pendingFoeHp=null;foeHpVotes=0;
+                        lastFoeHpOwner=state.opponent;
+                        if(state.opponent!=null && !insights.forPokemon(false,state.opponent).observed
+                            && recordingId!=null && state.lastPartyAt>0)
+                            insights.startAtZero(false,state.opponent,observedAt);
+                    }
                     if(!oldRoster.equals(state.roster) && state.lastPartyAt>observedAt-2000){
-                        insights.reset();observedHp=null;observedShields=-1;
+                        if(recordingId!=null)finishObservedSession();
+                        observedResult=null;
+                        insights.reset();observedHp=null;observedShields=-1;ownSwitchUntil=0;
                     }
                     if(state.ownActive!=null && state.opponent!=null){
                         if(frameHp!=null)observedHp=frameHp;
+                        if(frameFoeHp!=null)observedFoeHp=frameFoeHp;
                         if(frameShields==pendingShields)shieldVotes++;
                         else {pendingShields=frameShields;shieldVotes=1;}
-                        if(frameShields>=0 && shieldVotes>=3)observedShields=frameShields;
+                        if(frameShields>=0 && shieldVotes>=5){
+                            if(observedShields<0 && frameShields>0)observedShields=frameShields;
+                            else if(frameShields==observedShields-1 &&
+                                lastCountedPromptAt==shieldPromptAt &&
+                                observedAt-lastChargedMoveAt>300 && observedAt-lastChargedMoveAt<6000){
+                                recordObservedShield(true,observedAt);
+                                observedShields=frameShields;
+                            }
+                        }
+                        if(frameFoeShields==pendingFoeShields)foeShieldVotes++;
+                        else {pendingFoeShields=frameFoeShields;foeShieldVotes=1;}
+                        if(frameFoeShields>=0 && foeShieldVotes>=5){
+                            if(observedFoeShields<0 && frameFoeShields>0)observedFoeShields=frameFoeShields;
+                            else if(frameFoeShields==observedFoeShields-1 &&
+                                observedAt-lastOwnChargedAt>300 && observedAt-lastOwnChargedAt<6000){
+                                recordObservedShield(false,observedAt);
+                                observedFoeShields=frameFoeShields;
+                            }
+                        }
                     }
-                    if(moveToMeasure!=null && observedAt<measureUntil && frameHp!=null
+                    if(frameHp!=null && state.ownActive!=null && state.opponent!=null
+                        && Objects.equals(lastHpOwner,state.ownActive)){
+                        if(pendingHp!=null && Math.abs(pendingHp-frameHp)<.025f)hpVotes++;
+                        else {pendingHp=frameHp;hpVotes=1;}
+                        if(hpVotes>=2){
+                            if(stableHp!=null && stableHp-frameHp>.012f
+                                && observedAt>chargeWindowUntil && observedAt>measureUntil)
+                                observeFastHit(state.opponent,false,observedAt);
+                            stableHp=frameHp;
+                        }
+                    }
+                    if(frameFoeHp!=null && state.ownActive!=null && state.opponent!=null
+                        && Objects.equals(lastFoeHpOwner,state.opponent)){
+                        if(pendingFoeHp!=null && Math.abs(pendingFoeHp-frameFoeHp)<.025f)foeHpVotes++;
+                        else {pendingFoeHp=frameFoeHp;foeHpVotes=1;}
+                        if(foeHpVotes>=2){
+                            if(stableFoeHp!=null && stableFoeHp-frameFoeHp>.012f &&
+                                observedAt>ownMeasureUntil && observedAt>chargeWindowUntil)
+                                observeFastHit(state.ownActive,true,observedAt);
+                            stableFoeHp=frameFoeHp;
+                        }
+                    }
+                    if(shieldPromptAt>0 && measuredPromptAt!=shieldPromptAt &&
+                        observedAt-shieldPromptAt>1200 && observedAt-shieldPromptAt<6000 &&
+                        frameHp!=null
                         && hpBeforeCharge!=null && Objects.equals(playerBeforeCharge,state.ownActive)
                         && Objects.equals(foeBeforeCharge,state.opponent)
                         && shieldsBeforeCharge>=0 && observedShields==shieldsBeforeCharge
                         && hpBeforeCharge-frameHp>=.08f){
                         float loss=hpBeforeCharge-frameHp;
-                        insights.observeDamage(foeBeforeCharge,moveToMeasure,playerBeforeCharge,loss);
-                        getSharedPreferences("observed_damage",0).edit()
-                            .putFloat(CombatInsights.matchup(foeBeforeCharge,moveToMeasure,playerBeforeCharge),loss).apply();
+                        String observedMove=moveToMeasure==null?"*":moveToMeasure;
+                        insights.observeDamage(foeBeforeCharge,observedMove,playerBeforeCharge,loss);
+                        measuredPromptAt=shieldPromptAt;
                         moveToMeasure=null;
                     }
                     if(observedAt>=measureUntil)moveToMeasure=null;
+                    if(ownMoveToMeasure!=null && observedAt<ownMeasureUntil &&
+                        frameFoeHp!=null && foeHpBeforeOwnCharge!=null &&
+                        Objects.equals(ownBeforeCharge,state.ownActive) &&
+                        Objects.equals(foeBeforeOwnCharge,state.opponent) &&
+                        foeHpBeforeOwnCharge-frameFoeHp>=.04f){
+                        insights.observeDamage(ownBeforeCharge,ownMoveToMeasure,foeBeforeOwnCharge,
+                            foeHpBeforeOwnCharge-frameFoeHp);
+                        ownMoveToMeasure=null;
+                    }
+                    if(observedAt>=ownMeasureUntil)ownMoveToMeasure=null;
                     if(state.opponent!=null)for(String move:enemyMoves){
                         Dex.Move definition=dex.moves.get(Dex.key(move));
                         if(definition!=null)insights.forPokemon(false,state.opponent).charged(definition.energy,observedAt);
                     }
-                    if(recordingId==null && state.ownActive!=null && state.opponent!=null
+                    if(recordingId==null && observedResult==null && state.ownActive!=null && state.opponent!=null
                         && SystemClock.elapsedRealtime()-state.lastBattleAt<2000)startObservedSession();
                     if(recordingId!=null) {
                         int before=recorded.size();
@@ -347,7 +509,16 @@ public class Capture extends Service {
                         }
                         if(recorded.size()!=before)recordingStore.save(recordingId,recorded,false);
                     }
+                    if(observedResult!=null && recordingId!=null)finishObservedSession();
                     lastLatency=SystemClock.elapsedRealtime()-now;
+                    latencyTotal+=lastLatency;latencyMax=Math.max(latencyMax,lastLatency);
+                    if(++latencySamples>=30){
+                        android.util.Log.i("BattleCompanion","Capture-to-state ms avg="+
+                            (latencyTotal/latencySamples)+" max="+latencyMax+
+                            " foe="+state.opponent+" hp="+observedHp+
+                            " shields="+observedShields);
+                        latencySamples=0;latencyTotal=latencyMax=0;
+                    }
                     render();
                 } catch(Exception e){android.util.Log.w("BattleCompanion","Recognition failed",e);}
                 finally{scan.recycle();if(frameId==activeFrameId)busy=false;}
@@ -356,17 +527,23 @@ public class Capture extends Service {
         finally{if(image!=null)image.close();}
     }
     Float readHealth(Bitmap b,int w,int h) {
+        return readHealth(b,w,h,false);
+    }
+    Float readHealth(Bitmap b,int w,int h,boolean opponent) {
         if(h<=w)return null;
-        int left=Math.round(w*.064f),right=Math.round(w*.34f);
+        int left=Math.round(w*(opponent?.505f:.064f));
+        int right=Math.round(w*(opponent?.785f:.34f));
         int samples=Math.max(1,(right-left)/3);
         float bestScore=0,bestHealth=-1;
         for(int y=Math.round(h*.25f);y<Math.round(h*.73f)-12;y+=3){
             int border=0,inside=0,filled=0;
             for(int x=left;x<right;x+=3){
                 int edge=b.getPixel(x,y),p=b.getPixel(x,y+8);
-                if(Color.red(edge)>175 && Color.green(edge)>175 && Color.blue(edge)>175)border++;
+                int er=Color.red(edge),eg=Color.green(edge),eb=Color.blue(edge);
+                if((er>175 && eg>175 && eb>175) ||
+                    (er>180 && eg>90 && eg<210 && eb<100))border++;
                 int r=Color.red(p),g=Color.green(p),blue=Color.blue(p);
-                boolean dark=r<110 && g<125 && blue<155 && blue>r*1.12f;
+                boolean dark=r<110 && g<125 && blue<155;
                 boolean health=(g>125 && g>r*1.18f) ||
                     (r>125 && r>g*1.27f && r>blue*1.3f) ||
                     (r>135 && g>100 && blue<g*.8f);
@@ -381,9 +558,12 @@ public class Capture extends Service {
         return bestHealth<0?null:Math.min(1f,bestHealth);
     }
     int readShields(Bitmap b,int w,int h) {
+        return readShields(b,w,h,false);
+    }
+    int readShields(Bitmap b,int w,int h,boolean opponent) {
         if(h<=w)return -1;
         int found=0;
-        for(float center:new float[]{.237f,.282f}){
+        for(float center:opponent?new float[]{.718f,.763f}:new float[]{.237f,.282f}){
             int purple=0,cx=Math.round(w*center),cy=Math.round(h*.106f);
             for(int y=Math.max(0,cy-h/170);y<Math.min(h,cy+h/170);y+=3)
                 for(int x=Math.max(0,cx-w/90);x<Math.min(w,cx+w/90);x+=3){
@@ -486,9 +666,9 @@ public class Capture extends Service {
     }
     void render() {
         if(panel==null || ended)return;
-        String best=state.recommendation(dex);
-        boolean stay=best!=null && best.equals(state.ownActive);
         long now=SystemClock.elapsedRealtime();
+        String best=state.recommendation(dex,insights,now,ownSwitchUntil);
+        boolean stay=best!=null && best.equals(state.ownActive);
         String observedKey=state.observedOpponentMoves.toString();
         if(!observedKey.equals(lastObservedKey)) {
             lastObservedKey=observedKey;
@@ -498,7 +678,8 @@ public class Capture extends Service {
             }
         }
         boolean idle=state.lastBattleAt==0 || now-state.lastBattleAt>8000;
-        if(idle && !previousIdle)finishObservedSession();
+        if(recordingId!=null && state.lastBattleAt>0 && now-state.lastBattleAt>30000)
+            finishObservedSession();
         if(idle && !previousIdle){expanded=false;++collapseToken;}
         previousIdle=idle;
         boolean details=expanded || now<autoDetailsUntil;
@@ -513,7 +694,7 @@ public class Capture extends Service {
         dismissHud.setVisibility(expanded?View.VISIBLE:View.GONE);
         statsRow.setVisibility(idle || state.ownActive==null || state.opponent==null?View.GONE:View.VISIBLE);
         LinearLayout.LayoutParams statsSize=(LinearLayout.LayoutParams)statsRow.getLayoutParams();
-        statsSize.width=dp(details?310:230);statsRow.setLayoutParams(statsSize);
+        statsSize.width=-2;statsRow.setLayoutParams(statsSize);
         String own=state.ownActive, foe=state.opponent;
         if(own!=null && foe!=null) {
             Dex.FastMatch myFast=dex.bestFastMove(own,foe);
@@ -524,6 +705,7 @@ public class Capture extends Service {
             ownDamage.setText(details?damageLine("YOU",myFast,myCharged,true):compactLine("YOU",myFast,myCharged));
             foeDamage.setText(details?damageLine("FOE",theirFast,theirCharged,true):compactLine("FOE",theirFast,theirCharged));
         } else {ownDamage.setText("");foeDamage.setText("");}
+        sizeMoveLabels();
         while(panel.getChildCount()>2)panel.removeViewAt(2);
         if(!idle && state.ownActive!=null && state.opponent!=null){
             CombatInsights.Energy ownEnergy=insights.forPokemon(true,state.ownActive);
@@ -537,12 +719,9 @@ public class Capture extends Service {
                 Float measured=null;
                 for(Dex.MoveThreat threat:threats){
                     Float value=insights.knownDamage(state.opponent,threat.move.name,state.ownActive);
-                    if(value==null){String id=CombatInsights.matchup(state.opponent,threat.move.name,state.ownActive);
-                        if(getSharedPreferences("observed_damage",0).contains(id))
-                            value=getSharedPreferences("observed_damage",0).getFloat(id,0f);
-                    }
                     if(value!=null && (measured==null || value>measured))measured=value;
                 }
+                if(measured==null)measured=insights.knownDamage(state.opponent,"*",state.ownActive);
                 String advice=CombatInsights.shieldAdvice(observedShields,observedHp,threats,living,measured);
                 panel.addView(label(advice,10,0xfffbbf24));
             }
@@ -557,7 +736,7 @@ public class Capture extends Service {
             TextView info=label("Foe: "+(state.opponent==null?"identifying":state.opponent)+
                 "  ·  Team "+state.roster.size()+"/3",12,0xffcbd5e1);
             panel.addView(info);
-            TextView estimate=label("~ effective power   ? predicted   ✓ seen",10,0xff94a3b8);
+            TextView estimate=label("P = effective power, not HP damage · ? predicted · ✓ seen",10,0xff94a3b8);
             panel.addView(estimate);
             LinearLayout teamRow=new LinearLayout(this);teamRow.setOrientation(LinearLayout.HORIZONTAL);
             for(String member:state.roster) {
@@ -589,15 +768,41 @@ public class Capture extends Service {
         for(int i=0;i<count;i++) {
             Dex.MoveThreat hit=charged.get(i);
             if(i>0)c.append(" / ");
-            c.append(hit.confirmed?"✓":"?").append(hit.move.name).append(" ~").append(Math.round(hit.effDamage));
+            c.append(hit.confirmed?"✓":"?").append(hit.move.name).append(" P").append(Math.round(hit.effDamage));
+            if(state.opponent!=null && state.ownActive!=null){
+                Float hp="FOE".equals(side)?
+                    insights.knownDamage(state.opponent,hit.move.name,state.ownActive):
+                    insights.knownDamage(state.ownActive,hit.move.name,state.opponent);
+                if(hp!=null)c.append(" · hit ~").append(Math.round(hp*100)).append("% HP");
+            }
         }
         if(c.length()==0)c.append('?');
         return side+"  F "+f+"\nC "+c;
     }
+    void sizeMoveLabels() {
+        int available=Math.max(dp(120),width-dp(44));
+        int a=labelWidth(ownDamage),b=labelWidth(foeDamage);
+        int budget=Math.max(dp(80),available-dp(8));
+        if(a+b>budget){
+            int first=Math.min(a,Math.max(budget/2,budget-b));
+            a=first;b=Math.min(b,budget-a);
+        }
+        LinearLayout.LayoutParams left=(LinearLayout.LayoutParams)ownDamage.getLayoutParams();
+        LinearLayout.LayoutParams right=(LinearLayout.LayoutParams)foeDamage.getLayoutParams();
+        left.weight=0;left.width=a;right.weight=0;right.width=b;
+        ownDamage.setLayoutParams(left);foeDamage.setLayoutParams(right);
+    }
+    int labelWidth(TextView view){
+        int longest=0;
+        for(String line:view.getText().toString().split("\n"))
+            longest=Math.max(longest,(int)Math.ceil(view.getPaint().measureText(line)));
+        return longest+dp(2);
+    }
     String compactLine(String side,Dex.FastMatch fast,List<Dex.MoveThreat> charged) {
-        String f=fast==null?"?":String.format(Locale.ROOT,"%.1f",fast.dpt);
-        String c=charged.isEmpty()?"?":(charged.get(0).confirmed?"✓":"?")+Math.round(charged.get(0).effDamage);
-        return side+" F"+f+"/t C"+c;
+        String f=fast==null?"unknown":"?"+fast.move.name+" "+String.format(Locale.ROOT,"%.1f",fast.dpt)+"/t";
+        String c=charged.isEmpty()?"unknown":(charged.get(0).confirmed?"✓":"?")+
+            charged.get(0).move.name+" P"+Math.round(charged.get(0).effDamage);
+        return side+" F "+f+"\nC "+c;
     }
     String moveDetails(Dex.FastMatch fast,List<Dex.MoveThreat> charged) {
         String f=fast==null?"Fast unknown":"Fast ?"+fast.move.name;
@@ -608,7 +813,7 @@ public class Capture extends Service {
     public void onDestroy(){
         ended=true;main.removeCallbacks(checkSize);
         if(recordingStore!=null){
-            if(recordingId!=null)recordingStore.save(recordingId,recorded,true);
+            if(recordingId!=null)finishObservedSession();
             recordingStore.close();
         }
         if(panel!=null && wm!=null)try{wm.removeView(panel);}catch(Exception ignored){}
