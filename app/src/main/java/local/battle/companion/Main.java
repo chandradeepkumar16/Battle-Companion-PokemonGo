@@ -116,8 +116,17 @@ public class Main extends Activity {
         box.addView(start);
 
         Button sessions = new Button(this);
-        sessions.setText("Observed battle history");
+        sessions.setText("BATTLE HISTORY  ›");
         sessions.setAllCaps(false);
+        sessions.setTextSize(14);
+        sessions.setTypeface(null, Typeface.BOLD);
+        sessions.setTextColor(0xff7dd3fc);
+        sessions.setBackground(card(0xff0b1220, 12, 0x6638bdf8));
+        sessions.setPadding(dp(16), dp(12), dp(16), dp(12));
+        LinearLayout.LayoutParams historyLayout = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        historyLayout.topMargin = dp(10);
+        sessions.setLayoutParams(historyLayout);
         sessions.setOnClickListener(v -> startActivity(new Intent(this, SessionActivity.class)));
         box.addView(sessions);
 

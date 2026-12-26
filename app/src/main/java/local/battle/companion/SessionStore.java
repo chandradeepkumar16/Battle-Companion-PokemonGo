@@ -9,6 +9,10 @@ import java.util.*;
 import static local.battle.companion.BattleEngine.*;
 
 final class SessionStore extends SQLiteOpenHelper {
+    static final class SessionRow {
+        final String id; final long updated;
+        SessionRow(String id,long updated){this.id=id;this.updated=updated;}
+    }
     SessionStore(Context context){super(context,"battle_sessions.db",null,1);}
     public void onCreate(SQLiteDatabase db){
         db.execSQL("CREATE TABLE sessions(id TEXT PRIMARY KEY, updated INTEGER NOT NULL, events TEXT NOT NULL, finished INTEGER NOT NULL)");
@@ -37,6 +41,14 @@ final class SessionStore extends SQLiteOpenHelper {
         List<String> out=new ArrayList<>();
         try(Cursor c=getReadableDatabase().rawQuery("SELECT id,updated FROM sessions WHERE finished=? ORDER BY updated DESC",new String[]{unfinished?"0":"1"})){
             while(c.moveToNext())out.add(c.getString(0));
+        }
+        return out;
+    }
+    List<SessionRow> completed(){
+        List<SessionRow> out=new ArrayList<>();
+        try(Cursor c=getReadableDatabase().rawQuery(
+            "SELECT id,updated FROM sessions WHERE finished=1 ORDER BY updated DESC",null)){
+            while(c.moveToNext())out.add(new SessionRow(c.getString(0),c.getLong(1)));
         }
         return out;
     }
