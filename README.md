@@ -1,61 +1,86 @@
 # Battle Companion for Pokémon GO
 
-An unofficial Android overlay that reads visible Trainer Battle screens and offers compact suggestions for keeping or switching Pokémon. Screen recognition runs on the device using Android MediaProjection and Google ML Kit text recognition. The app does not modify Pokémon GO.
+**An Android assistant for clearer decisions during Trainer Battles.**
 
-## Preview
+Battle Companion reads visible battle screens, tracks the active matchup and presents concise guidance in a movable overlay. Recognition and battle analysis run on the device. The app is unofficial and does not modify Pokémon GO.
 
-![Compact battle HUD showing KEEP and move estimates](docs/battle-hud.png)
+## Experience
 
-![Expanded HUD showing the detected team](docs/team-hud.png)
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Live battle guidance</strong></td>
+    <td align="center" width="50%"><strong>Team overview</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/battle-hud.png" alt="Compact battle guidance overlay" width="260"></td>
+    <td align="center" valign="top"><img src="docs/team-hud.png" alt="Expanded team overview overlay" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center">See the recommendation and move estimates during battle.</td>
+    <td align="center">Expand the overlay to inspect the detected team.</td>
+  </tr>
+</table>
 
-## Features
+## Capabilities
 
-- Detects visible Pokémon names and the active matchup using OCR and repeated observations.
-- Shows KEEP or SWITCH advice using the detected team, type effectiveness and move data.
-- Displays fast and charged move estimates for both sides. A question mark indicates a prediction and a check mark indicates a move observed on screen.
-- Measures visible HP bar changes after charged attacks and shows observed HP loss when available. Otherwise the HUD labels matchup values as effective power, which is not exact HP damage.
-- Gives one shield verdict at an incoming attack: use a shield if the available damage estimate would leave the active Pokémon below 30% HP. Estimated and observed evidence are distinguished.
-- Infers fast hits from stable HP bar changes and tracks energy as a range because a fast move's identity may be unknown. Switch advice considers stored energy and a tracked switch cooldown.
-- Saves observed battle events locally and offers a step-through event replay. A win or loss is shown only when the result banner is recognized.
-- Expands on tap to show the detected team and more details. Drag the header to reposition the HUD and tap × to close the expanded panel.
-- Supports correcting fainted status from the expanded battle panel. Reset clears the current battle state and Stop ends capture.
-- Returns to a small Battle Companion Mode control outside active battles.
+| Capability | Experience |
+| --- | --- |
+| Battle recognition | Tracks visible Pokémon names and active matchups across frames. |
+| Switch guidance | Suggests KEEP or SWITCH using matchup data, estimated energy and tracked cooldown. |
+| Move information | Shows fast and charged move names and effective power for both sides. ✓ marks observed moves and ? marks predictions. |
+| Shield guidance | Suggests USE SHIELD or TAKE HIT using estimated remaining HP and the 30% threshold. |
+| Battle history | Stores observed events locally and offers a step-through timeline. Results appear when recognized. |
+| Adaptive overlay | Adjusts to move text, supports dragging and expands for additional details. |
 
-## Use on Android
+## Architecture
 
-1. Build and install the app on an Android device.
-2. Open Battle Companion and tap **Launch HUD Overlay**.
-3. Grant display over other apps permission if prompted, then launch again and approve screen capture.
-4. Open Pokémon GO and select your team. Tap the HUD to inspect detected names.
-5. During a Trainer Battle, read the compact recommendation or tap to expand it.
-
-Screen capture and overlay permissions are required. Stop capture using the app or the expanded HUD when finished.
-
-## Build from source
-
-Requirements include JDK 17, Android SDK with platform 36, and Gradle 8.11.1. Android 8.0 or newer is required by the app.
-
-Open the project in Android Studio, or set `ANDROID_HOME` to your SDK and run the following from the project root.
-
-```sh
-gradle :app:assembleDebug
+```mermaid
+flowchart TD
+    A[Visible battle screen] --> B[Android screen capture]
+    B --> C[On-device text and visual recognition]
+    C --> D[Battle state tracking]
+    E[Local move and type data] --> F[Battle analysis]
+    D --> F
+    F --> G[Movable battle overlay]
+    D --> H[Local event history]
+    H --> I[Battle timeline]
 ```
 
-The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`. Install it with `adb install -r app/build/outputs/apk/debug/app-debug.apk`.
+Screen capture supplies frames to the recognition layer. The state tracker combines observations across frames to reduce transient errors. Battle analysis uses the tracked state and local reference data to produce move, switch and shield guidance. Observed events are saved for later review.
 
-## Project structure
+## How it works
 
-- `Main.java` handles permissions and capture startup.
-- `Capture.java` captures frames, runs OCR and displays the movable overlay.
-- `BattleState.java` tracks names, team state and observed moves.
-- `Dex.java` reads local move and type data and scores matchups.
-- `CombatInsights.java` tracks observed HP loss, energy ranges, and shield advice.
-- `SessionStore.java` and `SessionActivity.java` save and replay local battle events.
-- `app/src/main/assets` contains the local reference tables.
-- `capture_frames.py` captures local diagnostic screenshots through ADB. Adjust its ADB path for your machine before use.
+```mermaid
+sequenceDiagram
+    participant Game as Game screen
+    participant Reader as Recognition
+    participant State as Battle state
+    participant HUD as Overlay
+    Game->>Reader: Visible screen frames
+    Reader->>State: Names, moves and visual signals
+    State->>State: Confirm changes across frames
+    State->>HUD: Updated matchup guidance
+    HUD-->>HUD: Resize to visible information
+```
 
-## Limitations
+1. **Capture** — Grant screen capture and overlay permission when launching the assistant.
+2. **Recognize** — Read visible names, moves, health bars and other battle indicators.
+3. **Analyze** — Compare type effectiveness and available move information. Track estimated energy and switch availability.
+4. **Guide** — Display a compact recommendation and show shield advice during an incoming charged attack.
+5. **Review** — Open battle history to explore recorded events and recognized results.
 
-OCR can miss names, moves, and result banners during animations or on different screen layouts. Fast hits inferred from HP bars may be missed or merged, so energy is a range rather than an exact counter. CP alone does not reveal level, IVs, or battle stat changes; unobserved move damage remains an estimate. A result that was not seen is labeled unknown. Event replay is a timeline of observations, not a video recording. Recognition and latency vary by device. Check the game’s terms before using third-party overlays.
+## Using the assistant
 
-Battle Companion is unofficial and is not affiliated with Pokémon GO or its rights holders. Pokémon names and related marks belong to their respective owners.
+Open Battle Companion, launch the HUD and approve the Android permission prompts. Open Pokémon GO and select your team. Drag the overlay to a convenient position and tap it to expand details. Use the dismissal control or stop capture when finished.
+
+## Privacy and accuracy
+
+Recognition and battle analysis run locally. History stores event observations on the device. Screen text can be obscured during animations, and fast hits can be missed or merged. Move predictions, energy ranges and damage estimates reflect these limits. Effective power is a matchup measure and does not represent exact HP damage. Results remain unknown when the outcome banner cannot be read.
+
+## Project requirements
+
+The Android app supports Android 8.0 and newer. Building from source requires JDK 17, Android SDK platform 36 and Gradle 8.11.1.
+
+## Attribution
+
+Battle Companion is unofficial and is not affiliated with Pokémon GO or its rights holders. Pokémon names and related marks belong to their respective owners. Review the game’s terms before using third-party overlays.
