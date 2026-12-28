@@ -11,12 +11,14 @@ final class Dex {
         final int power;
         final int energy;
         final int turns;
+        final String normalized;
         Move(String name, String type, int power, int energy, int turns) {
             this.name = name;
             this.type = type;
             this.power = power;
             this.energy = energy;
             this.turns = turns;
+            this.normalized = normalizeWords(name).trim();
         }
     }
 
@@ -55,67 +57,157 @@ final class Dex {
     }
 
     final Map<String, String[]> species = new LinkedHashMap<>();
+    final Map<String, Integer> dexIds = new HashMap<>();
     final Map<String, Double> chart = new HashMap<>();
     final Map<String, Move> moves = new LinkedHashMap<>();
     final Map<String, Move> fastMoves = new LinkedHashMap<>();
     final Map<String, List<String>> speciesMoves = new HashMap<>();
     final Map<String, List<String>> speciesFastMoves = new HashMap<>();
+    private final Map<String, String> nameIndex = new HashMap<>();
+    private final Map<Integer, List<String[]>> speciesByLength = new HashMap<>();
+    private final Map<String, String> speciesKeyByName = new HashMap<>();
+    private final List<Move> movesByLenDesc = new ArrayList<>();
 
     static String key(String s) {
         return s.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]", "");
     }
 
     static String normalizeWords(String s) {
-        return " " + s.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", " ").trim() + " ";
+        if (s == null || s.isEmpty()) return " ";
+        StringBuilder sb = new StringBuilder(s.length() + 2);
+        sb.append(' ');
+        boolean prevSpace = true;
+        for (int i = 0; i < s.length(); i++) {
+            char ch = s.charAt(i);
+            if (ch >= 'A' && ch <= 'Z') ch = (char) (ch + 32);
+            if ((ch >= 'a' && ch <= 'z') || (ch >= '0' && ch <= '9')) {
+                sb.append(ch);
+                prevSpace = false;
+            } else if (!prevSpace) {
+                sb.append(' ');
+                prevSpace = true;
+            }
+        }
+        if (!prevSpace) sb.append(' ');
+        return sb.toString();
     }
 
     Dex(Context c) {
         try {
-            for (String line : read(c, "species.txt")) {
-                String[] p = line.split("\\|");
-                if (p.length == 2) species.put(key(p[0]), new String[]{p[0], p[1]});
-            }
-            for (String line : read(c, "chart.txt")) {
-                String[] p = line.split("\\|");
-                if (p.length == 3) chart.put(p[0] + ":" + p[1], Double.parseDouble(p[2]));
-            }
-            for (String line : read(c, "moves.txt")) {
-                String[] p = line.split("\\|");
-                if (p.length == 4) {
-                    moves.put(key(p[0]), new Move(p[0], p[1], Integer.parseInt(p[2]), Integer.parseInt(p[3]), 1));
-                }
-            }
-            for (String line : read(c, "fast_moves.txt")) {
-                String[] p = line.split("\\|");
-                if (p.length == 5) {
-                    fastMoves.put(key(p[0]), new Move(p[0], p[1], Integer.parseInt(p[2]), Integer.parseInt(p[3]),
-                            Math.max(1, Integer.parseInt(p[4]))));
-                }
-            }
-            for (String line : read(c, "species_moves.txt")) {
-                String[] p = line.split("\\|");
-                if (p.length == 2) {
-                    List<String> list = new ArrayList<>();
-                    for (String m : p[1].split(",")) if (!m.isEmpty()) list.add(m);
-                    speciesMoves.put(key(p[0]), list);
-                }
-            }
-            for (String line : read(c, "species_fast_moves.txt")) {
-                String[] p = line.split("\\|");
-                if (p.length == 2) {
-                    List<String> list = new ArrayList<>();
-                    for (String m : p[1].split(",")) if (!m.isEmpty()) list.add(m);
-                    speciesFastMoves.put(key(p[0]), list);
-                }
-            }
+            load(
+                read(c, "species.txt"),
+                read(c, "chart.txt"),
+                read(c, "moves.txt"),
+                read(c, "fast_moves.txt"),
+                read(c, "species_moves.txt"),
+                read(c, "species_fast_moves.txt")
+            );
         } catch (Exception error) {
             android.util.Log.e("BattleCompanion", "Dex load failed", error);
         }
     }
 
+    /** Package-private loader for JVM unit tests without Android Context. */
+    Dex(File assetsDir) throws IOException {
+        load(
+            readFile(new File(assetsDir, "species.txt")),
+            readFile(new File(assetsDir, "chart.txt")),
+            readFile(new File(assetsDir, "moves.txt")),
+            readFile(new File(assetsDir, "fast_moves.txt")),
+            readFile(new File(assetsDir, "species_moves.txt")),
+            readFile(new File(assetsDir, "species_fast_moves.txt"))
+        );
+    }
+
+    private void load(List<String> speciesLines, List<String> chartLines, List<String> moveLines,
+                      List<String> fastMoveLines, List<String> speciesMoveLines,
+                      List<String> speciesFastMoveLines) {
+        int nextDexId = 1;
+        for (String line : speciesLines) {
+            String[] p = line.split("\\|");
+            if (p.length == 2) {
+                String k = key(p[0]);
+                species.put(k, new String[]{p[0], p[1]});
+                speciesKeyByName.put(p[0], k);
+                dexIds.put(k, nextDexId);
+            }
+            if (!line.trim().isEmpty()) nextDexId++;
+        }
+        for (String line : chartLines) {
+            String[] p = line.split("\\|");
+            if (p.length == 3) chart.put(p[0] + ":" + p[1], Double.parseDouble(p[2]));
+        }
+        for (String line : moveLines) {
+            String[] p = line.split("\\|");
+            if (p.length == 4) {
+                String k = key(p[0]);
+                // Keep the first (standard) definition if duplicates exist.
+                moves.putIfAbsent(k, new Move(p[0], p[1], Integer.parseInt(p[2]), Integer.parseInt(p[3]), 1));
+            }
+        }
+        for (String line : fastMoveLines) {
+            String[] p = line.split("\\|");
+            if (p.length == 5) {
+                String k = key(p[0]);
+                // Keep the standard definition (avoid 0-damage form duplicates overwriting real moves).
+                fastMoves.putIfAbsent(k, new Move(p[0], p[1], Integer.parseInt(p[2]), Integer.parseInt(p[3]),
+                        Math.max(1, Integer.parseInt(p[4]))));
+            }
+        }
+        for (String line : speciesMoveLines) {
+            String[] p = line.split("\\|");
+            if (p.length == 2) {
+                List<String> list = new ArrayList<>();
+                for (String m : p[1].split(",")) if (!m.isEmpty()) list.add(m);
+                speciesMoves.put(key(p[0]), list);
+            }
+        }
+        for (String line : speciesFastMoveLines) {
+            String[] p = line.split("\\|");
+            if (p.length == 2) {
+                List<String> list = new ArrayList<>();
+                for (String m : p[1].split(",")) if (!m.isEmpty()) list.add(m);
+                speciesFastMoves.put(key(p[0]), list);
+            }
+        }
+        buildIndexes();
+    }
+
+    private void buildIndexes() {
+        nameIndex.clear();
+        speciesByLength.clear();
+        for (String[] entry : species.values()) {
+            String norm = normalizeWords(entry[0]).trim();
+            nameIndex.put(norm, entry[0]);
+            String k = speciesKeyByName.get(entry[0]);
+            speciesByLength.computeIfAbsent(k.length(), ignored -> new ArrayList<>()).add(new String[]{k, entry[0]});
+        }
+        nameIndex.put("rainer", "Vaporeon");
+        nameIndex.put("sparky", "Jolteon");
+        nameIndex.put("pyro", "Flareon");
+        nameIndex.put("sakura", "Espeon");
+        nameIndex.put("tamao", "Umbreon");
+        nameIndex.put("linnea", "Leafeon");
+        nameIndex.put("rea", "Glaceon");
+        nameIndex.put("kira", "Sylveon");
+
+        movesByLenDesc.clear();
+        movesByLenDesc.addAll(moves.values());
+        movesByLenDesc.sort((a, b) -> Integer.compare(b.normalized.length(), a.normalized.length()));
+    }
+
     private List<String> read(Context c, String name) throws IOException {
         List<String> l = new ArrayList<>();
         try (BufferedReader b = new BufferedReader(new InputStreamReader(c.getAssets().open(name), "UTF-8"))) {
+            String s;
+            while ((s = b.readLine()) != null) l.add(s);
+        }
+        return l;
+    }
+
+    private List<String> readFile(File file) throws IOException {
+        List<String> l = new ArrayList<>();
+        try (BufferedReader b = new BufferedReader(new InputStreamReader(new FileInputStream(file), "UTF-8"))) {
             String s;
             while ((s = b.readLine()) != null) l.add(s);
         }
@@ -131,6 +223,12 @@ final class Dex {
         return s == null ? "" : s[1];
     }
 
+    int dexIdOf(String name) {
+        if (name == null) return -1;
+        Integer id = dexIds.get(key(name));
+        return id == null ? -1 : id;
+    }
+
     String formatTypes(String name) {
         String t = typesOf(name);
         if (t.isEmpty()) return "?";
@@ -144,6 +242,14 @@ final class Dex {
         return sb.toString();
     }
 
+    static String formatMult(double mult) {
+        if (mult >= 2.0) return String.format(Locale.ROOT, "×%.2f SE", mult);
+        if (mult >= 1.3) return String.format(Locale.ROOT, "×%.1f SE", mult);
+        if (mult <= 0.45) return String.format(Locale.ROOT, "×%.2f resist", mult);
+        if (mult <= 0.75) return String.format(Locale.ROOT, "×%.2f resist", mult);
+        return "neutral";
+    }
+
     /** Multiplies attack type effectiveness against ALL types of defender (dual-type safe). */
     double effect(String attackType, String defenderTypes) {
         double n = 1.0;
@@ -151,6 +257,30 @@ final class Dex {
             if (!d.isEmpty()) n *= chart.getOrDefault(attackType + ":" + d, 1.0);
         }
         return n;
+    }
+
+    /** Best defensive description of `candidate` vs `opponent`'s top attacks. */
+    String matchupTag(String candidate, String opponent) {
+        String[] a = get(candidate), b = get(opponent);
+        if (a == null || b == null) return "";
+        FastMatch foeFast = bestFastMove(opponent, candidate);
+        if (foeFast != null) {
+            if (foeFast.mult >= 2.0) return "4× weak " + foeFast.move.type;
+            if (foeFast.mult >= 1.3) return "weak " + foeFast.move.type;
+            if (foeFast.mult <= 0.45) return "2× resist " + foeFast.move.type;
+            if (foeFast.mult <= 0.75) return "resist " + foeFast.move.type;
+        }
+        // Check opponent's top charged threat too (e.g., Avalanche vs Jellicent).
+        List<MoveThreat> threats = predictOpponentMoves(opponent, candidate, Collections.emptySet(), 1);
+        if (!threats.isEmpty()) {
+            MoveThreat top = threats.get(0);
+            if (top.mult >= 2.0) return "4× weak " + top.move.type;
+            if (top.mult <= 0.45) return "2× resist " + top.move.type;
+            if (top.mult <= 0.75) return "resist " + top.move.type;
+        }
+        FastMatch ownFast = bestFastMove(candidate, opponent);
+        if (ownFast != null && ownFast.mult >= 1.3) return "hits " + ownFast.move.type + " SE";
+        return formatTypes(candidate);
     }
 
     private boolean hasType(String typesCsv, String target) {
@@ -266,12 +396,10 @@ final class Dex {
         String[] a = get(own), b = get(enemy);
         if (a == null || b == null) return -100;
 
-        // 1. Dual-type baseline
         double typeOff = 0, typeDef = 0;
         for (String t : a[1].split(",")) typeOff = Math.max(typeOff, effect(t, b[1]) * 1.2);
         for (String t : b[1].split(",")) typeDef = Math.max(typeDef, effect(t, a[1]) * 1.2);
 
-        // 2. Fast move DPT comparison
         FastMatch ownFast = bestFastMove(own, enemy);
         FastMatch foeFast = bestFastMove(enemy, own);
         double fastEdge = 0;
@@ -279,7 +407,6 @@ final class Dex {
             fastEdge = Math.max(-1.2, Math.min(1.2, (ownFast.dpt - foeFast.dpt) * 0.28));
         }
 
-        // 3. Charged move offense vs defense
         double chargedOff = typeOff;
         List<MoveThreat> myMoves = evaluateOwnMoves(own, enemy, ownChargedMoves);
         if (!myMoves.isEmpty()) {
@@ -292,59 +419,121 @@ final class Dex {
         if (!enemyThreats.isEmpty()) {
             MoveThreat topEnemy = enemyThreats.get(0);
             double threatFactor = topEnemy.mult * (topEnemy.stab ? 1.2 : 1.0);
-            // Weight observed actual moves slightly higher than predictions
             chargedDef = Math.max(typeDef * 0.75, threatFactor * (topEnemy.confirmed ? 1.05 : 0.92));
         }
 
         return (chargedOff - chargedDef) * 0.85 + fastEdge * 0.65;
     }
 
-    /** Recognizes a Pokémon species name (supports 3-char names + 1-edit fuzzy fallback for OCR typos). */
-    private Map<String,String> nameIndex;
-    private void indexNames() {
-        if(nameIndex!=null)return;
-        Map<String,String> index=new HashMap<>();
-        for(String[] entry:species.values())index.put(normalizeWords(entry[0]).trim(),entry[0]);
-        index.put("rainer","Vaporeon");
-        index.put("sparky","Jolteon");
-        index.put("pyro","Flareon");
-        index.put("sakura","Espeon");
-        index.put("tamao","Umbreon");
-        index.put("linnea","Leafeon");
-        index.put("rea","Glaceon");
-        index.put("kira","Sylveon");
-        nameIndex=index;
-    }
-
+    /** Ultra-fast O(1) species name lookup with length-bucketed 1-edit fuzzy fallback. */
     String recognize(String text, Set<String> excluded) {
-        indexNames();
-        String[] words=normalizeWords(text).trim().split(" +");
-        String best=null;
-        for(int size=Math.min(4,words.length);size>=1;size--) {
-            for(int i=0;i+size<=words.length;i++) {
-                String phrase=String.join(" ",Arrays.copyOfRange(words,i,i+size));
-                String hit=nameIndex.get(phrase);
-                if(hit!=null && !excluded.contains(key(hit)) && (best==null || hit.length()>best.length()))best=hit;
-            }
-        }
-        if(best!=null)return best;
-        for(String word:words) {
-            if(word.length()<5 || word.length()>18)continue;
-            String match=null;
-            for(String[] entry:species.values()) {
-                String target=key(entry[0]);
-                if(Math.abs(target.length()-word.length())>1 || excluded.contains(target))continue;
-                if(editDistanceAtMost1(word,target)) {
-                    if(match!=null && !match.equals(entry[0])){match=null;break;}
-                    match=entry[0];
+        if (text == null || text.isEmpty()) return null;
+        String trimmed = normalizeWords(text).trim();
+        if (trimmed.isEmpty()) return null;
+        String direct = nameIndex.get(trimmed);
+        if (direct != null && (excluded.isEmpty() || !excluded.contains(key(direct)))) return direct;
+
+        String[] words = trimmed.split(" ");
+        String best = null;
+        for (int size = Math.min(4, words.length); size >= 1; size--) {
+            for (int i = 0; i + size <= words.length; i++) {
+                String phrase;
+                if (size == 1) phrase = words[i];
+                else {
+                    StringBuilder sb = new StringBuilder();
+                    for (int j = i; j < i + size; j++) {
+                        if (j > i) sb.append(' ');
+                        sb.append(words[j]);
+                    }
+                    phrase = sb.toString();
+                }
+                String hit = nameIndex.get(phrase);
+                if (hit != null && (excluded.isEmpty() || !excluded.contains(key(hit)))
+                    && (best == null || hit.length() > best.length())) {
+                    best = hit;
                 }
             }
-            if(match!=null) {
-                if(best!=null && !best.equals(match))return null;
-                best=match;
+        }
+        if (best != null) return best;
+
+        // Length-bucketed fuzzy fallback (checks only len-1..len+1 buckets instead of all 1024 species)
+        for (String word : words) {
+            int wl = word.length();
+            if (wl < 5 || wl > 18) continue;
+            String match = null;
+            boolean ambiguous = false;
+            for (int len = wl - 1; len <= wl + 1 && !ambiguous; len++) {
+                List<String[]> bucket = speciesByLength.get(len);
+                if (bucket == null) continue;
+                for (String[] pair : bucket) {
+                    if (!excluded.isEmpty() && excluded.contains(pair[0])) continue;
+                    if (editDistanceAtMost1(word, pair[0])) {
+                        if (match != null && !match.equals(pair[1])) { ambiguous = true; break; }
+                        match = pair[1];
+                    }
+                }
+            }
+            if (!ambiguous && match != null) {
+                if (best != null && !best.equals(match)) return null;
+                best = match;
             }
         }
         return best;
+    }
+
+    /**
+     * Extracts ALL distinct species left-to-right from a single OCR line (handles horizontally merged
+     * party labels like "Mega Beedrill  Anorith  Tangela").
+     */
+    List<String> recognizeAll(String text) {
+        if (text == null || text.isEmpty()) return Collections.emptyList();
+        String trimmed = normalizeWords(text).trim();
+        if (trimmed.isEmpty()) return Collections.emptyList();
+        String[] words = trimmed.split(" ");
+        List<String> found = new ArrayList<>();
+        Set<String> seenKeys = new HashSet<>();
+        int i = 0;
+        while (i < words.length) {
+            String matched = null;
+            int consumed = 1;
+            for (int size = Math.min(4, words.length - i); size >= 1; size--) {
+                StringBuilder sb = new StringBuilder();
+                for (int j = i; j < i + size; j++) {
+                    if (j > i) sb.append(' ');
+                    sb.append(words[j]);
+                }
+                String hit = nameIndex.get(sb.toString());
+                if (hit != null) {
+                    matched = hit;
+                    consumed = size;
+                    break;
+                }
+            }
+            if (matched == null) {
+                String w = words[i];
+                int wl = w.length();
+                if (wl >= 5 && wl <= 18) {
+                    String fuzzy = null;
+                    boolean ambiguous = false;
+                    for (int len = wl - 1; len <= wl + 1 && !ambiguous; len++) {
+                        List<String[]> bucket = speciesByLength.get(len);
+                        if (bucket == null) continue;
+                        for (String[] pair : bucket) {
+                            if (editDistanceAtMost1(w, pair[0])) {
+                                if (fuzzy != null && !fuzzy.equals(pair[1])) { ambiguous = true; break; }
+                                fuzzy = pair[1];
+                            }
+                        }
+                    }
+                    if (!ambiguous) matched = fuzzy;
+                }
+            }
+            if (matched != null && seenKeys.add(key(matched))) {
+                found.add(matched);
+            }
+            i += consumed;
+        }
+        return found;
     }
 
     private static boolean editDistanceAtMost1(String a, String b) {
@@ -353,8 +542,7 @@ final class Dex {
         int i = 0, j = 0, edits = 0;
         while (i < la && j < lb) {
             if (a.charAt(i) == b.charAt(j)) {
-                i++;
-                j++;
+                i++; j++;
             } else {
                 if (++edits > 1) return false;
                 if (la > lb) i++;
@@ -366,19 +554,49 @@ final class Dex {
         return edits <= 1;
     }
 
-    /** Recognizes a charged move name from OCR text on the player's move buttons. */
-    String recognizeMove(String text) {
+    /** Recognizes a charged move name from OCR text, filtered to the active Pokémon's learnable pool when known. */
+    String recognizeMove(String text, String activeSpecies) {
+        if (text == null || text.isEmpty()) return null;
         String normalized = normalizeWords(text);
-        String best = null;
-        int length = 0;
-        for (Move m : moves.values()) {
-            String n = m.name.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", " ").trim();
-            if (n.length() >= 4 && n.length() > length && normalized.contains(" " + n + " ")) {
-                best = m.name;
-                length = n.length();
+        if (activeSpecies != null) {
+            List<String> pool = speciesMoves.get(key(activeSpecies));
+            if (pool != null && !pool.isEmpty()) {
+                String best = null;
+                int length = 0;
+                for (String mName : pool) {
+                    Move m = moves.get(key(mName));
+                    if (m == null) continue;
+                    if (m.normalized.length() >= 4 && m.normalized.length() > length
+                        && normalized.contains(" " + m.normalized + " ")) {
+                        best = m.name;
+                        length = m.normalized.length();
+                    }
+                }
+                return best;
             }
         }
-        return best;
+        return recognizeMove(text);
+    }
+
+    /** Recognizes a charged move name from OCR text using pre-normalized move list (zero regex). */
+    String recognizeMove(String text) {
+        if (text == null || text.isEmpty()) return null;
+        String normalized = normalizeWords(text);
+        for (Move m : movesByLenDesc) {
+            if (m.normalized.length() >= 4 && normalized.contains(" " + m.normalized + " ")) {
+                return m.name;
+            }
+        }
+        return null;
+    }
+
+    boolean canLearnCharged(String speciesName, String moveName) {
+        if (speciesName == null || moveName == null) return false;
+        List<String> pool = speciesMoves.get(key(speciesName));
+        if (pool == null || pool.isEmpty()) return true;
+        String target = key(moveName);
+        for (String m : pool) if (key(m).equals(target)) return true;
+        return false;
     }
 
     /**
@@ -386,31 +604,28 @@ final class Dex {
      * Prioritizes the opponent's known learnable move pool to prevent false positives.
      */
     String recognizeOpponentMove(String text, String opponent) {
-        if (opponent == null || text == null) return null;
+        if (opponent == null || text == null || text.isEmpty()) return null;
         String normalized = normalizeWords(text);
         List<String> pool = speciesMoves.get(key(opponent));
         if (pool != null && !pool.isEmpty()) {
             String best = null;
             int length = 0;
             for (String mName : pool) {
-                String n = mName.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", " ").trim();
-                if (n.length() >= 4 && n.length() > length && normalized.contains(" " + n + " ")) {
+                Move m = moves.get(key(mName));
+                if (m == null) continue;
+                if (m.normalized.length() >= 4 && m.normalized.length() > length
+                    && normalized.contains(" " + m.normalized + " ")) {
                     best = mName;
-                    length = n.length();
+                    length = m.normalized.length();
                 }
             }
             if (best != null) return best;
         }
-        // Fallback: longer exact move names only
-        String best = null;
-        int length = 0;
-        for (Move m : moves.values()) {
-            String n = m.name.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", " ").trim();
-            if (n.length() >= 6 && n.length() > length && normalized.contains(" " + n + " ")) {
-                best = m.name;
-                length = n.length();
+        for (Move m : movesByLenDesc) {
+            if (m.normalized.length() >= 6 && normalized.contains(" " + m.normalized + " ")) {
+                return m.name;
             }
         }
-        return best;
+        return null;
     }
 }

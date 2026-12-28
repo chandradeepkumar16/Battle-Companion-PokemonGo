@@ -3,13 +3,14 @@ package local.battle.companion;
 import android.app.Activity;
 import android.content.Intent;
 import android.graphics.Typeface;
-import android.graphics.drawable.GradientDrawable;
 import android.media.projection.MediaProjectionManager;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.Settings;
+import android.view.Gravity;
 import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
@@ -18,25 +19,9 @@ public class Main extends Activity {
     TextView status;
     TextView permBadge;
 
-    private int dp(int n) {
-        return Math.round(n * getResources().getDisplayMetrics().density);
-    }
+    private int dp(int n) { return UiTheme.dp(this, n); }
 
-    private GradientDrawable card(int bg, int radiusDp, int stroke) {
-        GradientDrawable d = new GradientDrawable();
-        d.setColor(bg);
-        d.setCornerRadius(dp(radiusDp));
-        if (stroke != 0) d.setStroke(dp(1), stroke);
-        return d;
-    }
-
-    private GradientDrawable gradientButton(int start, int end, int radiusDp) {
-        GradientDrawable d = new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT, new int[]{start, end});
-        d.setCornerRadius(dp(radiusDp));
-        return d;
-    }
-
-    private TextView label(String text, int size, int color, boolean bold) {
+    private TextView label(String text, float size, int color, boolean bold) {
         TextView tv = new TextView(this);
         tv.setText(text);
         tv.setTextSize(size);
@@ -45,86 +30,108 @@ public class Main extends Activity {
         return tv;
     }
 
-    private LinearLayout featureChip(String title, String detail, int accent) {
+    private LinearLayout featureChip(String tag, String detail, int accent) {
         LinearLayout c = new LinearLayout(this);
         c.setOrientation(LinearLayout.VERTICAL);
-        c.setBackground(card(0xff0f172a, 12, (accent & 0x00ffffff) | 0x55000000));
+        c.setBackground(UiTheme.card(this, 0xff0c1322, 12, (accent & 0x00ffffff) | 0x44000000));
         c.setPadding(dp(12), dp(10), dp(12), dp(10));
-        c.addView(label(title, 11, accent, true));
-        TextView d = label(detail, 10, 0xff94a3b8, false);
-        d.setPadding(0, dp(2), 0, 0);
+        TextView t = label(tag, 9.5f, accent, true);
+        t.setTypeface(Typeface.MONOSPACE, Typeface.BOLD);
+        c.addView(t);
+        TextView d = label(detail, 11, UiTheme.TEXT_SECONDARY, false);
+        d.setPadding(0, dp(3), 0, 0);
         c.addView(d);
-        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
-        lp.bottomMargin = dp(8);
-        c.setLayoutParams(lp);
         return c;
     }
 
     public void onCreate(Bundle state) {
         super.onCreate(state);
         ScrollView scroll = new ScrollView(this);
-        scroll.setBackgroundColor(0xff050811);
+        scroll.setBackgroundColor(UiTheme.BG_VOID);
 
         LinearLayout box = new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
-        box.setPadding(dp(20), dp(40), dp(20), dp(28));
+        box.setPadding(dp(20), dp(42), dp(20), dp(28));
         scroll.addView(box);
         setContentView(scroll);
 
-        // Header badge
-        TextView ver = label("BATTLE OVERLAY", 10, 0xff38bdf8, true);
-        ver.setBackground(card(0x2238bdf8, 8, 0x5538bdf8));
-        ver.setPadding(dp(10), dp(4), dp(10), dp(4));
-        LinearLayout.LayoutParams vlp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        vlp.bottomMargin = dp(10);
-        ver.setLayoutParams(vlp);
-        box.addView(ver);
+        // Futuristic Pokédex Visor Header
+        LinearLayout brandRow = new LinearLayout(this);
+        brandRow.setGravity(Gravity.CENTER_VERTICAL);
+        ImageView crest = new ImageView(this);
+        crest.setImageDrawable(UiTheme.pokeballIcon(this, 22, UiTheme.CYAN));
+        LinearLayout.LayoutParams crp = new LinearLayout.LayoutParams(dp(22), dp(22));
+        crp.rightMargin = dp(9);
+        brandRow.addView(crest, crp);
 
-        box.addView(label("Battle Companion", 30, 0xfff8fafc, true));
-        TextView subtitle = label("Switch advice and estimated move damage during Trainer Battles.",
-                12, 0xff94a3b8, false);
+        TextView ver = label("TACTICAL VISOR · GBL", 10, UiTheme.CYAN, true);
+        ver.setTypeface(Typeface.MONOSPACE, Typeface.BOLD);
+        ver.setLetterSpacing(0.08f);
+        ver.setBackground(UiTheme.card(this, 0x1a38bdf8, 6, 0x5538bdf8));
+        ver.setPadding(dp(9), dp(4), dp(9), dp(4));
+        brandRow.addView(ver);
+        LinearLayout.LayoutParams brp = new LinearLayout.LayoutParams(-1, -2);
+        brp.bottomMargin = dp(12);
+        box.addView(brandRow, brp);
+
+        box.addView(label("Battle Companion", 28, UiTheme.TEXT_PRIMARY, true));
+        TextView subtitle = label("On-device Trainer Battle HUD with matchup, shield & switch-in intelligence.",
+            12.5f, UiTheme.TEXT_MUTED, false);
         subtitle.setPadding(0, dp(4), 0, dp(18));
         box.addView(subtitle);
 
-        // Live status card
+        // Status Card
         LinearLayout infoCard = new LinearLayout(this);
         infoCard.setOrientation(LinearLayout.VERTICAL);
-        infoCard.setBackground(card(0xff0b1220, 16, 0x6638bdf8));
-        infoCard.setPadding(dp(16), dp(14), dp(16), dp(14));
-        permBadge = label("", 12, 0xff10b981, true);
+        infoCard.setBackground(UiTheme.card(this, 0xff0b1220, 14, 0x5538bdf8));
+        infoCard.setPadding(dp(15), dp(14), dp(15), dp(14));
+        permBadge = label("", 11, UiTheme.EMERALD, true);
+        permBadge.setTypeface(Typeface.MONOSPACE, Typeface.BOLD);
         infoCard.addView(permBadge);
-        TextView dbInfo = label("Runs on this phone. Open the overlay before choosing your battle team.",
-                11, 0xffcbd5e1, false);
+        TextView dbInfo = label("100% local processing. Launch before selecting your battle team.",
+            11.5f, UiTheme.TEXT_SECONDARY, false);
         dbInfo.setPadding(0, dp(6), 0, 0);
         infoCard.addView(dbInfo);
         box.addView(infoCard);
 
-        // Buttons
+        // Feature Grid Row
+        LinearLayout grid = new LinearLayout(this);
+        grid.setOrientation(LinearLayout.HORIZONTAL);
+        LinearLayout.LayoutParams glp0 = new LinearLayout.LayoutParams(-1, -2);
+        glp0.topMargin = dp(12);
+        LinearLayout leftChip = featureChip("SHIELD AI", "HP + type power advice", UiTheme.AMBER);
+        LinearLayout rightChip = featureChip("SWITCH PICK", "Instant faint counter", UiTheme.EMERALD);
+        LinearLayout.LayoutParams chipLp = new LinearLayout.LayoutParams(0, -2, 1f);
+        chipLp.rightMargin = dp(8);
+        grid.addView(leftChip, chipLp);
+        grid.addView(rightChip, new LinearLayout.LayoutParams(0, -2, 1f));
+        box.addView(grid, glp0);
+
+        // Primary CTA
         Button start = new Button(this);
         start.setText("LAUNCH HUD OVERLAY");
         start.setAllCaps(false);
-        start.setTextSize(15);
+        start.setTextSize(14);
         start.setTypeface(null, Typeface.BOLD);
-        start.setTextColor(0xffffffff);
-        start.setBackground(gradientButton(0xff0284c7, 0xff10b981, 14));
+        start.setTextColor(0xff060a13);
+        start.setBackground(UiTheme.gradientButton(this, UiTheme.CYAN, UiTheme.EMERALD, 12));
         start.setPadding(dp(16), dp(14), dp(16), dp(14));
         LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        slp.topMargin = dp(10);
+            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        slp.topMargin = dp(14);
         start.setLayoutParams(slp);
         box.addView(start);
 
         Button sessions = new Button(this);
-        sessions.setText("BATTLE HISTORY  ›");
+        sessions.setText("BATTLE HISTORY");
         sessions.setAllCaps(false);
-        sessions.setTextSize(14);
-        sessions.setTypeface(null, Typeface.BOLD);
-        sessions.setTextColor(0xff7dd3fc);
-        sessions.setBackground(card(0xff0b1220, 12, 0x6638bdf8));
+        sessions.setTextSize(13);
+        sessions.setTypeface(Typeface.MONOSPACE, Typeface.BOLD);
+        sessions.setTextColor(UiTheme.CYAN);
+        sessions.setBackground(UiTheme.card(this, 0xff0b1220, 12, 0x5538bdf8));
         sessions.setPadding(dp(16), dp(12), dp(16), dp(12));
         LinearLayout.LayoutParams historyLayout = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         historyLayout.topMargin = dp(10);
         sessions.setLayoutParams(historyLayout);
         sessions.setOnClickListener(v -> startActivity(new Intent(this, SessionActivity.class)));
@@ -133,35 +140,36 @@ public class Main extends Activity {
         Button stop = new Button(this);
         stop.setText("STOP OVERLAY");
         stop.setAllCaps(false);
-        stop.setTextSize(13);
-        stop.setTypeface(null, Typeface.BOLD);
-        stop.setTextColor(0xffe2e8f0);
-        stop.setBackground(card(0xff111827, 12, 0x33ffffff));
+        stop.setTextSize(12);
+        stop.setTypeface(Typeface.MONOSPACE, Typeface.BOLD);
+        stop.setTextColor(UiTheme.TEXT_SECONDARY);
+        stop.setBackground(UiTheme.card(this, 0xff0f172a, 12, 0x26ffffff));
         stop.setPadding(dp(16), dp(12), dp(16), dp(12));
         LinearLayout.LayoutParams stlp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         stlp.topMargin = dp(10);
         stop.setLayoutParams(stlp);
         box.addView(stop);
 
-        status = label("", 12, 0xfffbbf24, false);
+        status = label("", 12, UiTheme.AMBER, false);
         status.setPadding(0, dp(10), 0, dp(4));
         box.addView(status);
 
-        // Guide card
+        // Minimalist Controls Guide
         LinearLayout guide = new LinearLayout(this);
         guide.setOrientation(LinearLayout.VERTICAL);
-        guide.setBackground(card(0xff0b1220, 14, 0x22ffffff));
+        guide.setBackground(UiTheme.card(this, 0xff0b1220, 12, 0x22ffffff));
         guide.setPadding(dp(14), dp(12), dp(14), dp(12));
         LinearLayout.LayoutParams glp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         glp.topMargin = dp(8);
         guide.setLayoutParams(glp);
-        guide.addView(label("WHILE BATTLING", 10, 0xff38bdf8, true));
+        TextView gTitle = label("VISOR CONTROLS", 9.5f, UiTheme.CYAN, true);
+        gTitle.setTypeface(Typeface.MONOSPACE, Typeface.BOLD);
+        guide.addView(gTitle);
         TextView tips = label(
-                "Drag the overlay anywhere. Tap it to correct fainted teammates.\n"
-                        + "~ means estimated effective damage; ? means predicted move; ✓ means seen in battle.",
-                11, 0xff94a3b8, false);
+            "Drag header to reposition · Tap to expand energy & faint controls · P = effective power · ✓ seen · ? predicted",
+            11, UiTheme.TEXT_MUTED, false);
         tips.setPadding(0, dp(6), 0, 0);
         guide.addView(tips);
         box.addView(guide);
@@ -170,7 +178,7 @@ public class Main extends Activity {
             if (!Settings.canDrawOverlays(this)) {
                 status.setText("Allow display over other apps, then return and tap Launch.");
                 startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
-                        Uri.parse("package:" + getPackageName())));
+                    Uri.parse("package:" + getPackageName())));
                 return;
             }
             MediaProjectionManager manager = (MediaProjectionManager) getSystemService(MEDIA_PROJECTION_SERVICE);
@@ -191,8 +199,8 @@ public class Main extends Activity {
     private void refreshBadge() {
         if (permBadge == null) return;
         boolean ok = Settings.canDrawOverlays(this);
-        permBadge.setText(ok ? "● SYSTEM READY · OVERLAY GRANTED" : "● ACTION REQUIRED · GRANT OVERLAY");
-        permBadge.setTextColor(ok ? 0xff10b981 : 0xfffbbf24);
+        permBadge.setText(ok ? "READY // OVERLAY GRANTED" : "ACTION REQUIRED // GRANT OVERLAY");
+        permBadge.setTextColor(ok ? UiTheme.EMERALD : UiTheme.AMBER);
     }
 
     protected void onActivityResult(int request, int result, Intent data) {

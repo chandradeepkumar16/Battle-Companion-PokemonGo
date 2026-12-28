@@ -2,6 +2,7 @@ Abomasnow|Blizzard,Energy Ball,Outrage,Weather Ball (Ice),Icy Wind,Chilling Wate
 Abra|Psyshock,Shadow Ball,Signal Beam
 Absol|Dark Pulse,Megahorn,Thunder,Payback,Brutal Swing
 Accelgor|Bug Buzz,Acid Spray,Signal Beam,Focus Blast,Energy Ball
+Aegislash|Shadow Ball,Gyro Ball,Flash Cannon
 Aerodactyl|Ancient Power,Hyper Beam,Iron Head,Rock Slide,Earth Power,Brutal Swing
 Aggron|Heavy Slam,Stone Edge,Thunder,Rock Tomb,Meteor Beam,Brick Break
 Aipom|Aerial Ace,Low Sweep,Swift

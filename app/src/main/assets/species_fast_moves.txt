@@ -2,6 +2,7 @@ Abomasnow|Powder Snow,Razor Leaf,Leafage
 Abra|Charge Beam,Zen Headbutt
 Absol|Psycho Cut,Snarl
 Accelgor|Acid,Infestation,Water Shuriken
+Aegislash|Psycho Cut,Air Slash
 Aerodactyl|Bite,Steel Wing,Rock Throw,Dragon Breath
 Aggron|Dragon Tail,Iron Tail,Smack Down,Metal Sound
 Aipom|Astonish,Scratch

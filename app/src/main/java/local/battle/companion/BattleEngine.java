@@ -6,7 +6,7 @@ import java.util.*;
 final class BattleEngine {
     enum Side { PLAYER, OPPONENT }
     enum Source { MANUAL, SCREEN_OBSERVATION, DERIVED, USER_CORRECTION }
-    enum Kind { START, FAST, CHARGED, SHIELD, SWITCH, FAINT, HP, ENERGY, END }
+    enum Kind { START, ROSTER, FAST, CHARGED, SHIELD, SWITCH, FAINT, HP, ENERGY, END }
     enum Advice { SHIELD, SAVE, UNCERTAIN }
     static final class Rules {
         final int energyCap, shields, switchSeconds;
@@ -75,6 +75,7 @@ final class BattleEngine {
             int current=energy.getOrDefault(k,0);
             switch(e.kind) {
                 case START: if(mon!=null)active.put(e.side,mon); break;
+                case ROSTER: break;
                 case SWITCH:
                     if(fainted.contains(k)){warnings.add("Cannot switch to a fainted Pokémon");break;}
                     active.put(e.side,mon);
