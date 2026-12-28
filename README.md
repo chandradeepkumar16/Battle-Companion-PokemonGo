@@ -35,6 +35,12 @@ Battle Companion reads visible battle screens, tracks the active matchup and pre
   </tr>
 </table>
 
+### After a Pokémon faints
+
+<p align="center"><img src="docs/replacement-keep.png" alt="Battle Companion recognizes Simisear after Hitmontop faints and recommends KEEP" width="300"></p>
+
+The HUD reads the replacement from the battle screen, clears its stale fainted state and waits for the matchup to settle before suggesting another switch. In this live check, the game and HUD both show Simisear, and the advice is **KEEP**.
+
 ### After the battle
 
 <table>
@@ -57,11 +63,11 @@ Battle Companion reads visible battle screens, tracks the active matchup and pre
 | Capability | Experience |
 | --- | --- |
 | Battle recognition | Tracks visible Pokémon names and active matchups across frames. |
-| Switch guidance | Suggests KEEP or SWITCH using matchup data, estimated energy and tracked cooldown. |
-| Move information | Shows fast and charged move names and effective power for both sides. ✓ marks observed moves and ? marks predictions. |
+| Switch guidance | Suggests KEEP or SWITCH using matchup data, estimated energy and tracked cooldown. Waits for confirmed names and avoids marginal voluntary switches or immediate repeat switches after a faint. |
+| Move information | Shows fast and charged move names and effective power for both sides. ✓ marks observed charged moves, ? marks predictions and ~ marks estimated fast moves. |
 | Shield guidance | Suggests USE SHIELD or TAKE HIT using estimated remaining HP and the 30% threshold. |
 | Battle history | Stores observed events locally and offers a step-through timeline. Results appear when recognized. |
-| Adaptive overlay | Adjusts to move text, supports dragging and expands for additional details. |
+| Adaptive overlay | Adjusts to move text, supports dragging and expands for additional details. Its background opacity cycles through 70%, 55% and 85% while text remains fully visible. |
 
 ## Architecture
 
@@ -103,6 +109,8 @@ sequenceDiagram
 ## Using the assistant
 
 Open Battle Companion, launch the HUD and approve the Android permission prompts. Open Pokémon GO and select your team. Drag the overlay to a convenient position and tap it to expand details. Use the dismissal control or stop capture when finished.
+
+To change transparency, expand the HUD and tap **HUD BACKGROUND**. The control cycles through three opacity levels.
 
 ## Privacy and accuracy
 

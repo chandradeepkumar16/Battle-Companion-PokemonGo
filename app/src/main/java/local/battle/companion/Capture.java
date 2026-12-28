@@ -79,6 +79,7 @@ public class Capture extends Service {
     long lastOwnChargedAt;
     String lastOwnChargedKey = "";
     int hpVotes;
+    int missingHpFrames;
     String lastHpOwner;
     String observedResult;
     boolean previousIdle = true;
@@ -380,6 +381,18 @@ public class Capture extends Service {
                 && (state.ownActive != null || state.opponent != null);
             Float frameHp = (battleHud || recentlyInBattle) ? readHealth(padded, w, h, false) : null;
             Float frameFoeHp = (battleHud || recentlyInBattle) ? readHealth(padded, w, h, true) : null;
+            if (battleHud && frameHp == null && frameFoeHp == null) {
+                if (++missingHpFrames >= 4 && panel != null && overlayY > h * .22f
+                    && overlayY < h * .72f) {
+                    missingHpFrames = 0;
+                    main.post(() -> {
+                        if (panel == null || ended) return;
+                        position.y = Math.round(height * .13f);
+                        wm.updateViewLayout(panel, position);
+                        panel.post(this::updateOverlayBounds);
+                    });
+                }
+            } else missingHpFrames = 0;
             int frameShields = battleHud ? readShields(padded, w, h, false) : -1;
             int frameFoeShields = battleHud ? readShields(padded, w, h, true) : -1;
 
@@ -389,7 +402,8 @@ public class Capture extends Service {
                 updateFastSignals(frameHp, frameFoeHp, frameShields, frameFoeShields, balls, now);
             } else {
                 nonBattleFrames++;
-                if (recentlyInBattle && frameHp != null) observedHp = frameHp;
+                // The game hides its name cards during some attack animations. Keep
+                // the last confirmed HP rather than showing a stray pixel match.
                 if (partyCard || (nonBattleFrames >= 3 && now - state.lastBattleAt > 4200 && now >= shieldAdviceUntil)) {
                     if (state.switchPromptActive) {
                         state.switchPromptActive = false;
@@ -659,6 +673,7 @@ public class Capture extends Service {
                     }
                     if (!Objects.equals(oldOwn, state.ownActive)) {
                         stableHp = pendingHp = null; hpVotes = 0; lastHpOwner = state.ownActive;
+                        observedHp = null;
                         if (oldOwn != null && state.ownActive != null && oldRoster.equals(state.roster)
                             && oldFainted.contains(oldOwn)) {
                             // A forced replacement was just chosen. Let its HP and moves
@@ -673,6 +688,7 @@ public class Capture extends Service {
                     }
                     if (!Objects.equals(oldFoe, state.opponent)) {
                         stableFoeHp = pendingFoeHp = null; foeHpVotes = 0; lastFoeHpOwner = state.opponent;
+                        observedFoeHp = null;
                         if (state.opponent != null && !insights.forPokemon(false, state.opponent).observed
                             && recordingId != null && state.lastPartyAt > 0) {
                             insights.startAtZero(false, state.opponent, observedAt);
@@ -778,8 +794,6 @@ public class Capture extends Service {
             observedFoeShields = frameFoeShields >= 0 ? frameFoeShields : 2;
             shieldAdviceUntil = 0;
         }
-        if (frameHp != null) observedHp = frameHp;
-        if (frameFoeHp != null) observedFoeHp = frameFoeHp;
 
         if (frameShields >= 0) {
             if (frameShields == pendingShields) shieldVotes++;
@@ -812,6 +826,7 @@ public class Capture extends Service {
                     observeFastHit(state.opponent, false, now);
                 }
                 stableHp = frameHp;
+                observedHp = stableHp;
             }
         }
         if (frameFoeHp != null && state.ownActive != null && state.opponent != null
@@ -824,6 +839,7 @@ public class Capture extends Service {
                     observeFastHit(state.ownActive, true, now);
                 }
                 stableFoeHp = frameFoeHp;
+                observedFoeHp = stableFoeHp;
             }
         }
 
@@ -858,8 +874,13 @@ public class Capture extends Service {
         int left = Math.round(w * (opponent ? .505f : .064f));
         int right = Math.round(w * (opponent ? .785f : .34f));
         int samples = Math.max(1, (right - left) / 3);
+        int barHeight = Math.max(18, Math.round(w * .027f));
         float bestScore = 0, bestHealth = -1;
         for (int y = Math.round(h * .25f); y < Math.round(h * .73f) - 12; y += 3) {
+            // MediaProjection includes this app's overlay. Its miniature HP bars
+            // must never be mistaken for the game's bars.
+            if (overlayW > 0 && overlayH > 0 && y + 8 >= overlayY && y <= overlayY + overlayH
+                && overlayX < right && overlayX + overlayW > left) continue;
             int border = 0, inside = 0, filled = 0;
             for (int x = left; x < right; x += 3) {
                 int edge = b.getPixel(x, y), p = b.getPixel(x, y + 8);
@@ -875,9 +896,23 @@ public class Capture extends Service {
                 if (health) filled++;
             }
             float score = (float) Math.min(border, inside) / samples;
-            if (border > samples * .65f && inside > samples * .65f && score > bestScore) {
-                bestScore = score;
-                bestHealth = (float) filled / Math.max(1, inside);
+            if (border > samples * .65f && inside > samples * .65f && score > bestScore
+                && y + barHeight < h) {
+                int bottomBorder = 0, whiteInside = 0;
+                for (int x = left; x < right; x += 3) {
+                    int bottom = b.getPixel(x, y + barHeight);
+                    int center = b.getPixel(x, y + 8);
+                    if (Color.red(bottom) > 175 && Color.green(bottom) > 175 && Color.blue(bottom) > 175)
+                        bottomBorder++;
+                    if (Color.red(center) > 175 && Color.green(center) > 175 && Color.blue(center) > 175)
+                        whiteInside++;
+                }
+                // The real game HP bar has a white top and bottom outline with
+                // colored/dark interior. A bottom edge or white UI text does not.
+                if (bottomBorder > samples * .65f && whiteInside < samples * .45f) {
+                    bestScore = score;
+                    bestHealth = (float) filled / samples;
+                }
             }
         }
         return bestHealth < 0 ? null : Math.min(1f, bestHealth);
